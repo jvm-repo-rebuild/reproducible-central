@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/langchain4j/langchain4j.git](https://github.com/langchain4j/langchain4j.git)
 
-<details><summary>This project defines 117 modules:</summary>
+<details><summary>This project defines 118 modules:</summary>
 
 * [dev.langchain4j:langchain4j](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/overview)
 * [dev.langchain4j:langchain4j-agentic](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-agentic/overview)
@@ -71,6 +71,7 @@ Source code: [https://github.com/langchain4j/langchain4j.git](https://github.com
 * [dev.langchain4j:langchain4j-gpu-llama3](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-gpu-llama3/overview)
 * [dev.langchain4j:langchain4j-guardrails](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-guardrails/overview)
 * [dev.langchain4j:langchain4j-hibernate](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-hibernate/overview)
+* [dev.langchain4j:langchain4j-hibernate-milvus](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-hibernate-milvus/overview)
 * [dev.langchain4j:langchain4j-http-client](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-http-client/overview)
 * [dev.langchain4j:langchain4j-http-client-apache](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-http-client-apache/overview)
 * [dev.langchain4j:langchain4j-http-client-jdk](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-http-client-jdk/overview)
@@ -128,14 +129,14 @@ Source code: [https://github.com/langchain4j/langchain4j.git](https://github.com
 * [dev.langchain4j:langchain4j-zhipu-ai](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-zhipu-ai/overview)
 </details>
 
-rebuilding **84 releases** of dev.langchain4j:langchain4j:
+rebuilding **85 releases** of dev.langchain4j:langchain4j:
 - **60** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 24 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 15, 3 had all their differences removed :recycle:, 12 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 25 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 16, 3 had all their differences removed :recycle:, 13 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.24.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.1/pom) | | | |
+| [1.24.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.1/pom) | [mvn jdk25](langchain4j-1.24.1.buildspec) | [result](langchain4j-aggregator-1.24.1.buildinfo): [329 :white_check_mark:  8 :warning:](langchain4j-aggregator-1.24.1.buildcompare) | 4 :recycle: 2 :rotating_light: 2 :no_entry_sign: | 475M |
 | [1.24.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.0/pom) | [mvn jdk25](langchain4j-1.24.0.buildspec) | :x: | |
 | [1.23.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.23.0/pom) | [mvn jdk25](langchain4j-1.23.0.buildspec) | [result](langchain4j-aggregator-1.23.0.buildinfo): [333 :white_check_mark: ](langchain4j-aggregator-1.23.0.buildcompare) | | 474M |
 | [1.22.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.22.0/pom) | [mvn jdk25](langchain4j-1.22.0.buildspec) | [result](langchain4j-aggregator-1.22.0.buildinfo): [329 :white_check_mark: ](langchain4j-aggregator-1.22.0.buildcompare) | | 473M |
