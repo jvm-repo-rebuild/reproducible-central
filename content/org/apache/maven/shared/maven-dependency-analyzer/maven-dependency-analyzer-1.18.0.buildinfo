@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Dependency Analyzer
+group-id=org.apache.maven.shared
+artifact-id=maven-dependency-analyzer
+version=1.18.0
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-dependency-analyzer.git
+source.scm.tag=maven-dependency-analyzer-1.18.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.maven.shared
+outputs.0.filename=maven-dependency-analyzer-1.18.0.pom
+outputs.0.length=7161
+outputs.0.checksums.sha512=8a1c0804bc532cfe25ad29f1d091ca0f5a5c74afbc481b40c8f1d817b754c660a54ed81f4a61785c573143ace7f84e01da6d6f8662ef45ee36369221d385af13
+
+outputs.1.groupId=org.apache.maven.shared
+outputs.1.filename=maven-dependency-analyzer-1.18.0.jar
+outputs.1.length=76780
+outputs.1.checksums.sha512=c66f165e46f43dd53016af576296c72c01d65f5cddb66782d5d44898cf0589eb6b04d8aa10c13e745c75669bf04ec91d27f72a73e614f5ce7173efbfa9e7adf0
+
+outputs.2.groupId=org.apache.maven.shared
+outputs.2.filename=maven-dependency-analyzer-1.18.0-source-release.zip
+outputs.2.length=314962
+outputs.2.checksums.sha512=d4009cca797f9d64701010677f900e6c804b2ece98b34807e078445dba51c2103f554aff181c4f7d6733b0cfae607a54f10603e3f1a9708b8e21b604c88a6b3a
+
+outputs.3.groupId=org.apache.maven.shared
+outputs.3.filename=maven-dependency-analyzer-1.18.0-sources.jar
+outputs.3.length=66783
+outputs.3.checksums.sha512=2402a04e9cd3cbc02d35efdff9e811765fc410a0cef1e30ba2f4dc34b12617c00ced83dbb27d2cf7da1bea2e6b7659d84ea5bdb3c8a2fcb0efcfb7c5fcb527e0
+
+outputs.4.groupId=org.apache.maven.shared
+outputs.4.filename=maven-dependency-analyzer-1.18.0-cyclonedx.xml
+outputs.4.length=94040
+outputs.4.checksums.sha512=af6a7c3c6a80ebfe76ccf509de103335e8cead75b432ae579d62bd4551c305cc7412d5415f11141ebffb5d6912143bf28d3b840a9380612d96452fd6f8a571ee
+
+outputs.5.groupId=org.apache.maven.shared
+outputs.5.filename=maven-dependency-analyzer-1.18.0-cyclonedx.json
+outputs.5.length=102142
+outputs.5.checksums.sha512=4d0345d9eab61b068b339c94802bc81f1f9f0c8c3cf2db290f200b09a3ab10672f838635a248633b6d1354e3ddf1c71c43900fcf6943822ccc589742f9d87dbd
