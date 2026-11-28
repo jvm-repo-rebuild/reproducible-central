@@ -13,8 +13,8 @@ Source code: [https://github.com/hibernate/hibernate-reactive.git](https://githu
 * [org.hibernate.reactive:hibernate-reactive-platform](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-platform/overview)
 </details>
 
-rebuilding **159 releases** of org.hibernate.reactive:hibernate-reactive-core:
-- **159** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **160 releases** of org.hibernate.reactive:hibernate-reactive-core:
+- **160** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -23,7 +23,7 @@ rebuilding **159 releases** of org.hibernate.reactive:hibernate-reactive-core:
 | [5.1.0.CR2](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.1.0.CR2/pom) | [gradle jdk25](hibernate-reactive-5.1.0.CR2.buildspec) | [result](hibernate-reactive-core-5.1.0.CR2.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.1.0.CR2.buildcompare) | | 2.2M |
 | [5.1.0.CR1](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.1.0.CR1/pom) | [gradle jdk25](hibernate-reactive-5.1.0.CR1.buildspec) | [result](hibernate-reactive-core-5.1.0.CR1.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.1.0.CR1.buildcompare) | | 2.2M |
 | [5.1.0.Beta1](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.1.0.Beta1/pom) | [gradle jdk25](hibernate-reactive-5.1.0.Beta1.buildspec) | [result](hibernate-reactive-core-5.1.0.Beta1.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.1.0.Beta1.buildcompare) | | 2.1M |
-| [5.0.0.Final](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.0.0.Final/pom) | | | |
+| [5.0.0.Final](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.0.0.Final/pom) | [gradle jdk25](hibernate-reactive-5.0.0.Final.buildspec) | [result](hibernate-reactive-core-5.0.0.Final.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.0.0.Final.buildcompare) | | 2.2M |
 | [5.0.0.CR2](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.0.0.CR2/pom) | [gradle jdk25](hibernate-reactive-5.0.0.CR2.buildspec) | [result](hibernate-reactive-core-5.0.0.CR2.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.0.0.CR2.buildcompare) | | 2.2M |
 | [5.0.0.CR1](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.0.0.CR1/pom) | [gradle jdk25](hibernate-reactive-5.0.0.CR1.buildspec) | [result](hibernate-reactive-core-5.0.0.CR1.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.0.0.CR1.buildcompare) | | 2.2M |
 | [5.0.0.Beta3](https://central.sonatype.com/artifact/org.hibernate.reactive/hibernate-reactive-core/5.0.0.Beta3/pom) | [gradle jdk25](hibernate-reactive-5.0.0.Beta3.buildspec) | [result](hibernate-reactive-core-5.0.0.Beta3.buildinfo): [4 :white_check_mark: ](hibernate-reactive-core-5.0.0.Beta3.buildcompare) | | 2.1M |
