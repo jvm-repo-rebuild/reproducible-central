@@ -1,0 +1,44 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=OpenFastTrace Product
+group-id=org.itsallcode.openfasttrace
+artifact-id=openfasttrace
+version=4.12.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/itsallcode/openfasttrace.git/openfasttrace-mc-deployable-parent/openfasttrace
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.toolchain.jdk=openjdk version "17.0.21.1" 2026-11-17:OpenJDK Runtime Environment (build 17.0.21.1+2-1-22.04.1-Ubuntu):OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-22.04.1-Ubuntu, mixed mode, sharing)
+
+# output
+
+outputs.0.groupId=org.itsallcode.openfasttrace
+outputs.0.filename=openfasttrace-4.12.0.pom
+outputs.0.length=4306
+outputs.0.checksums.sha512=78ced92831f3d848905d23f552e0a7dd67eb8bb787e4472fd902ebd988e2097a122cbefa92ab7f8e3c195056c883ccac62f08d253834470436f86ca740990dc3
+
+outputs.1.groupId=org.itsallcode.openfasttrace
+outputs.1.filename=openfasttrace-4.12.0.jar
+outputs.1.length=486806
+outputs.1.checksums.sha512=b06ab45094c40dcc5d500dfd029c88e8017c67a754d76175e79cb83b928c9bfaadec0378590058e93c350ec8933f8814aaaf795b8c36864cce9721fdc32d5bca
+
+outputs.2.groupId=org.itsallcode.openfasttrace
+outputs.2.filename=openfasttrace-4.12.0-sources.jar
+outputs.2.length=345525
+outputs.2.checksums.sha512=df12aafed74c357ce65288d93320045e78ad001145355a1709139fea461403ab18a1e5c90a6a14a03a2e76e68e581d7d9fb96b4038455318721b1ae14dbdcb98
+# ignored openfasttrace-4.12.0.spdx.json-ld.json
