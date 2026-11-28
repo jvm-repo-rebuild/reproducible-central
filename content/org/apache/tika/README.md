@@ -175,8 +175,8 @@ Source code: [https://github.com/apache/tika.git](https://github.com/apache/tika
 * [org.apache.tika:tika-xmp](https://central.sonatype.com/artifact/org.apache.tika/tika-xmp/overview)
 </details>
 
-rebuilding **30 releases** of org.apache.tika:tika:
-- **2** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **31 releases** of org.apache.tika:tika:
+- **3** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 28 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 8, 0 had all their differences removed :recycle:, 8 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
@@ -187,7 +187,7 @@ rebuilding **30 releases** of org.apache.tika:tika:
 | [4.0.0](https://central.sonatype.com/artifact/org.apache.tika/tika/4.0.0/pom) | | | |
 | [4.0.0-beta-1](https://central.sonatype.com/artifact/org.apache.tika/tika/4.0.0-beta-1/pom) | | | |
 | [4.0.0-alpha-1](https://central.sonatype.com/artifact/org.apache.tika/tika/4.0.0-alpha-1/pom) | [mvn jdk17](tika-4.0.0-alpha-1.buildspec) | [result](tika-4.0.0-alpha-1.buildinfo): [366 :white_check_mark:  7 :warning:](tika-4.0.0-alpha-1.buildcompare) | 6 :rotating_light: 1 :no_entry_sign: | 1.4G |
-| [3.4.0](https://central.sonatype.com/artifact/org.apache.tika/tika/3.4.0/pom) | | | |
+| [3.4.0](https://central.sonatype.com/artifact/org.apache.tika/tika/3.4.0/pom) | [mvn jdk25](tika-3.4.0.buildspec) | [result](tika-3.4.0.buildinfo): [339 :white_check_mark: ](tika-3.4.0.buildcompare) | | 1.7G |
 | [3.3.3](https://central.sonatype.com/artifact/org.apache.tika/tika/3.3.3/pom) | [mvn jdk21](tika-3.3.3.buildspec) | [result](tika-3.3.3.buildinfo): [337 :white_check_mark:  2 :warning:](tika-3.3.3.buildcompare) | 1 :recycle: 1 :no_entry_sign: | 1.7G |
 | [3.3.2](https://central.sonatype.com/artifact/org.apache.tika/tika/3.3.2/pom) | [mvn jdk11](tika-3.3.2.buildspec) | [result](tika-3.3.2.buildinfo): [329 :white_check_mark:  7 :warning:](tika-3.3.2.buildcompare) | 6 :rotating_light: 1 :no_entry_sign: | 1.7G |
 | [3.3.1](https://central.sonatype.com/artifact/org.apache.tika/tika/3.3.1/pom) | [mvn jdk25](tika-3.3.1.buildspec) | [result](tika-3.3.1.buildinfo): [329 :white_check_mark:  7 :warning:](tika-3.3.1.buildcompare) | 6 :rotating_light: 1 :no_entry_sign: | 1.7G |
