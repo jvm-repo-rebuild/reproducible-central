@@ -1,0 +1,72 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=JPMML-Transpiler
+group-id=org.jpmml
+artifact-id=jpmml-transpiler
+version=1.5.2
+
+# source information
+source.scm.uri=scm:git:git@github.com:jpmml/jpmml-transpiler.git
+source.scm.tag=1.5.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.33.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(com.google.guava:guava:(33.7.2-jre,));e(org.apache.commons:commons-math3:(3.6.1,));e(com.fasterxml.jackson.core:jackson-databind:(2.22.3,));e(com.fasterxml.jackson.core:jackson-annotations:(2.22,));e(com.google.guava:guava:(33.7.2-jre,));e(org.apache.commons:commons-math3:(3.6.1,));e(com.fasterxml.jackson.core:jackson-databind:(2.22.3,));e(com.fasterxml.jackson.core:jackson-annotations:(2.22,));e(com.fasterxml.jackson.core:jackson-annotations:(2.22,));e(com.google.guava:guava:(33.7.2-jre,));e(org.apache.commons:commons-math3:(3.6.1,));e(com.fasterxml.jackson.core:jackson-databind:(2.22.3,))
+mvn.aggregate.artifact-id=pmml-transpiler-example
+
+# aggregated output
+
+outputs.0.coordinates=org.jpmml:jpmml-transpiler
+
+outputs.0.0.groupId=org.jpmml
+outputs.0.0.filename=jpmml-transpiler-1.5.2.pom
+outputs.0.0.length=4640
+outputs.0.0.checksums.sha512=9a0c3512eec59ea48f7dd56927f951da01b1cdafaf021dcb7b722d78c774f36d889958dffe89c32c0e5d0a83a45534a6ca7888e08876a19b7c15abe1dc7bb211
+
+outputs.1.coordinates=org.jpmml:pmml-translator
+
+outputs.1.0.groupId=org.jpmml
+outputs.1.0.filename=pmml-translator-1.5.2.pom
+outputs.1.0.length=1430
+outputs.1.0.checksums.sha512=c2a3e8bfa88082fd4a5c8148371846cb877b3887ea0b6a58566566e5342a587ddc5b78a94db9494510e3ea2dfebd947bc3e22e3f081034ab09c947ab52c788d5
+
+outputs.1.1.groupId=org.jpmml
+outputs.1.1.filename=pmml-translator-1.5.2.jar
+outputs.1.1.length=274291
+outputs.1.1.checksums.sha512=a35e1761abbf7cde71fe16010849eb20697b06f0fa8bb2335bb2697859a93907bb28d21d66b508a1269715778b93fbca018ce204d00fc67b218e1776fe5ccf9b
+
+outputs.2.coordinates=org.jpmml:pmml-transpiler
+
+outputs.2.0.groupId=org.jpmml
+outputs.2.0.filename=pmml-transpiler-1.5.2.pom
+outputs.2.0.length=832
+outputs.2.0.checksums.sha512=186915159d32187197eb2766d47a95384c36ba6942bfa23d1c6b28d5c0a96808af4e101a759aebb6defd9a97fd1d656b8cec76ef1fdff5b3849ff018aec41edb
+
+outputs.2.1.groupId=org.jpmml
+outputs.2.1.filename=pmml-transpiler-1.5.2.jar
+outputs.2.1.length=16804
+outputs.2.1.checksums.sha512=490a93823d8d3ab275b756e0cbf9e35cbc7cd528e5619da25b6fe977a922cd30e71da7737e6b73c65ec4a006c153a5b89a9c8d3d0a2c6a4bba3f63f6f8984760
+
+outputs.3.coordinates=org.jpmml:pmml-transpiler-example
+
+outputs.3.0.groupId=org.jpmml
+outputs.3.0.filename=pmml-transpiler-example-1.5.2.pom
+outputs.3.0.length=1531
+outputs.3.0.checksums.sha512=863ef66c54c9dd5d8b4cce01c3e1bba2ea8e9e68247e3d070fb81685767c005d2df13d5ef79345b9b6a66ea0d55fb8335812ccec102e5213aba1af1de40be182
+
+outputs.3.1.groupId=org.jpmml
+outputs.3.1.filename=pmml-transpiler-example-1.5.2.jar
+outputs.3.1.length=5303
+outputs.3.1.checksums.sha512=4ef24133f1d02a2786faabf221100e16bcbaa13fd5436b500447b399ef4688fd5aeb468dee365cd9ee72ed01dc1f36ad5362c8189d896b9f6aeb74b8ca9b0bef
