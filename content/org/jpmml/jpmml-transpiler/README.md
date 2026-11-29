@@ -22,6 +22,7 @@ rebuilding **17 releases** of org.jpmml:jpmml-transpiler:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.5.2](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.2/pom) | | | |
 | [1.5.1](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.1/pom) | [mvn jdk11](jpmml-transpiler-1.5.1.buildspec) | [result](jpmml-transpiler-1.5.1.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.1.buildcompare) | 3 :recycle: | 276K |
 | [1.5.0](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.0/pom) | [mvn jdk11](jpmml-transpiler-1.5.0.buildspec) | [result](jpmml-transpiler-1.5.0.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.0.buildcompare) | 3 :recycle: | 276K |
 | [1.4.8](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.4.8/pom) | [mvn jdk11](jpmml-transpiler-1.4.8.buildspec) | [result](jpmml-transpiler-1.4.8.buildinfo): [3 :white_check_mark:  2 :warning:](jpmml-transpiler-1.4.8.buildcompare) | 2 :recycle: | 267K |
