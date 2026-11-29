@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/motlin/liftwizard.git](https://github.com/motlin/liftwizard.git)
 
-<details><summary>This project defines 189 modules:</summary>
+<details><summary>This project defines 191 modules:</summary>
 
 * [io.liftwizard:docs](https://central.sonatype.com/artifact/io.liftwizard/docs/overview)
 * [io.liftwizard:liftwizard](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/overview)
@@ -61,6 +61,7 @@ Source code: [https://github.com/motlin/liftwizard.git](https://github.com/motli
 * [io.liftwizard:liftwizard-config-enabled](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-enabled/overview)
 * [io.liftwizard:liftwizard-config-executor-service](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-executor-service/overview)
 * [io.liftwizard:liftwizard-config-graphql](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-graphql/overview)
+* [io.liftwizard:liftwizard-config-graphql-limits](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-graphql-limits/overview)
 * [io.liftwizard:liftwizard-config-h2](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-h2/overview)
 * [io.liftwizard:liftwizard-config-healthcheck-common-pool](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-healthcheck-common-pool/overview)
 * [io.liftwizard:liftwizard-config-liquibase-migration](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-config-liquibase-migration/overview)
@@ -109,6 +110,7 @@ Source code: [https://github.com/motlin/liftwizard.git](https://github.com/motli
 * [io.liftwizard:liftwizard-graphql-exception](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-exception/overview)
 * [io.liftwizard:liftwizard-graphql-finder-fetcher](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-finder-fetcher/overview)
 * [io.liftwizard:liftwizard-graphql-instrumentation](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-instrumentation/overview)
+* [io.liftwizard:liftwizard-graphql-instrumentation-limits](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-instrumentation-limits/overview)
 * [io.liftwizard:liftwizard-graphql-instrumentation-logging](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-instrumentation-logging/overview)
 * [io.liftwizard:liftwizard-graphql-instrumentation-metrics](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-instrumentation-metrics/overview)
 * [io.liftwizard:liftwizard-graphql-operation-fetcher](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-graphql-operation-fetcher/overview)
@@ -200,13 +202,13 @@ Source code: [https://github.com/motlin/liftwizard.git](https://github.com/motli
 * [io.liftwizard:liftwizard-uuid](https://central.sonatype.com/artifact/io.liftwizard/liftwizard-uuid/overview)
 </details>
 
-rebuilding **95 releases** of io.liftwizard:liftwizard:
-- **94** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **96 releases** of io.liftwizard:liftwizard:
+- **95** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 1 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.1.54](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/2.1.54/pom) | | | |
+| [2.1.54](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/2.1.54/pom) | [mvn jdk21](liftwizard-2.1.54.buildspec) | [result](liftwizard-2.1.54.buildinfo): [466 :white_check_mark: ](liftwizard-2.1.54.buildcompare) | | 17M |
 | [2.1.53](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/2.1.53/pom) | [mvn jdk21](liftwizard-2.1.53.buildspec) | [result](liftwizard-2.1.53.buildinfo): [460 :white_check_mark: ](liftwizard-2.1.53.buildcompare) | | 17M |
 | [2.1.52](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/2.1.52/pom) | [mvn jdk21](liftwizard-2.1.52.buildspec) | [result](liftwizard-2.1.52.buildinfo): [460 :white_check_mark: ](liftwizard-2.1.52.buildcompare) | | 17M |
 | [2.1.51](https://central.sonatype.com/artifact/io.liftwizard/liftwizard/2.1.51/pom) | [mvn jdk21](liftwizard-2.1.51.buildspec) | [result](liftwizard-2.1.51.buildinfo): [457 :white_check_mark: ](liftwizard-2.1.51.buildcompare) | | 17M |
