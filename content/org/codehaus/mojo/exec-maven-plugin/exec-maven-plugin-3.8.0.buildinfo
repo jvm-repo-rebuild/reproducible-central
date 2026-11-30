@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Exec Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=exec-maven-plugin
+version=3.8.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/exec-maven-plugin.git
+source.scm.tag=3.8.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.8
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=exec-maven-plugin-3.8.0.pom
+outputs.0.length=18619
+outputs.0.checksums.sha512=d83192127f3d9f5244945337589e113c38cfcd12343fe9b2b02d46a5f99813ed5c6b2c987bb4ebe7ec35791e7c2584a7322e94fb89c1b9cef24848ee490a06cd
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=exec-maven-plugin-3.8.0.jar
+outputs.1.length=120773
+outputs.1.checksums.sha512=6473f9ab5f9c21565f2ffe8f309ec98f054d35c3585695f994280135c29b0fd1876ab633a84df34335d700871fbee5276a85cc2611a2d192da645b66bf7d2ed1
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=exec-maven-plugin-3.8.0-source-release.zip
+outputs.2.length=423037
+outputs.2.checksums.sha512=bbebd9ca27b177c7c3ceb446d90a2bde3d71a0e85f3bfeb6e955b7d305e7008f3e17b7e8155b327aa6d7bd7646b9d81c9ba748e6d36787d961654c47fe555549
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=exec-maven-plugin-3.8.0-sources.jar
+outputs.3.length=69007
+outputs.3.checksums.sha512=64f1ed97b53547159415872ef2921c9fda4207a7252752e07d9944135118d9d2bd92ba38c5dfa9e7fa83ca7e8dc2a13470a6fb5f1f9518f855a9d166f51dde58
