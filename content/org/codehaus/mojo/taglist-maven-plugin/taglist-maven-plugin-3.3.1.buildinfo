@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Taglist Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=taglist-maven-plugin
+version=3.3.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/taglist-maven-plugin.git
+source.scm.tag=3.3.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=taglist-maven-plugin-3.3.1.pom
+outputs.0.length=11674
+outputs.0.checksums.sha512=be511e9e5befd97d4284c05811b1d2076ecbff7fadd33b0ce199002366d893145e0e80bd8d6e8218dafa9cbfa9aa7d49779132721381bb901376783345ee07ad
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=taglist-maven-plugin-3.3.1.jar
+outputs.1.length=53596
+outputs.1.checksums.sha512=ddf6b1f9ea8cfc4c228d8b5215e1ec688bb2cbd74e3903db482b6868e00fa31c44238868feafce4efcd60f663951d5826161c136e1a3a41d0e0a8943f3f56901
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=taglist-maven-plugin-3.3.1-source-release.zip
+outputs.2.length=99610
+outputs.2.checksums.sha512=8e6a1b664e04a3f52e7ebd2a458d98b8f6e4e78491463e4d1ffd00ec996f707bd64158c7f80f004fa6ee589e283a64943c8706e52c5bb1e02a114983ff350ac6
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=taglist-maven-plugin-3.3.1-sources.jar
+outputs.3.length=44380
+outputs.3.checksums.sha512=ec97a7e37cc6b9a97925e04ec7dbb660a3fd461f0b2a8f3d5de85d349aae9169907c096b00c9d0008182c7d67642e3c21356c7cac49cbb14663cc037d281b4ec
