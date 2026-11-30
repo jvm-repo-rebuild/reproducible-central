@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Wagon Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=wagon-maven-plugin
+version=3.2.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/wagon-maven-plugin.git
+source.scm.tag=3.2.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=wagon-maven-plugin-3.2.1.pom
+outputs.0.length=11265
+outputs.0.checksums.sha512=14f6d9580d83f0c7ccbb6b5da57c3eeba6c4122f54d50067d975fbbcfb07acdccb213c5e39e43eb60feb16892f12bdf90553d8e0150dcfe8d3d9cba6c711366a
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=wagon-maven-plugin-3.2.1.jar
+outputs.1.length=61195
+outputs.1.checksums.sha512=94fca31af58feb22d9a32fe55feae704e81f9223e45b00c2c83b378835df15d5eee23e0a43e0306a3b48c677adb02ee88096fe14f7b9e65116c13cea80b9242c
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=wagon-maven-plugin-3.2.1-source-release.zip
+outputs.2.length=103275
+outputs.2.checksums.sha512=475493f7401030f94864db8607ba8b9887b13593af04401c156adf8cb0efa5bdf5569156d52f55a7acfd8086c468a3fb0f8278fffb640945822809768162be9c
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=wagon-maven-plugin-3.2.1-sources.jar
+outputs.3.length=46853
+outputs.3.checksums.sha512=2c9eaab04b69e37828f32255568c610b025de9473f23cef9e250bc2483a36b03b4714d0b23a789d947145024f6d11ad00f79feb7242de5bf80f729ef62ca7d35
