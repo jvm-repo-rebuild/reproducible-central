@@ -14,13 +14,13 @@ Source code: [https://github.com/chains-project/maven-lockfile.git](https://gith
 * [io.github.chains-project:maven-lockfile-parent](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile-parent/overview)
 </details>
 
-rebuilding **121 releases** of io.github.chains-project:maven-lockfile:
-- **84** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **122 releases** of io.github.chains-project:maven-lockfile:
+- **85** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 37 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [6.0.0-beta-1](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile/6.0.0-beta-1/pom) | | | |
+| [6.0.0-beta-1](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile/6.0.0-beta-1/pom) | [mvn jdk17](maven-lockfile-6.0.0-beta-1.buildspec) | [result](maven-lockfile-6.0.0-beta-1.buildinfo): [6 :white_check_mark: ](maven-lockfile-6.0.0-beta-1.buildcompare) | | 700K |
 | [5.19.1](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile/5.19.1/pom) | [mvn jdk17](maven-lockfile-5.19.1.buildspec) | [result](maven-lockfile-5.19.1.buildinfo): [6 :white_check_mark: ](maven-lockfile-5.19.1.buildcompare) | | 700K |
 | [5.19.1-beta-2](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile/5.19.1-beta-2/pom) | [mvn jdk17](maven-lockfile-5.19.1-beta-2.buildspec) | [result](maven-lockfile-5.19.1-beta-2.buildinfo): [6 :white_check_mark: ](maven-lockfile-5.19.1-beta-2.buildcompare) | | 703K |
 | [5.19.1-beta-1](https://central.sonatype.com/artifact/io.github.chains-project/maven-lockfile/5.19.1-beta-1/pom) | [mvn jdk17](maven-lockfile-5.19.1-beta-1.buildspec) | [result](maven-lockfile-5.19.1-beta-1.buildinfo): [6 :white_check_mark: ](maven-lockfile-5.19.1-beta-1.buildcompare) | | 703K |
