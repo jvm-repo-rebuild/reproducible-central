@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=XML Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=xml-maven-plugin
+version=1.4.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/xml-maven-plugin.git
+source.scm.tag=1.4.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=xml-maven-plugin-1.4.1.pom
+outputs.0.length=10132
+outputs.0.checksums.sha512=4194984fd9278fc35b0e497ecfaa461e6dafd7f5ec2af98627f05bb6a46c42299133f16c880fabaaf04b7df8acb5065d43442995506af0d1b41c44aeb835bd55
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=xml-maven-plugin-1.4.1.jar
+outputs.1.length=70603
+outputs.1.checksums.sha512=647211e75dc1d00eef564b08c82a237ee04a8cef0cb837e306d4371b978b9775cefb94bc54da24b70f9dd15df23da108a3c133c1489b93e4cdff066e9b65d1a8
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=xml-maven-plugin-1.4.1-source-release.zip
+outputs.2.length=235881
+outputs.2.checksums.sha512=2cd53a40935c01078f7f20772ceec78ee09be282d2afdaa48320c80f0059e5c5e2723e0b3ca006ae006c7853ffc78c58b43848f07315433b3a97d447f49afb66
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=xml-maven-plugin-1.4.1-sources.jar
+outputs.3.length=42930
+outputs.3.checksums.sha512=414e7b052ec5f2ca670ad0254205d8fd318d7466a43ab4a55b3d39ce0533f6f2d411330dc5adeab79fb8177611c05b9e437152048fbcaaaeea6240ce6d9a9ee5
