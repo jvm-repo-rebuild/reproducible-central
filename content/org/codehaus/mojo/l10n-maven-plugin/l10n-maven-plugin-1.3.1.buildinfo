@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Localization Tools Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=l10n-maven-plugin
+version=1.3.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/l10n-maven-plugin.git
+source.scm.tag=1.3.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=l10n-maven-plugin-1.3.1.pom
+outputs.0.length=6558
+outputs.0.checksums.sha512=0ca20f3a192659c764e68312ee9a462761391ad246b984fb3d1956cfed902cd3ba36d74876fa91b50dcc7b03c912fa06fac17884a4b433605763d42f1deacb06
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=l10n-maven-plugin-1.3.1.jar
+outputs.1.length=30148
+outputs.1.checksums.sha512=23b69bd8c219b83094ec52a7dbc37f5639f88702797ec94f2fc95a0b100b08bf2dfa5ff93d59ab836f448dad7c9cc145591e380d35940767bdaa0013a3bcea86
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=l10n-maven-plugin-1.3.1-source-release.zip
+outputs.2.length=26361
+outputs.2.checksums.sha512=8e4d4777cc9412ccb65dbdf4a278632ea6038915b07523736e595b03506f14e0bb6acd6c69b93639df57779b153b86baf61dd2798b499154cfcfa3ddea136b84
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=l10n-maven-plugin-1.3.1-sources.jar
+outputs.3.length=15815
+outputs.3.checksums.sha512=355d8101d98cc4b991e001ed9ac360f8a8d5f34f18c63f0245b1cf2fcb5f0e77e14aca62b101af62a861ec6eae8a3f1721aec33f7f4f1311e3ba3d63214be471
