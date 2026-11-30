@@ -12,7 +12,7 @@ jdk=11
 newline=lf
 umask=022
 
-command="mvn -Prelease,deploy,src clean package -DskipTests -Dmaven.javadoc.skip -Dgpg.skip -Dcompare.ignore='org.apache.karaf/manual-*.jar'"
+command="mvn -Prelease,deploy,src clean package -DskipTests -Dmaven.javadoc.skip -Dgpg.skip -buildinfo.ignore='org.apache.karaf/manual-*.jar'"
 buildinfo=target/${artifactId}-${version}.buildinfo
 
 #diffoscope=${artifactId}-${version}.diffoscope
