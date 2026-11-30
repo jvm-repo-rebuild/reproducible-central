@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/apache/nifi.git](https://github.com/apache/nifi.git)
 
-<details><summary>This project defines 972 modules:</summary>
+<details><summary>This project defines 984 modules:</summary>
 
 * [org.apache.nifi.minifi:minifi](https://central.sonatype.com/artifact/org.apache.nifi.minifi/minifi/overview)
 * [org.apache.nifi.minifi:minifi-assembly](https://central.sonatype.com/artifact/org.apache.nifi.minifi/minifi-assembly/overview)
@@ -228,8 +228,13 @@ Source code: [https://github.com/apache/nifi.git](https://github.com/apache/nifi
 * [org.apache.nifi:nifi-confluent-platform-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-platform-nar/overview)
 * [org.apache.nifi:nifi-confluent-platform-schema-api](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-platform-schema-api/overview)
 * [org.apache.nifi:nifi-confluent-protobuf-antlr-parser](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-protobuf-antlr-parser/overview)
+* [org.apache.nifi:nifi-confluent-protobuf-message-index-writer](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-protobuf-message-index-writer/overview)
 * [org.apache.nifi:nifi-confluent-protobuf-message-name-resolver](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-protobuf-message-name-resolver/overview)
 * [org.apache.nifi:nifi-confluent-schema-registry-service](https://central.sonatype.com/artifact/org.apache.nifi/nifi-confluent-schema-registry-service/overview)
+* [org.apache.nifi:nifi-connector-change-version-v1](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-change-version-v1/overview)
+* [org.apache.nifi:nifi-connector-change-version-v1-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-change-version-v1-nar/overview)
+* [org.apache.nifi:nifi-connector-change-version-v2](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-change-version-v2/overview)
+* [org.apache.nifi:nifi-connector-change-version-v2-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-change-version-v2-nar/overview)
 * [org.apache.nifi:nifi-connector-common](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-common/overview)
 * [org.apache.nifi:nifi-connector-mock](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-mock/overview)
 * [org.apache.nifi:nifi-connector-mock-api](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-mock-api/overview)
@@ -240,6 +245,10 @@ Source code: [https://github.com/apache/nifi.git](https://github.com/apache/nifi
 * [org.apache.nifi:nifi-connector-mock-test-bundle](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-mock-test-bundle/overview)
 * [org.apache.nifi:nifi-connector-mock-test-connectors](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-mock-test-connectors/overview)
 * [org.apache.nifi:nifi-connector-mock-test-connectors-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-mock-test-connectors-nar/overview)
+* [org.apache.nifi:nifi-connector-upgrade-drain-v1](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-upgrade-drain-v1/overview)
+* [org.apache.nifi:nifi-connector-upgrade-drain-v1-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-upgrade-drain-v1-nar/overview)
+* [org.apache.nifi:nifi-connector-upgrade-drain-v2](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-upgrade-drain-v2/overview)
+* [org.apache.nifi:nifi-connector-upgrade-drain-v2-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connector-upgrade-drain-v2-nar/overview)
 * [org.apache.nifi:nifi-connectors](https://central.sonatype.com/artifact/org.apache.nifi/nifi-connectors/overview)
 * [org.apache.nifi:nifi-content-viewer-utils](https://central.sonatype.com/artifact/org.apache.nifi/nifi-content-viewer-utils/overview)
 * [org.apache.nifi:nifi-couchbase-bundle](https://central.sonatype.com/artifact/org.apache.nifi/nifi-couchbase-bundle/overview)
@@ -388,6 +397,9 @@ Source code: [https://github.com/apache/nifi.git](https://github.com/apache/nifi
 * [org.apache.nifi:nifi-geohash-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-geohash-nar/overview)
 * [org.apache.nifi:nifi-geohash-processors](https://central.sonatype.com/artifact/org.apache.nifi/nifi-geohash-processors/overview)
 * [org.apache.nifi:nifi-git-flow-registry](https://central.sonatype.com/artifact/org.apache.nifi/nifi-git-flow-registry/overview)
+* [org.apache.nifi:nifi-gitea-bundle](https://central.sonatype.com/artifact/org.apache.nifi/nifi-gitea-bundle/overview)
+* [org.apache.nifi:nifi-gitea-extensions](https://central.sonatype.com/artifact/org.apache.nifi/nifi-gitea-extensions/overview)
+* [org.apache.nifi:nifi-gitea-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-gitea-nar/overview)
 * [org.apache.nifi:nifi-github-bundle](https://central.sonatype.com/artifact/org.apache.nifi/nifi-github-bundle/overview)
 * [org.apache.nifi:nifi-github-extensions](https://central.sonatype.com/artifact/org.apache.nifi/nifi-github-extensions/overview)
 * [org.apache.nifi:nifi-github-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-github-nar/overview)
@@ -983,14 +995,14 @@ Source code: [https://github.com/apache/nifi.git](https://github.com/apache/nifi
 * [org.apache.nifi:nifi-zendesk-services-nar](https://central.sonatype.com/artifact/org.apache.nifi/nifi-zendesk-services-nar/overview)
 </details>
 
-rebuilding **39 releases** of org.apache.nifi:nifi:
+rebuilding **40 releases** of org.apache.nifi:nifi:
 - **0** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 39 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 10, 0 had all their differences removed :recycle:, 10 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 40 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 11, 0 had all their differences removed :recycle:, 11 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.13.0](https://central.sonatype.com/artifact/org.apache.nifi/nifi/2.13.0/pom) | | | |
+| [2.13.0](https://central.sonatype.com/artifact/org.apache.nifi/nifi/2.13.0/pom) | [mvn jdk21 osx aarm64](nifi-2.13.0.buildspec) | [result](nifi-2.13.0.buildinfo): [1847 :white_check_mark:  3 :warning:](nifi-2.13.0.buildcompare) | 3 :rotating_light: | 1.7G |
 | [2.12.0](https://central.sonatype.com/artifact/org.apache.nifi/nifi/2.12.0/pom) | [mvn jdk21 osx aarm64](nifi-2.12.0.buildspec) | [result](nifi-2.12.0.buildinfo): [1813 :white_check_mark:  3 :warning:](nifi-2.12.0.buildcompare) [:mag:](nifi-2.12.0.diffoscope) | 2 :rotating_light: 1 :no_entry_sign: | 1.7G |
 | [2.11.0](https://central.sonatype.com/artifact/org.apache.nifi/nifi/2.11.0/pom) | [mvn jdk21 osx aarm64](nifi-2.11.0.buildspec) | [result](nifi-2.11.0.buildinfo): [1800 :white_check_mark:  9 :warning:](nifi-2.11.0.buildcompare) [:memo:](https://github.com/apache/nifi/releases/tag/rel%2Fnifi-2.12.0) | 6 :rotating_light: 3 :no_entry_sign: | 1.7G |
 | [2.10.0](https://central.sonatype.com/artifact/org.apache.nifi/nifi/2.10.0/pom) | [mvn jdk21 osx aarm64](nifi-2.10.0.buildspec) | [result](nifi-2.10.0.buildinfo): [1805 :white_check_mark:  11 :warning:](nifi-2.10.0.buildcompare) | 6 :rotating_light: 5 :no_entry_sign: | 1.7G |
