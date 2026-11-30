@@ -1,0 +1,17 @@
+version=4.12.1
+ok=1
+ko=2
+ignored=1
+okFiles="openfasttrace-4.12.1.pom"
+koFiles="openfasttrace-4.12.1.jar openfasttrace-4.12.1-sources.jar"
+ignoredFiles="openfasttrace-4.12.1.spdx.json-ld.json"
+reference_java_version="17 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# diffoscope product/target/reference/org.itsallcode.openfasttrace/openfasttrace-4.12.1.jar product/target/openfasttrace-4.12.1.jar
+# diffoscope product/target/reference/org.itsallcode.openfasttrace/openfasttrace-4.12.1-sources.jar product/target/openfasttrace-4.12.1-sources.jar
+stabilize_ok=2
+stabilize_ko=0
+stabilize_ignored=0
+stabilize_okFiles="openfasttrace-4.12.1.jar.stabilized openfasttrace-4.12.1-sources.jar.stabilized"
+stabilize_koFiles=""
+stabilize_ignoredFiles=""
