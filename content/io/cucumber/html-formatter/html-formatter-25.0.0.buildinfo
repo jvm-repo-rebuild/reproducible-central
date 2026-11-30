@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Cucumber HTML Formatter
+group-id=io.cucumber
+artifact-id=html-formatter
+version=25.0.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/cucumber/html-formatter.git
+source.scm.tag=v25.0.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(io.cucumber:messages:(35.0.0,));e(org.jspecify:jspecify:(1.0.1,))
+
+# output
+
+outputs.0.groupId=io.cucumber
+outputs.0.filename=html-formatter-25.0.0.pom
+outputs.0.length=7497
+outputs.0.checksums.sha512=986fbf627e66aee55037e10467540dc63fb40289fdb2dafc45607e2c8b1d69940a1f42d3e6d5d55a351fa1af576df2c23378f60544607a6d93803c0912ec7a0a
+
+outputs.1.groupId=io.cucumber
+outputs.1.filename=html-formatter-25.0.0.jar
+outputs.1.length=298008
+outputs.1.checksums.sha512=0c1edc9d8888d5affdac9512d036bde828813aef18c1d1b0602bd955e81a9fe393a239b97b671efd8887a98726ca18517adf1f23014533c67662c0ebfc54a935
+
+outputs.2.groupId=io.cucumber
+outputs.2.filename=html-formatter-25.0.0-sources.jar
+outputs.2.length=293146
+outputs.2.checksums.sha512=dac255e9bc99c0365b5a314b19cb70e0056703b73f2265e942f5290c547ef918b752f892418f93a9a0832719e21837465fff5b8232802374c16a725d37098ec8
