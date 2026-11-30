@@ -3,8 +3,8 @@
   <groupId>org.codehaus.mojo</groupId>
   <artifactId>taglist-maven-plugin</artifactId>
   <versioning>
-    <latest>3.3.0</latest>
-    <release>3.3.0</release>
+    <latest>3.3.1</latest>
+    <release>3.3.1</release>
     <versions>
       <version>2.0-beta-1</version>
       <version>2.0</version>
@@ -19,7 +19,8 @@
       <version>3.2.2</version>
       <version>3.2.3</version>
       <version>3.3.0</version>
+      <version>3.3.1</version>
     </versions>
-    <lastUpdated>20261107174756</lastUpdated>
+    <lastUpdated>20261129210855</lastUpdated>
   </versioning>
 </metadata>

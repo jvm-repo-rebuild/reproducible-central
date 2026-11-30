@@ -271,7 +271,7 @@ Reproducible Builds for Maven Central Repository
 | | [jdplus-main](../content/eu/europa/ec/joinup/sat/jdplus-main/README.md) | 11 | 11 :warning: |
 | | [jdplus-nowcasting](../content/eu/europa/ec/joinup/sat/jdplus-nowcasting/README.md) | 1 | 1 :white_check_mark: |
 | | [jwsacruncher](../content/eu/europa/ec/joinup/sat/jwsacruncher/README.md) | 2 | 2 :white_check_mark: |
-| eu.europa.ted.eforms | [eforms-core-java](../content/eu/europa/ted/eforms/eforms-core-java/README.md) | 15 | 7 :white_check_mark: / 8 :warning: |
+| eu.europa.ted.eforms | [eforms-core-java](../content/eu/europa/ted/eforms/eforms-core-java/README.md) | 16 | 7 :white_check_mark: / 9 :warning: |
 | | [eforms-sdk](../content/eu/europa/ted/eforms/eforms-sdk/README.md) | 58 | 42 :white_check_mark: / 16 :warning: |
 | | [eforms-sdk-analyzer](../content/eu/europa/ted/eforms/eforms-sdk-analyzer/README.md) | 6 | 6 :warning: |
 | | [efx-toolkit-java](../content/eu/europa/ted/eforms/efx-toolkit-java/README.md) | 10 | 10 :warning: |
@@ -295,7 +295,7 @@ Reproducible Builds for Maven Central Repository
 | fr.marcwrobel | [jbanking](../content/fr/marcwrobel/jbanking/README.md) | 3 | 3 :white_check_mark: |
 | fr.vidal.oss | [atom-jaxb](../content/fr/vidal/oss/README.md) | 7 | 4 :white_check_mark: / 3 :warning: |
 | io.jooby | [jooby](../content/io/jooby/README.md) | 90 | 37 :white_check_mark: / 53 :warning: |
-| io.liftwizard | [liftwizard](../content/io/liftwizard/README.md) | 95 | 94 :white_check_mark: / 1 :warning: |
+| io.liftwizard | [liftwizard](../content/io/liftwizard/README.md) | 96 | 95 :white_check_mark: / 1 :warning: |
 | io.quarkus | [quarkus-project](../content/io/quarkus/README.md) | 234 | 234 :warning: |
 | io.trino | [trino](../content/io/trino/README.md) | 32 | 25 :white_check_mark: / 7 :warning: |
 | io.airlift | [airbase](../content/io/airlift/airbase/README.md) | 273 | 266 :white_check_mark: / 7 :warning: |
@@ -477,7 +477,7 @@ Reproducible Builds for Maven Central Repository
 | org.apache.isis | [isis-parent](../content/org/apache/isis/README.md) | 1 | 1 :warning: |
 | org.apache | [jdo](../content/org/apache/jdo/README.md) | 2 | 2 :warning: |
 | org.apache.johnzon | [johnzon](../content/org/apache/johnzon/README.md) | 5 | 3 :white_check_mark: / 2 :warning: |
-| org.apache.jspwiki | [jspwiki-builder](../content/org/apache/jspwiki/README.md) | 13 | 1 :white_check_mark: / 12 :warning: |
+| org.apache.jspwiki | [jspwiki-builder](../content/org/apache/jspwiki/README.md) | 15 | 1 :white_check_mark: / 14 :warning: |
 | org.apache.mina | [mina-parent](../content/org/apache/mina/README.md) | 21 | 9 :white_check_mark: / 12 :warning: |
 | org.apache.orc | [orc](../content/org/apache/orc/README.md) | 43 | 25 :white_check_mark: / 18 :warning: |
 | org.apache.ozone | [ozone-main](../content/org/apache/ozone/README.md) | 2 | 2 :warning: |
@@ -877,7 +877,7 @@ Reproducible Builds for Maven Central Repository
 | | [jpmml-sklearn](../content/org/jpmml/jpmml-sklearn/README.md) | 55 | 11 :white_check_mark: / 44 :warning: |
 | | [jpmml-sparkml](../content/org/jpmml/jpmml-sparkml/README.md) | 67 | 18 :white_check_mark: / 49 :warning: |
 | | [jpmml-statsmodels](../content/org/jpmml/jpmml-statsmodels/README.md) | 21 | 3 :white_check_mark: / 18 :warning: |
-| | [jpmml-transpiler](../content/org/jpmml/jpmml-transpiler/README.md) | 17 | 6 :white_check_mark: / 11 :warning: |
+| | [jpmml-transpiler](../content/org/jpmml/jpmml-transpiler/README.md) | 18 | 6 :white_check_mark: / 12 :warning: |
 | | [jpmml-xgboost](../content/org/jpmml/jpmml-xgboost/README.md) | 17 | 2 :white_check_mark: / 15 :warning: |
 | | [minify-maven-plugin](../content/org/jpmml/minify-maven-plugin/README.md) | 2 | 1 :white_check_mark: / 1 :warning: |
 | | [packager-maven-plugin](../content/org/jpmml/packager-maven-plugin/README.md) | 3 | 1 :white_check_mark: / 2 :warning: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 13 | 13 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13121** | **9766** :white_check_mark:<br>**3355** :warning: |
+| **Count:** | **982** | **13126** | **9767** :white_check_mark:<br>**3359** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1013,7 +1013,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      35 mvn         7
    1583 mvn         8
       1 mvn         9
-   1757 mvn        11
+   1758 mvn        11
       2 mvn        11.0.19
       1 mvn        11.0.21
       1 mvn        11.0.22
@@ -1088,14 +1088,14 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     236 mvn-3.9.11   8
     128 mvn-3.9.11  11
     334 mvn-3.9.11  17
-    466 mvn-3.9.11  21
+    467 mvn-3.9.11  21
       5 mvn-3.9.11  22
       3 mvn-3.9.11  24
     130 mvn-3.9.11  25
       3 mvn-3.9.11  26
      49 mvn-3.9.12   8
-     59 mvn-3.9.12  11
-    173 mvn-3.9.12  17
+     60 mvn-3.9.12  11
+    175 mvn-3.9.12  17
     486 mvn-3.9.12  21
      11 mvn-3.9.12  22
      23 mvn-3.9.12  24

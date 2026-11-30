@@ -13,6 +13,7 @@ rebuilding **7 releases** of org.codehaus.mojo:build-helper-maven-plugin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.9.0](https://central.sonatype.com/artifact/org.codehaus.mojo/build-helper-maven-plugin/3.9.0/pom) | | | |
 | [3.8.0](https://central.sonatype.com/artifact/org.codehaus.mojo/build-helper-maven-plugin/3.8.0/pom) | [mvn jdk25](build-helper-maven-plugin-3.8.0.buildspec) | [result](build-helper-maven-plugin-3.8.0.buildinfo): [4 :white_check_mark: ](build-helper-maven-plugin-3.8.0.buildcompare) | | 321K |
 | [3.7.0](https://central.sonatype.com/artifact/org.codehaus.mojo/build-helper-maven-plugin/3.7.0/pom) | [mvn jdk25](build-helper-maven-plugin-3.7.0.buildspec) | [result](build-helper-maven-plugin-3.7.0.buildinfo): [4 :white_check_mark: ](build-helper-maven-plugin-3.7.0.buildcompare) | | 332K |
 | [3.6.2](https://central.sonatype.com/artifact/org.codehaus.mojo/build-helper-maven-plugin/3.6.2/pom) | [mvn jdk11](build-helper-maven-plugin-3.6.2.buildspec) | [result](build-helper-maven-plugin-3.6.2.buildinfo): [4 :white_check_mark: ](build-helper-maven-plugin-3.6.2.buildcompare) | | 318K |
