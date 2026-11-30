@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Maven Flatten Plugin
+group-id=org.codehaus.mojo
+artifact-id=flatten-maven-plugin
+version=1.10.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/flatten-maven-plugin.git
+source.scm.tag=1.10.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.1
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=flatten-maven-plugin-1.10.1.pom
+outputs.0.length=11161
+outputs.0.checksums.sha512=5c6c875cead1a23708958e18d88cb9333818d03c6e9d4fefdf4f579204df8646976bcc6652456e247ba52b32395b671bf5e8d39127137143f9c918646ce2cfb3
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=flatten-maven-plugin-1.10.1.jar
+outputs.1.length=144838
+outputs.1.checksums.sha512=ef378163ee6bbb95906d325d0ee3b0612dfbabb5ae2d8fbcf372217875720765e9dfe54238e2546be7eb4accc752a9a7336e42dc52be5595e28dc487ed4ce6a4
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=flatten-maven-plugin-1.10.1-source-release.zip
+outputs.2.length=419714
+outputs.2.checksums.sha512=f43ed70fa7b9779764ee93f0f4b81213ee05024d596e57ca93e2d97b32a05977eb59b84a0151cbf3d8a82270f8d19166f1d4a368f862698018a9a0fbae274054
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=flatten-maven-plugin-1.10.1-sources.jar
+outputs.3.length=70053
+outputs.3.checksums.sha512=5e0c41a0bc939cc79d1ff6b7376ec72d175ca7f3cd4fdb9b634637600b1b28a9b43c08b8553a6179013a8b9b702b9f103792b822a188ea72624e5211f7db4705
