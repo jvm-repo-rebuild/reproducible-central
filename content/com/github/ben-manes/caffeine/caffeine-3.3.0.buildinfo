@@ -8,76 +8,60 @@ os.name=lf
 
 outputs.1.coordinates=com.github.ben-manes.caffeine:caffeine
 
-outputs.1.0.filename=caffeine-3.3.0-SNAPSHOT-sources.jar
+outputs.1.0.filename=caffeine-3.3.0-sources.jar
 outputs.1.0.length=831916
 outputs.1.0.checksums.sha512=7529ed9196a3c4e51045b406d3680edd4c78de77aa23d899764bfcdf2c3ac2311c6a6e527d4c693579606c3346428be1624ff7c2665e968f570e48144d0c975e
 
-outputs.1.1.filename=caffeine-3.3.0-SNAPSHOT.jar
-outputs.1.1.length=1064529
-outputs.1.1.checksums.sha512=60b48f667509c4347d9fcd0b92daad6e7a773b693d0ff7dfef28fa5a298a2a8796e015b04d81d0decd4e0e00ea6e82a962cddf7136c6743838941489ac74cc97
+outputs.1.1.filename=caffeine-3.3.0.jar
+outputs.1.1.length=1064504
+outputs.1.1.checksums.sha512=326c53cd70527c0bc32d4d14d5edd14c6b4ee658c8bf2a98f8db9491c11cf9b7903522d417f4a33580ef9ea5133daacf63a2a0f36c91b3e9aeee61adb16b3c02
 
-outputs.1.2.filename=caffeine-3.3.0-SNAPSHOT.pom
-outputs.1.2.length=2068
-outputs.1.2.checksums.sha512=9c26a91e7b1076b8d4152de6facb31c51af0a02fef4b412685ce530f562101167e536c1282ac8bd9f80367c30ff9139c848967a9543e03409b8e3e4905cf3cd4
-
-outputs.1.3.filename=maven-metadata-local.xml
-outputs.1.3.length=1300
-outputs.1.3.checksums.sha512=d9637a699031f3b824688517636ff0aea1a17a1f042203b3bc996ef79c9dc53b61b4610553d884095fed64695651cdca6b68d3a741c3774a04802ccf7a038d6a
+outputs.1.2.filename=caffeine-3.3.0.pom
+outputs.1.2.length=2059
+outputs.1.2.checksums.sha512=49ea84dde410796e8fc132d9e11e2ccb216fb391a152e9552a191864089d7b22677f27e24cca2517325aa9dee8f57460de98795ec808f4f6cb0db79f5ebd4b05
 
 
 outputs.2.coordinates=com.github.ben-manes.caffeine:guava
 
-outputs.2.0.filename=guava-3.3.0-SNAPSHOT-sources.jar
+outputs.2.0.filename=guava-3.3.0-sources.jar
 outputs.2.0.length=8381
 outputs.2.0.checksums.sha512=b64c97a85f7978c177a5ee9c5a43da6dd5b890a212da5ef1f09298aed0e73e31ab0978e67e8e1af582b5e450eff6b97658b7d82c97a6e1e2be00e36c0b0e8215
 
-outputs.2.1.filename=guava-3.3.0-SNAPSHOT.jar
-outputs.2.1.length=30446
-outputs.2.1.checksums.sha512=cf977cc4540d10879d16d9325d5dade0b74a877b29a9df815c8f49133ca231a3a40c688fbc3ac24383f674f270d167d9108cc2fbc3d1c730f3b7f8e7bfea7306
+outputs.2.1.filename=guava-3.3.0.jar
+outputs.2.1.length=30419
+outputs.2.1.checksums.sha512=17d10b45edf5b742c92dd0f9166df130f16b44d25e074c855311a8a5f4c82d3b90fd053000b2dc203a8d48cdaf97e401026b74375f1fc266d63fc8c5f6a21708
 
-outputs.2.2.filename=guava-3.3.0-SNAPSHOT.pom
-outputs.2.2.length=2072
-outputs.2.2.checksums.sha512=1011c2a07b17e2423f8bd82c66c6d4a7e2689ae368c7a68ef1c165fa262eaf24575430ca8be7425ebba2e177e8c36d19ad0c75be9e8cdc2e9904090d4af7ac8a
-
-outputs.2.3.filename=maven-metadata-local.xml
-outputs.2.3.length=1297
-outputs.2.3.checksums.sha512=0cd1ae645b13e1a538208aa34c7f41f08cdacae7457964689b82098cacd35904797bc0c946ad4bea04f71d011bf7f935c41a87a185db0ef9c14ae21694c05216
+outputs.2.2.filename=guava-3.3.0.pom
+outputs.2.2.length=2054
+outputs.2.2.checksums.sha512=2cebdc6f45db16774381e4d5c25da789dc53d8b8ec6f94572a9813e80fb0c2810b9d35ed1aa72bd86d5dc2d8c8b95a37192703302b355fbeb7a8cd5ef5c78852
 
 
 outputs.3.coordinates=com.github.ben-manes.caffeine:jcache
 
-outputs.3.0.filename=jcache-3.3.0-SNAPSHOT-sources.jar
+outputs.3.0.filename=jcache-3.3.0-sources.jar
 outputs.3.0.length=68193
 outputs.3.0.checksums.sha512=ac37736753b23e9a706a44ae0e82d69970b19a836b5400b54af8ad4e6a2704f0d7c774548ea19c986615da001486beafc82195af803f708033e2f3532e092cf9
 
-outputs.3.1.filename=jcache-3.3.0-SNAPSHOT.jar
-outputs.3.1.length=129996
-outputs.3.1.checksums.sha512=463d73b01f32566ef3a571dc38832dbc194733f4e8a3f2d0fde3a398927462415b68e86458cf84fbaa3cf38e9acf5c81b197d0a2acce35dc94957467d055f20b
+outputs.3.1.filename=jcache-3.3.0.jar
+outputs.3.1.length=129982
+outputs.3.1.checksums.sha512=8e5b743f23008b0e34f88c2504d68a62d6690ac87cdf12e9ac43817fca918031bca36f3b751435dc24d443640079beee0d961c19fcf1424bbe0cbe89320e393f
 
-outputs.3.2.filename=jcache-3.3.0-SNAPSHOT.pom
-outputs.3.2.length=2622
-outputs.3.2.checksums.sha512=336d1fb459a81c03a7e78d5ac7cf9da0bedc47d47590cac86510ba56fa8f44c5ff45d9e1ffe210ed2408f5b7f1f7bf2ae61046a9c67abe1b3a22aa3b5c713c8a
-
-outputs.3.3.filename=maven-metadata-local.xml
-outputs.3.3.length=1298
-outputs.3.3.checksums.sha512=7885fdd32dc35ede5589245352e2cf4489553e28651bb9cfdb045d80271439a838b4f446cec214e8661d742dadf3266f43dc828e09e16d1458e7d725eff8bb25
+outputs.3.2.filename=jcache-3.3.0.pom
+outputs.3.2.length=2604
+outputs.3.2.checksums.sha512=dd3a596d3bcf478c5a9ce14e1bd0b9353de93489174e8cf5fe768ac659a729f4bfd473eb5f7d71de8c816f67d701862bda4c632928e90e6537a8666e95309609
 
 
 outputs.4.coordinates=com.github.ben-manes.caffeine:simulator
 
-outputs.4.0.filename=maven-metadata-local.xml
-outputs.4.0.length=1301
-outputs.4.0.checksums.sha512=53b42e91785fc02c47147149152b050457fe19456a0f5bf8b2266b25cf125cba3c5c3f8748210551a47fe348cbdd81d1a5682c9a6841f2a207b74b8488e23954
+outputs.4.0.filename=simulator-3.3.0-sources.jar
+outputs.4.0.length=352912
+outputs.4.0.checksums.sha512=d4013615f8f3ccc5340c786cbe3a7c1ba05307372a2d426ba3a2eb84f94f022701c2413f8d0542430b42eaff7580ae1e51bb3673852803c9b815aa51c595944f
 
-outputs.4.1.filename=simulator-3.3.0-SNAPSHOT-sources.jar
-outputs.4.1.length=352912
-outputs.4.1.checksums.sha512=d4013615f8f3ccc5340c786cbe3a7c1ba05307372a2d426ba3a2eb84f94f022701c2413f8d0542430b42eaff7580ae1e51bb3673852803c9b815aa51c595944f
+outputs.4.1.filename=simulator-3.3.0.jar
+outputs.4.1.length=657446
+outputs.4.1.checksums.sha512=06c04b4e717a8d0537a1d3381218350696aa7b9cae16523d11839aa2fac55f1e512b2b268d83d2eab68ad8552078c8df394dfa92b8698859a883d29b67bef90b
 
-outputs.4.2.filename=simulator-3.3.0-SNAPSHOT.jar
-outputs.4.2.length=657461
-outputs.4.2.checksums.sha512=b308aa0ab1ca4c037c7741a54a7e282c0161f846ddf8516172b8c0f8f0b78758e5323f460899bfbc3d6be352e28090f944afd6ab0d7132d7f6e6ae34adc0e248
-
-outputs.4.3.filename=simulator-3.3.0-SNAPSHOT.pom
-outputs.4.3.length=7083
-outputs.4.3.checksums.sha512=bd4f77322cd94c32232d9b2756b53ff92174fbd3ed2225d6c1bfc59f89d6e4aaab2b7d7cf2f2a0ef67a456044cd53a56d1b5504ccb6fcb7625917817133d488f
+outputs.4.2.filename=simulator-3.3.0.pom
+outputs.4.2.length=7065
+outputs.4.2.checksums.sha512=fbe4cc14ac2e093f560f9c8e793bae2737c7ec775c2f720ef7bc17e9cac278525139e26525437683e1fa25a06dec872d6fde841c4f384f9dabd80497eb80440d
 
