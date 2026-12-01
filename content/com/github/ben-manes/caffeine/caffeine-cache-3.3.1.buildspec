@@ -10,7 +10,7 @@ tool=gradle
 jdk=25
 newline=lf
 
-command="./gradlew clean assemble -x test -x signMavenPublication --no-daemon --no-build-cache publishToMavenLocal -P release"
+command="./gradlew clean assemble -x test -x signMavenPublication --no-daemon --no-build-cache publishToMavenLocal -P version.release=true"
 buildinfo=${artifactId}-${version}.buildinfo
 
 #diffoscope=${artifactId}-${version}.diffoscope
