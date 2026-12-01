@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Sling API
+group-id=org.apache.sling
+artifact-id=org.apache.sling.api
+version=3.0.4
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/sling-org-apache-sling-api.git
+source.scm.tag=org.apache.sling.api-3.0.4
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=org.apache.sling
+outputs.0.filename=org.apache.sling.api-3.0.4.pom
+outputs.0.length=7135
+outputs.0.checksums.sha512=0f94107eb136a1f9c70c3a2bd908ece1f0b59f15b313df1bcc8de7728c380d846f403d0900c964a73a4fb9df7519279181c338d247f8f54b76789a3a11265700
+
+outputs.1.groupId=org.apache.sling
+outputs.1.filename=org.apache.sling.api-3.0.4.jar
+outputs.1.length=263217
+outputs.1.checksums.sha512=b3b59873dd66550461311c3bad66451ad26613f4b5a78eeed083389081bad2f356eaf5163eef2015250a1d6fb63ad2083640c33c2b50334c215701aec17814fd
+
+outputs.2.groupId=org.apache.sling
+outputs.2.filename=org.apache.sling.api-3.0.4-source-release.zip
+outputs.2.length=441068
+outputs.2.checksums.sha512=711891f33f40f210df4c02c8f92c3a0e75c242d1287e8464630b31ccf18091a475d45d3bdd38d8033ae22ef631891f9cacf53d56cce24f42d282f3a3e42fac1a
+
+outputs.3.groupId=org.apache.sling
+outputs.3.filename=org.apache.sling.api-3.0.4-sources.jar
+outputs.3.length=317515
+outputs.3.checksums.sha512=9f4f79dcd1d0a7057dd59fd3da236639edba68863d40d3ecb266c65150e5d835e5a68a789ca35329684ca8ca94906cfd67c0a888da7f433f3c2e944da5d2f391
