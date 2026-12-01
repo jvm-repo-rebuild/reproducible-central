@@ -1,0 +1,62 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Commons BCEL
+group-id=org.apache.bcel
+artifact-id=bcel
+version=6.14.1
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/commons-bcel.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.bcel
+outputs.0.filename=bcel-6.14.1.pom
+outputs.0.length=23548
+outputs.0.checksums.sha512=9eee2ffa013ef3332b638d463be46a7883e0ab784b7b831f283ba025768d8d5d9486e17672d6ac612fc8347ef347002614facf4418138f66314aed77c1d1f375
+
+outputs.1.groupId=org.apache.bcel
+outputs.1.filename=bcel-6.14.1.jar
+outputs.1.length=770506
+outputs.1.checksums.sha512=743bdeee2d85166070e991e9cee37140532da8fa1f2f1538ec5a115c12e82bdaef96f86a5ea85934eb67005878ef745736f09babe9343e7d87c8aef4f5db6733
+
+outputs.2.groupId=org.apache.bcel
+outputs.2.filename=bcel-6.14.1-tests.jar
+outputs.2.length=652901
+outputs.2.checksums.sha512=719270b242ec0a76ef18c764f72ae1842432f1e926001292612f9cd4b0dc019c569bf13dd0f344bdacb6db92a12a80fa6026aa6e6d47886510db4f1c80df5727
+
+outputs.3.groupId=org.apache.bcel
+outputs.3.filename=bcel-6.14.1-sources.jar
+outputs.3.length=756611
+outputs.3.checksums.sha512=c7b26d8ef56f3ab6dffdafa8d181eda89830eb093abf9d1fa7c9fbc4f6e3b2ca10a6417c02bcdc951bf0c03b4ddd3228566229f676209dcbc2533232311bb92f
+
+outputs.4.groupId=org.apache.bcel
+outputs.4.filename=bcel-6.14.1-test-sources.jar
+outputs.4.length=488076
+outputs.4.checksums.sha512=490da97b126cc22a1ef73d26d6470bedeb4300d882a4d9e1949ea5d5c37691feccdf96729b347448adb621aa7b8ba97601784622602d4150d2cd3a516f4cd644
+
+outputs.5.groupId=org.apache.bcel
+outputs.5.filename=bcel-6.14.1-cyclonedx.xml
+outputs.5.length=9458
+outputs.5.checksums.sha512=a16613e9cd8ac2d2e3b180d63e91ff1c333f67c80dc7da9b4d4ede540ae65e107ad3a016548acde0c28f0673f780aac0e230bd3a5790d8a1b437b14ffb65be69
+
+outputs.6.groupId=org.apache.bcel
+outputs.6.filename=bcel-6.14.1-cyclonedx.json
+outputs.6.length=10298
+outputs.6.checksums.sha512=ad5c548c12f96f7774a665996ee95e3206c528df94ce5a8661172760562cb1b12bc63e015e4cc2ba522830bbcd844f3354d27b7b8a787db64757d49bedd52581
