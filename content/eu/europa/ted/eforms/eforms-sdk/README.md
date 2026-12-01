@@ -7,14 +7,14 @@
 
 Source code: [https://github.com/OP-TED/eForms-SDK.git](https://github.com/OP-TED/eForms-SDK.git)
 
-rebuilding **58 releases** of eu.europa.ted.eforms:eforms-sdk:
+rebuilding **59 releases** of eu.europa.ted.eforms:eforms-sdk:
 - **42** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 16 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 11, 0 had all their differences removed :recycle:, 11 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 17 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 12, 0 had all their differences removed :recycle:, 12 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.0.0-alpha.6](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.6/pom) | | | |
+| [2.0.0-alpha.6](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.6/pom) | [mvn jdk11](eforms-sdk-2.0.0-alpha.6.buildspec) | [result](eforms-sdk-2.0.0-alpha.6.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-sdk-2.0.0-alpha.6.buildcompare) | 1 :rotating_light: | 37M |
 | [2.0.0-alpha.5](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.5/pom) | [mvn jdk11](eforms-sdk-2.0.0-alpha.5.buildspec) | [result](eforms-sdk-2.0.0-alpha.5.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-sdk-2.0.0-alpha.5.buildcompare) | 1 :rotating_light: | 36M |
 | [2.0.0-alpha.4](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.4/pom) | [mvn jdk11](eforms-sdk-2.0.0-alpha.4.buildspec) | [result](eforms-sdk-2.0.0-alpha.4.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-sdk-2.0.0-alpha.4.buildcompare) | 1 :rotating_light: | 36M |
 | [2.0.0-alpha.3](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-sdk/2.0.0-alpha.3/pom) | [mvn jdk11](eforms-sdk-2.0.0-alpha.3.buildspec) | [result](eforms-sdk-2.0.0-alpha.3.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-sdk-2.0.0-alpha.3.buildcompare) | 1 :rotating_light: | 36M |
