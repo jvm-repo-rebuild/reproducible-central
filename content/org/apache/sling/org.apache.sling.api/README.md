@@ -13,6 +13,7 @@ rebuilding **12 releases** of org.apache.sling:org.apache.sling.api:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.0.4](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.api/3.0.4/pom) | | | |
 | [3.0.2](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.api/3.0.2/pom) | [mvn jdk17](org.apache.sling.api-3.0.2.buildspec) | [result](org.apache.sling.api-3.0.2.buildinfo): [4 :white_check_mark: ](org.apache.sling.api-3.0.2.buildcompare) | | 972K |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.api/3.0.0/pom) | [mvn jdk17](org.apache.sling.api-3.0.0.buildspec) | [result](org.apache.sling.api-3.0.0.buildinfo): [4 :white_check_mark: ](org.apache.sling.api-3.0.0.buildcompare) | | 964K |
 | [2.27.6](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.api/2.27.6/pom) | [mvn jdk11](org.apache.sling.api-2.27.6.buildspec) | [result](org.apache.sling.api-2.27.6.buildinfo): [4 :white_check_mark: ](org.apache.sling.api-2.27.6.buildcompare) | | 1.1M |
