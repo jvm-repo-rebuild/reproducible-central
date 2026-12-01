@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Build Helper Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=build-helper-maven-plugin
+version=3.9.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/build-helper-maven-plugin.git
+source.scm.tag=3.9.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=build-helper-maven-plugin-3.9.0.pom
+outputs.0.length=10159
+outputs.0.checksums.sha512=d71ef5f2ca4313f65ef5c50165dad9ea4c2c7f52689b46f831314413635949f44ba7307d04aa426b6ba923db6961f79d54313f815fbd1ca16dc814206bf81cc3
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=build-helper-maven-plugin-3.9.0.jar
+outputs.1.length=78105
+outputs.1.checksums.sha512=99e52948a9709e8814dfb95e82ffd0b5611c9e2baa8ba086ec1a2b5a9afc0808b79b64fcec0d7faa5ef89e60f8dc48870dbc825ec0de4c128d017040b130d162
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=build-helper-maven-plugin-3.9.0-source-release.zip
+outputs.2.length=173906
+outputs.2.checksums.sha512=effde7c94747fbf9f2f797380fb3d4c0511918f9dcd8d78f14c5489de33fb748a896e45096757226ed9241c527840e1ec1c12e125681b655b29df753157d8be2
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=build-helper-maven-plugin-3.9.0-sources.jar
+outputs.3.length=62791
+outputs.3.checksums.sha512=19f1dff1144372674f4eb3e06b0a341ce72f9256b3f91aee112aff5a50445bb36cb3879d29641f0d495c0616759522416fea5f1936e0855c639410060a9a44ea
