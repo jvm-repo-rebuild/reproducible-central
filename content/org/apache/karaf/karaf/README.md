@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/apache/karaf.git](https://github.com/apache/karaf.git)
 
-<details><summary>This project defines 258 modules:</summary>
+<details><summary>This project defines 266 modules:</summary>
 
 * [org.apache.karaf.archetypes:karaf-assembly-archetype](https://central.sonatype.com/artifact/org.apache.karaf.archetypes/karaf-assembly-archetype/overview)
 * [org.apache.karaf.archetypes:karaf-blueprint-archetype](https://central.sonatype.com/artifact/org.apache.karaf.archetypes/karaf-blueprint-archetype/overview)
@@ -116,6 +116,7 @@ Source code: [https://github.com/apache/karaf.git](https://github.com/apache/kar
 * [org.apache.karaf.examples:karaf-log-appender-example-core](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-log-appender-example-core/overview)
 * [org.apache.karaf.examples:karaf-log-appender-example-features](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-log-appender-example-features/overview)
 * [org.apache.karaf.examples:karaf-maven-example](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-maven-example/overview)
+* [org.apache.karaf.examples:karaf-maven-example-kar-bundle](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-maven-example-kar-bundle/overview)
 * [org.apache.karaf.examples:karaf-maven-example-run](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-maven-example-run/overview)
 * [org.apache.karaf.examples:karaf-maven-example-run-bundle](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-maven-example-run-bundle/overview)
 * [org.apache.karaf.examples:karaf-mbean-example](https://central.sonatype.com/artifact/org.apache.karaf.examples/karaf-mbean-example/overview)
@@ -212,6 +213,7 @@ Source code: [https://github.com/apache/karaf.git](https://github.com/apache/kar
 * [org.apache.karaf.management:org.apache.karaf.management.server](https://central.sonatype.com/artifact/org.apache.karaf.management/org.apache.karaf.management.server/overview)
 * [org.apache.karaf.maven:maven-parent](https://central.sonatype.com/artifact/org.apache.karaf.maven/maven-parent/overview)
 * [org.apache.karaf.maven:org.apache.karaf.maven.core](https://central.sonatype.com/artifact/org.apache.karaf.maven/org.apache.karaf.maven.core/overview)
+* [org.apache.karaf.maven:org.apache.karaf.maven.resolver.paxurl](https://central.sonatype.com/artifact/org.apache.karaf.maven/org.apache.karaf.maven.resolver.paxurl/overview)
 * [org.apache.karaf.obr:org.apache.karaf.obr.core](https://central.sonatype.com/artifact/org.apache.karaf.obr/org.apache.karaf.obr.core/overview)
 * [org.apache.karaf.package:org.apache.karaf.package.core](https://central.sonatype.com/artifact/org.apache.karaf.package/org.apache.karaf.package.core/overview)
 * [org.apache.karaf.profile:org.apache.karaf.profile.core](https://central.sonatype.com/artifact/org.apache.karaf.profile/org.apache.karaf.profile.core/overview)
@@ -227,7 +229,11 @@ Source code: [https://github.com/apache/karaf.git](https://github.com/apache/kar
 * [org.apache.karaf.services:org.apache.karaf.services.interceptor](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.interceptor/overview)
 * [org.apache.karaf.services:org.apache.karaf.services.interceptor.api](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.interceptor.api/overview)
 * [org.apache.karaf.services:org.apache.karaf.services.interceptor.impl](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.interceptor.impl/overview)
+* [org.apache.karaf.services:org.apache.karaf.services.logging](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.logging/overview)
+* [org.apache.karaf.services:org.apache.karaf.services.logging.command](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.logging.command/overview)
 * [org.apache.karaf.services:org.apache.karaf.services.staticcm](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.staticcm/overview)
+* [org.apache.karaf.services:org.apache.karaf.services.url](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.url/overview)
+* [org.apache.karaf.services:org.apache.karaf.services.web](https://central.sonatype.com/artifact/org.apache.karaf.services/org.apache.karaf.services.web/overview)
 * [org.apache.karaf.services:services](https://central.sonatype.com/artifact/org.apache.karaf.services/services/overview)
 * [org.apache.karaf.shell:org.apache.karaf.shell.commands](https://central.sonatype.com/artifact/org.apache.karaf.shell/org.apache.karaf.shell.commands/overview)
 * [org.apache.karaf.shell:org.apache.karaf.shell.console](https://central.sonatype.com/artifact/org.apache.karaf.shell/org.apache.karaf.shell.console/overview)
@@ -257,7 +263,9 @@ Source code: [https://github.com/apache/karaf.git](https://github.com/apache/kar
 * [org.apache.karaf.wrapper:org.apache.karaf.wrapper.core](https://central.sonatype.com/artifact/org.apache.karaf.wrapper/org.apache.karaf.wrapper.core/overview)
 * [org.apache.karaf:apache-karaf](https://central.sonatype.com/artifact/org.apache.karaf/apache-karaf/overview)
 * [org.apache.karaf:apache-karaf-integration](https://central.sonatype.com/artifact/org.apache.karaf/apache-karaf-integration/overview)
+* [org.apache.karaf:apache-karaf-light](https://central.sonatype.com/artifact/org.apache.karaf/apache-karaf-light/overview)
 * [org.apache.karaf:apache-karaf-minimal](https://central.sonatype.com/artifact/org.apache.karaf/apache-karaf-minimal/overview)
+* [org.apache.karaf:apache-karaf-mix](https://central.sonatype.com/artifact/org.apache.karaf/apache-karaf-mix/overview)
 * [org.apache.karaf:archetypes](https://central.sonatype.com/artifact/org.apache.karaf/archetypes/overview)
 * [org.apache.karaf:karaf](https://central.sonatype.com/artifact/org.apache.karaf/karaf/overview)
 * [org.apache.karaf:karaf-bom](https://central.sonatype.com/artifact/org.apache.karaf/karaf-bom/overview)
@@ -269,14 +277,14 @@ Source code: [https://github.com/apache/karaf.git](https://github.com/apache/kar
 * [org.apache.karaf:org.apache.karaf.util](https://central.sonatype.com/artifact/org.apache.karaf/org.apache.karaf.util/overview)
 </details>
 
-rebuilding **14 releases** of org.apache.karaf:karaf:
+rebuilding **15 releases** of org.apache.karaf:karaf:
 - **0** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 14 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 5, 0 had all their differences removed :recycle:, 5 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 15 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 6, 0 had all their differences removed :recycle:, 6 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [4.5.0](https://central.sonatype.com/artifact/org.apache.karaf/karaf/4.5.0/pom) | | | |
+| [4.5.0](https://central.sonatype.com/artifact/org.apache.karaf/karaf/4.5.0/pom) | [mvn jdk21](karaf-4.5.0.buildspec) | [result](karaf-4.5.0.buildinfo): [564 :white_check_mark:  21 :warning:](karaf-4.5.0.buildcompare) | 13 :rotating_light: 8 :no_entry_sign: | 604M |
 | [4.4.13](https://central.sonatype.com/artifact/org.apache.karaf/karaf/4.4.13/pom) | | | |
 | [4.4.12](https://central.sonatype.com/artifact/org.apache.karaf/karaf/4.4.12/pom) | [mvn jdk11](karaf-4.4.12.buildspec) | [result](karaf-4.4.12.buildinfo): [597 :white_check_mark:  22 :warning:](karaf-4.4.12.buildcompare) | 17 :rotating_light: 5 :no_entry_sign: | 445M |
 | [4.4.11](https://central.sonatype.com/artifact/org.apache.karaf/karaf/4.4.11/pom) | [mvn jdk11](karaf-4.4.11.buildspec) | [result](karaf-4.4.11.buildinfo): [600 :white_check_mark:  19 :warning:](karaf-4.4.11.buildcompare) [:memo:](https://issues.apache.org/jira/browse/KARAF-7797) | 14 :rotating_light: 5 :no_entry_sign: | 503M |
