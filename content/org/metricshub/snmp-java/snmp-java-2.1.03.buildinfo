@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=SNMP Java Client
+group-id=org.metricshub
+artifact-id=snmp-java
+version=2.1.03
+
+# source information
+source.scm.uri=scm:git:https://github.com/metricshub/snmp-java.git
+source.scm.tag=v2.1.03
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=org.metricshub
+outputs.0.filename=snmp-java-2.1.03.pom
+outputs.0.length=3962
+outputs.0.checksums.sha512=5e3d34f3a22ff784624e50df11038e0568572e8fd65efd0f831a6dfc63ee01fbd502d9c50d6ec3eb8913710029e8d304ab21d53833fecf9f52b35bd81601a19b
+
+outputs.1.groupId=org.metricshub
+outputs.1.filename=snmp-java-2.1.03.jar
+outputs.1.length=301247
+outputs.1.checksums.sha512=b25d0a9a5fbad38ab987fe57fcbc27e795409bbb0cb94e2eff54128a27db6bb67e3319be01e55fb1a08fb83df497f67c44955fda51299dcf3c7497d4e15b6da2
+
+outputs.2.groupId=org.metricshub
+outputs.2.filename=snmp-java-2.1.03-sources.jar
+outputs.2.length=371025
+outputs.2.checksums.sha512=93c2e6f86c1b0eb83eb5c40f64b219b7662557f942e8be62bafe87df38074d8358b4bcfcded54bc77bba8bfe053bf353c5cc8c368aaab4fcb90b5959a1ee6554
