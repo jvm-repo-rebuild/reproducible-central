@@ -1,0 +1,44 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=OpenFastTrace Maven Plugin
+group-id=org.itsallcode
+artifact-id=openfasttrace-maven-plugin
+version=3.2.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/itsallcode/openfasttrace-maven-plugin.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.11
+mvn.toolchain.jdk=openjdk version "17.0.21.1" 2026-11-17:OpenJDK Runtime Environment (build 17.0.21.1+2-1-22.04.1-Ubuntu):OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-22.04.1-Ubuntu, mixed mode, sharing)
+
+# output
+
+outputs.0.groupId=org.itsallcode
+outputs.0.filename=openfasttrace-maven-plugin-3.2.0.pom
+outputs.0.length=27615
+outputs.0.checksums.sha512=48c81da30636fbcd3bce9ed24d5791944d2fdf3c6965a75f017335315d02ffcff2dce199c795a77f3deb48153f60572b729d051474115a2289fb7815bc04311f
+
+outputs.1.groupId=org.itsallcode
+outputs.1.filename=openfasttrace-maven-plugin-3.2.0.jar
+outputs.1.length=23711
+outputs.1.checksums.sha512=20fc5efc01098dcfa9bea3f7002cb97deaa7d4c7eee09386f38a09d00dc001950daa7703932b5d289430c3c02267af1e8440b35ee86568195ab05cce27712f9a
+
+outputs.2.groupId=org.itsallcode
+outputs.2.filename=openfasttrace-maven-plugin-3.2.0-sources.jar
+outputs.2.length=13324
+outputs.2.checksums.sha512=f8c7348e7b3158a17692e9e23bc5fea65b8b8bdcd479c3e1d3314f33c0b857c211438818d56f514fb2c025ad46d2cd27a8c99de34d70e9b5aeb61a2d56ca985c
