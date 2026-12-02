@@ -805,6 +805,7 @@ rebuilding **12 releases** of org.apache.camel:camel:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.24.0](https://central.sonatype.com/artifact/org.apache.camel/camel/4.24.0/pom) | | | |
 | [4.23.0](https://central.sonatype.com/artifact/org.apache.camel/camel/4.23.0/pom) | | | |
 | [4.22.3](https://central.sonatype.com/artifact/org.apache.camel/camel/4.22.3/pom) | | | |
 | [4.22.2](https://central.sonatype.com/artifact/org.apache.camel/camel/4.22.2/pom) | | | |

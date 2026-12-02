@@ -1,9 +1,8 @@
 # format: <path to existing buildspec>:<new release to rebuild>
 # see bin/create-new-release-PRs.sh
-content/com/flowlogix/flowlogix-11.7.6.buildspec:11.7.7
 content/io/cucumber/gherkin/gherkin-43.0.0.buildspec:43.1.0
 content/io/github/xfoundries/jfoundry-1.4.0.buildspec:1.7.0
+content/net/osslabz/mexc-client/mexc-client-1.0.0.buildspec:1.0.1
 content/org/apache/amoro/amoro-0.8.1-incubating.buildspec:0.9.0-incubating
 content/org/apache/hop/hop-2.19.0.buildspec:2.20.0
 content/org/osgi/test/osgi-test-1.3.0.buildspec:1.4.0
-content/run/ratchet/ratchet-0.5.0.buildspec:0.6.1
