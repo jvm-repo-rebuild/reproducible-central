@@ -63,6 +63,8 @@ rebuilding **7 releases** of run.ratchet:ratchet-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.6.1](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.6.1/pom) | | | |
+| [0.6.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.6.0/pom) | | | |
 | [0.5.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.5.0/pom) | [mvn jdk21](ratchet-0.5.0.buildspec) | [result](ratchet-parent-0.5.0.buildinfo): [219 :white_check_mark: ](ratchet-parent-0.5.0.buildcompare) | | 38M |
 | [0.4.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.4.0/pom) | [mvn jdk21](ratchet-0.4.0.buildspec) | [result](ratchet-parent-0.4.0.buildinfo): [194 :white_check_mark: ](ratchet-parent-0.4.0.buildcompare) | | 36M |
 | [0.3.1](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.3.1/pom) | [mvn jdk21](ratchet-0.3.1.buildspec) | [result](ratchet-parent-0.3.1.buildinfo): [190 :white_check_mark: ](ratchet-parent-0.3.1.buildcompare) | | 36M |

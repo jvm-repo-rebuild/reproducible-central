@@ -582,6 +582,7 @@ rebuilding **11 releases** of org.finos.legend.engine:legend-engine:
 | [5.6.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.6.0/pom) | | | |
 | [5.5.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.5.0/pom) | | | |
 | [5.4.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.4.0/pom) | | | |
+| [5.3.2](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.3.2/pom) | | | |
 | [5.3.1](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.3.1/pom) | | | |
 | [5.3.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.3.0/pom) | | | |
 | [5.2.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.2.0/pom) | | | |
