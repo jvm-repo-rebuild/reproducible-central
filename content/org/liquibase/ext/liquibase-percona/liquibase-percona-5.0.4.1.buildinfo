@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Liquibase Percona Extension
+group-id=org.liquibase.ext
+artifact-id=liquibase-percona
+version=5.0.4.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/liquibase/liquibase-percona.git
+source.scm.tag=v5.0.4.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.16
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-44-generic
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=org.liquibase.ext
+outputs.0.filename=liquibase-percona-5.0.4.1.pom
+outputs.0.length=31972
+outputs.0.checksums.sha512=9a20d4dacd6e2bca1d42a8b4d3bafe323e5910d0aa6377196e6479c7fe6ecc1800b59eeb921883772b5560fcb7f9d628970aae9dc279b5b5226b882c7f328495
+
+outputs.1.groupId=org.liquibase.ext
+outputs.1.filename=liquibase-percona-5.0.4.1.jar
+outputs.1.length=72367
+outputs.1.checksums.sha512=d4508e6b29bcdb557cc33cbaa273681fae863d37dddaad18d47d6b4d008e4944409d7034c8b2234b693f370fa67c26e7f6fc6db3383c5f9b20489404427f5e23
+
+outputs.2.groupId=org.liquibase.ext
+outputs.2.filename=liquibase-percona-5.0.4.1-sources.jar
+outputs.2.length=54644
+outputs.2.checksums.sha512=94e3bc01075c23eae94e37a21dbba9034f9272ed0e2eb3c88c9e90825df52cc2784ace0d50ebd214852dd26f0af4d56628205cac8f6025ac25b82736d08be06b
