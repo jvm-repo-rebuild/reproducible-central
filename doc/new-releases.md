@@ -22,6 +22,8 @@ New Release of Previously Reproducible
 <!-- BEGIN GENERATED ADD OK -->
 | artifactId | from | to | command |
 | ---------- | ---- | -- | ------- |
+| <!-- 20261203181812 --> [nifi-api](../content/org/apache/nifi/nifi-api/README.md) | [2.16.0](../content/org/apache/nifi/nifi-api/nifi-api-2.16.0.buildspec) :white_check_mark: | [2.17.0](../content/org/apache/nifi/nifi-api/nifi-api-2.17.0.buildspec) | `bin/add-new-release.sh content/org/apache/nifi/nifi-api/nifi-api-2.16.0.buildspec 2.17.0` |
+| <!-- 20261203140329 --> [sdk-parent](../content/com/sap/ai/sdk/README.md) | [2.0.0](../content/com/sap/ai/sdk/sdk-2.0.0.buildspec) :white_check_mark: | [2.1.0](../content/com/sap/ai/sdk/sdk-2.1.0.buildspec) | `bin/add-new-release.sh content/com/sap/ai/sdk/sdk-2.0.0.buildspec 2.1.0` |
 | <!-- 20261202220326 --> [praecepta](../content/io/github/brunopacheco1/praecepta/README.md) | [0.13.0](../content/io/github/brunopacheco1/praecepta/praecepta-0.13.0.buildspec) :white_check_mark: | [0.14.0](../content/io/github/brunopacheco1/praecepta/praecepta-0.14.0.buildspec) | `bin/add-new-release.sh content/io/github/brunopacheco1/praecepta/praecepta-0.13.0.buildspec 0.14.0` |
 | <!-- 20261202214811 --> [doxia-sitetools](../content/org/apache/maven/doxia/doxia-sitetools/README.md) | [2.1.0](../content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.1.0.buildspec) :white_check_mark: | [2.2.0](../content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.2.0.buildspec) | `bin/add-new-release.sh content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.1.0.buildspec 2.2.0` |
 | <!-- 20261202172822 --> [xjc-utils](../content/org/apache/cxf/xjc-utils/README.md) | [4.2.0](../content/org/apache/cxf/xjc-utils/xjc-utils-4.2.0.buildspec) :white_check_mark: | [4.2.1](../content/org/apache/cxf/xjc-utils/xjc-utils-4.2.1.buildspec) | `bin/add-new-release.sh content/org/apache/cxf/xjc-utils/xjc-utils-4.2.0.buildspec 4.2.1` |
@@ -58,6 +60,7 @@ New Release of non-Reproducible Previous
 <!-- BEGIN GENERATED ADD KO -->
 | artifactId | from | to | command |
 | ---------- | ---- | -- | ------- |
+| <!-- 20261203072301 --> [avaje-metrics-parent](../content/io/avaje/metrics/README.md) | [10.5-RC1](../content/io/avaje/metrics/avaje-metrics-10.5-RC1.buildspec) :warning: | [10.5-RC2](../content/io/avaje/metrics/avaje-metrics-10.5-RC2.buildspec) | `bin/add-new-release.sh content/io/avaje/metrics/avaje-metrics-10.5-RC1.buildspec 10.5-RC2` |
 | <!-- 20261202150547 --> [camel](../content/org/apache/camel/camel/README.md) | [4.21.0](../content/org/apache/camel/camel/camel-4.21.0.buildspec) :warning: | [4.24.0](../content/org/apache/camel/camel/camel-4.24.0.buildspec) | `bin/add-new-release.sh content/org/apache/camel/camel/camel-4.21.0.buildspec 4.24.0` |
 | <!-- 20261202111243 --> [scg-base](../content/io/telicent/smart-caches/graph/scg-base/README.md) | [1.2.7](../content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.7.buildspec) :warning: | [1.2.9](../content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.9.buildspec) | `bin/add-new-release.sh content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.7.buildspec 1.2.9` |
 | <!-- 20261202100440 --> [lnd-rest-client](../content/net/osslabz/lnd-rest-client/README.md) | [1.0.2](../content/net/osslabz/lnd-rest-client/lnd-rest-client-1.0.2.buildspec) :warning: | [1.0.3](../content/net/osslabz/lnd-rest-client/lnd-rest-client-1.0.3.buildspec) | `bin/add-new-release.sh content/net/osslabz/lnd-rest-client/lnd-rest-client-1.0.2.buildspec 1.0.3` |
@@ -104,7 +107,6 @@ or maybe Reproducible but we were not able to reproduce...
 | <!-- 20261126140032 --> [karaf](../content/org/apache/karaf/karaf/README.md) | 4.5.0 :warning: |
 | <!-- 20261126123418 --> [nifi](../content/org/apache/nifi/nifi/README.md) | 2.13.0 :warning: |
 | <!-- 20261125151110 --> [quarkus-project](../content/io/quarkus/README.md) | 4.0.1 :warning: |
-| <!-- 20261125094000 --> [avaje-metrics-parent](../content/io/avaje/metrics/README.md) | 10.5-RC1 :warning: |
 | <!-- 20261125081808 --> [jdplus-benchmarking](../content/eu/europa/ec/joinup/sat/jdplus-benchmarking/README.md) | 2.3.0 :warning: |
 | <!-- 20261124150926 --> [hibernate-core](../content/org/hibernate/orm/hibernate-core/README.md) | 8.0.0.CR2 :warning: |
 | <!-- 20261122115854 --> [maven](../content/org/apache/maven/maven/README.md) | 4.0.0-rc-7 :warning: |
