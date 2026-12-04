@@ -22,12 +22,8 @@ New Release of Previously Reproducible
 <!-- BEGIN GENERATED ADD OK -->
 | artifactId | from | to | command |
 | ---------- | ---- | -- | ------- |
-| <!-- 20261203181812 --> [nifi-api](../content/org/apache/nifi/nifi-api/README.md) | [2.16.0](../content/org/apache/nifi/nifi-api/nifi-api-2.16.0.buildspec) :white_check_mark: | [2.17.0](../content/org/apache/nifi/nifi-api/nifi-api-2.17.0.buildspec) | `bin/add-new-release.sh content/org/apache/nifi/nifi-api/nifi-api-2.16.0.buildspec 2.17.0` |
-| <!-- 20261203140329 --> [sdk-parent](../content/com/sap/ai/sdk/README.md) | [2.0.0](../content/com/sap/ai/sdk/sdk-2.0.0.buildspec) :white_check_mark: | [2.1.0](../content/com/sap/ai/sdk/sdk-2.1.0.buildspec) | `bin/add-new-release.sh content/com/sap/ai/sdk/sdk-2.0.0.buildspec 2.1.0` |
-| <!-- 20261202220326 --> [praecepta](../content/io/github/brunopacheco1/praecepta/README.md) | [0.13.0](../content/io/github/brunopacheco1/praecepta/praecepta-0.13.0.buildspec) :white_check_mark: | [0.14.0](../content/io/github/brunopacheco1/praecepta/praecepta-0.14.0.buildspec) | `bin/add-new-release.sh content/io/github/brunopacheco1/praecepta/praecepta-0.13.0.buildspec 0.14.0` |
-| <!-- 20261202214811 --> [doxia-sitetools](../content/org/apache/maven/doxia/doxia-sitetools/README.md) | [2.1.0](../content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.1.0.buildspec) :white_check_mark: | [2.2.0](../content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.2.0.buildspec) | `bin/add-new-release.sh content/org/apache/maven/doxia/doxia-sitetools/doxia-sitetools-2.1.0.buildspec 2.2.0` |
-| <!-- 20261202172822 --> [xjc-utils](../content/org/apache/cxf/xjc-utils/README.md) | [4.2.0](../content/org/apache/cxf/xjc-utils/xjc-utils-4.2.0.buildspec) :white_check_mark: | [4.2.1](../content/org/apache/cxf/xjc-utils/xjc-utils-4.2.1.buildspec) | `bin/add-new-release.sh content/org/apache/cxf/xjc-utils/xjc-utils-4.2.0.buildspec 4.2.1` |
-| <!-- 20261202172822 --> [xjc-utils](../content/org/apache/cxf/xjc-utils/README.md) | [4.2.0](../content/org/apache/cxf/xjc-utils/xjc-utils-4.2.0.buildspec) :white_check_mark: | 4.1.4  | `bin/add-new-release.sh content/org/apache/cxf/xjc-utils/xjc-utils-PREV.buildspec 4.1.4 ` |
+| <!-- 20261204082252 --> [teams4j-cards](../content/io/github/teams4j/teams4j-cards/README.md) | [0.4.0](../content/io/github/teams4j/teams4j-cards/teams4j-cards-0.4.0.buildspec) :white_check_mark: | [0.5.0](../content/io/github/teams4j/teams4j-cards/teams4j-cards-0.5.0.buildspec) | `bin/add-new-release.sh content/io/github/teams4j/teams4j-cards/teams4j-cards-0.4.0.buildspec 0.5.0` |
+| <!-- 20261204073836 --> [protostream-aggregator](../content/org/infinispan/protostream/README.md) | [6.0.13](../content/org/infinispan/protostream/protostream-6.0.13.buildspec) :white_check_mark: | [6.0.14](../content/org/infinispan/protostream/protostream-6.0.14.buildspec) | `bin/add-new-release.sh content/org/infinispan/protostream/protostream-6.0.13.buildspec 6.0.14` |
 | <!-- 20261124164545 --> [org.osgi.test.parent](../content/org/osgi/test/README.md) | [1.3.0](../content/org/osgi/test/osgi-test-1.3.0.buildspec) :white_check_mark: | [1.4.0](../content/org/osgi/test/osgi-test-1.4.0.buildspec) | `bin/add-new-release.sh content/org/osgi/test/osgi-test-1.3.0.buildspec 1.4.0` |
 | <!-- 20261123212030 --> [tika](../content/org/apache/tika/README.md) | [4.2.0](../content/org/apache/tika/tika-4.2.0.buildspec) :white_check_mark: | 4.0.0 4.0.0-beta-1  | `bin/add-new-release.sh content/org/apache/tika/tika-PREV.buildspec 4.0.0 4.0.0-beta-1 ` |
 | <!-- 20261110140153 --> [amoro-parent](../content/org/apache/amoro/README.md) | [0.8.1-incubating](../content/org/apache/amoro/amoro-0.8.1-incubating.buildspec) :white_check_mark: | [0.9.0-incubating](../content/org/apache/amoro/amoro-0.9.0-incubating.buildspec) | `bin/add-new-release.sh content/org/apache/amoro/amoro-0.8.1-incubating.buildspec 0.9.0-incubating` |
@@ -60,6 +56,8 @@ New Release of non-Reproducible Previous
 <!-- BEGIN GENERATED ADD KO -->
 | artifactId | from | to | command |
 | ---------- | ---- | -- | ------- |
+| <!-- 20261204102714 --> [jetty-project](../content/org/eclipse/jetty/jetty-project/README.md) | [12.1.15](../content/org/eclipse/jetty/jetty-project/jetty-project-12.1.15.buildspec) :x: | [12.1.16](../content/org/eclipse/jetty/jetty-project/jetty-project-12.1.16.buildspec) | `bin/add-new-release.sh content/org/eclipse/jetty/jetty-project/jetty-project-12.1.15.buildspec 12.1.16` |
+| <!-- 20261204080829 --> [jdplus-main](../content/eu/europa/ec/joinup/sat/jdplus-main/README.md) | [3.9.0](../content/eu/europa/ec/joinup/sat/jdplus-main/jdplus-main-3.9.0.buildspec) :warning: | [3.10.0](../content/eu/europa/ec/joinup/sat/jdplus-main/jdplus-main-3.10.0.buildspec) | `bin/add-new-release.sh content/eu/europa/ec/joinup/sat/jdplus-main/jdplus-main-3.9.0.buildspec 3.10.0` |
 | <!-- 20261203072301 --> [avaje-metrics-parent](../content/io/avaje/metrics/README.md) | [10.5-RC1](../content/io/avaje/metrics/avaje-metrics-10.5-RC1.buildspec) :warning: | [10.5-RC2](../content/io/avaje/metrics/avaje-metrics-10.5-RC2.buildspec) | `bin/add-new-release.sh content/io/avaje/metrics/avaje-metrics-10.5-RC1.buildspec 10.5-RC2` |
 | <!-- 20261202150547 --> [camel](../content/org/apache/camel/camel/README.md) | [4.21.0](../content/org/apache/camel/camel/camel-4.21.0.buildspec) :warning: | [4.24.0](../content/org/apache/camel/camel/camel-4.24.0.buildspec) | `bin/add-new-release.sh content/org/apache/camel/camel/camel-4.21.0.buildspec 4.24.0` |
 | <!-- 20261202111243 --> [scg-base](../content/io/telicent/smart-caches/graph/scg-base/README.md) | [1.2.7](../content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.7.buildspec) :warning: | [1.2.9](../content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.9.buildspec) | `bin/add-new-release.sh content/io/telicent/smart-caches/graph/scg-base/scg-base-1.2.7.buildspec 1.2.9` |
@@ -116,7 +114,6 @@ or maybe Reproducible but we were not able to reproduce...
 | <!-- 20261118000933 --> [font-awesome](../content/org/webjars/font-awesome/README.md) | 7.3.0 :x: |
 | <!-- 20261114195407 --> [klass](../content/cool/klass/README.md) | 0.7.0 :warning: |
 | <!-- 20261110130330 --> [yupiik-tools-maven-plugin-parent](../content/io/yupiik/maven/plugin/README.md) | 1.3.1 :warning: |
-| <!-- 20261109233152 --> [jetty-project](../content/org/eclipse/jetty/jetty-project/README.md) | 12.1.15 :x: |
 | <!-- 20261109210800 --> [jandex-parent](../content/io/smallrye/jandex/README.md) | 3.6.1 :warning: |
 | <!-- 20261108133249 --> [toolbox](../content/eu/maveniverse/maven/toolbox/README.md) | 0.16.2 :warning: |
 | <!-- 20261107025902 --> [dubbo](../content/org/apache/dubbo/README.md) | 3.3.7 :warning: |
@@ -146,7 +143,6 @@ or maybe Reproducible but we were not able to reproduce...
 | <!-- 20260922145701 --> [slf4j-parent](../content/org/slf4j/README.md) | 2.1.0-alpha1 :warning: |
 | <!-- 20260922071851 --> [flink-kubernetes-operator-parent](../content/org/apache/flink/flink-kubernetes-operator/README.md) | 1.16.1 :warning: |
 | <!-- 20260920191307 --> [psi-probe](../content/com/github/psi-probe/README.md) | 5.5.0 :warning: |
-| <!-- 20260914110839 --> [jdplus-main](../content/eu/europa/ec/joinup/sat/jdplus-main/README.md) | 3.9.0 :warning: |
 | <!-- 20260908184255 --> [acs-aem-commons](../content/com/adobe/acs/aem-commons/README.md) | 6.17.6 :warning: |
 | <!-- 20260901084954 --> [jdplus-sdmx](../content/com/github/nbbrd/jdplus-sdmx/README.md) | 3.5.0 :warning: [:memo:](https://github.com/apache/netbeans-mavenutils-nbm-maven-plugin/issues/133) |
 | <!-- 20260824185236 --> [hive](../content/org/apache/hive/README.md) | 4.2.1 :warning: [:memo:](https://issues.apache.org/jira/browse/HIVE-28186) |
