@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/jdemetra/jdplus-main.git](https://github.com/jdemetra/jdplus-main.git)
 
-<details><summary>This project defines 68 modules:</summary>
+<details><summary>This project defines 72 modules:</summary>
 
 * [eu.europa.ec.joinup.sat:jdplus-main](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/overview)
 * [eu.europa.ec.joinup.sat:jdplus-main-archetype](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main-archetype/overview)
@@ -31,6 +31,10 @@ Source code: [https://github.com/jdemetra/jdplus-main.git](https://github.com/jd
 * [eu.europa.ec.joinup.sat:jdplus-sa-base-xml](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sa-base-xml/overview)
 * [eu.europa.ec.joinup.sat:jdplus-sa-cli-plugin](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sa-cli-plugin/overview)
 * [eu.europa.ec.joinup.sat:jdplus-sa-desktop-plugin](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sa-desktop-plugin/overview)
+* [eu.europa.ec.joinup.sat:jdplus-sdmx-base-api](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sdmx-base-api/overview)
+* [eu.europa.ec.joinup.sat:jdplus-sdmx-base-parent](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sdmx-base-parent/overview)
+* [eu.europa.ec.joinup.sat:jdplus-sdmx-cli-plugin](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sdmx-cli-plugin/overview)
+* [eu.europa.ec.joinup.sat:jdplus-sdmx-desktop-plugin](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-sdmx-desktop-plugin/overview)
 * [eu.europa.ec.joinup.sat:jdplus-spreadsheet-base-api](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-spreadsheet-base-api/overview)
 * [eu.europa.ec.joinup.sat:jdplus-spreadsheet-base-parent](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-spreadsheet-base-parent/overview)
 * [eu.europa.ec.joinup.sat:jdplus-spreadsheet-base-r](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-spreadsheet-base-r/overview)
@@ -79,14 +83,14 @@ Source code: [https://github.com/jdemetra/jdplus-main.git](https://github.com/jd
 * [eu.europa.ec.joinup.sat:jdplus-x13-desktop-plugin](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-x13-desktop-plugin/overview)
 </details>
 
-rebuilding **11 releases** of eu.europa.ec.joinup.sat:jdplus-main:
+rebuilding **12 releases** of eu.europa.ec.joinup.sat:jdplus-main:
 - **0** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 11 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 4, 0 had all their differences removed :recycle:, 4 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 12 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 5, 0 had all their differences removed :recycle:, 5 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.10.0](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/3.10.0/pom) | | | |
+| [3.10.0](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/3.10.0/pom) | [mvn jdk21](jdplus-main-3.10.0.buildspec) | [result](jdplus-main-3.10.0.buildinfo): [199 :white_check_mark:  11 :warning:](jdplus-main-3.10.0.buildcompare) | 1 :rotating_light: 10 :no_entry_sign: | 99M |
 | [3.9.0](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/3.9.0/pom) | [mvn jdk21](jdplus-main-3.9.0.buildspec) | [result](jdplus-main-3.9.0.buildinfo): [189 :white_check_mark:  9 :warning:](jdplus-main-3.9.0.buildcompare) | 1 :rotating_light: 8 :no_entry_sign: | 87M |
 | [3.8.0](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/3.8.0/pom) | [mvn jdk21](jdplus-main-3.8.0.buildspec) | [result](jdplus-main-3.8.0.buildinfo): [189 :white_check_mark:  9 :warning:](jdplus-main-3.8.0.buildcompare) | 1 :rotating_light: 8 :no_entry_sign: | 87M |
 | [3.7.1](https://central.sonatype.com/artifact/eu.europa.ec.joinup.sat/jdplus-main/3.7.1/pom) | [mvn jdk21](jdplus-main-3.7.1.buildspec) | [result](jdplus-main-3.7.1.buildinfo): [189 :white_check_mark:  9 :warning:](jdplus-main-3.7.1.buildcompare) | 1 :rotating_light: 8 :no_entry_sign: | 85M |
