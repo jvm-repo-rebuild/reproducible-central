@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/eclipse/jetty.project.git](https://github.com/eclipse/jetty.project.git)
 
-<details><summary>This project defines 348 modules:</summary>
+<details><summary>This project defines 349 modules:</summary>
 
 * [org.eclipse.jetty.build:build](https://central.sonatype.com/artifact/org.eclipse.jetty.build/build/overview)
 * [org.eclipse.jetty.compression:jetty-compression](https://central.sonatype.com/artifact/org.eclipse.jetty.compression/jetty-compression/overview)
@@ -317,6 +317,7 @@ Source code: [https://github.com/eclipse/jetty.project.git](https://github.com/e
 * [org.eclipse.jetty:jetty-bom](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-bom/overview)
 * [org.eclipse.jetty:jetty-client](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-client/overview)
 * [org.eclipse.jetty:jetty-core](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-core/overview)
+* [org.eclipse.jetty:jetty-core-home](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-core-home/overview)
 * [org.eclipse.jetty:jetty-coreapp](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-coreapp/overview)
 * [org.eclipse.jetty:jetty-demos](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-demos/overview)
 * [org.eclipse.jetty:jetty-deploy](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-deploy/overview)
@@ -359,14 +360,14 @@ Source code: [https://github.com/eclipse/jetty.project.git](https://github.com/e
 * [org.eclipse.jetty:jetty-xml](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-xml/overview)
 </details>
 
-rebuilding **64 releases** of org.eclipse.jetty:jetty-project:
+rebuilding **65 releases** of org.eclipse.jetty:jetty-project:
 - **45** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 19 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 9, 0 had all their differences removed :recycle:, 9 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 20 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 10, 0 had all their differences removed :recycle:, 10 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [12.1.16](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.16/pom) | | | |
+| [12.1.16](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.16/pom) | [mvn jdk25](jetty-project-12.1.16.buildspec) | [result](jetty-project-12.1.16.buildinfo): [917 :white_check_mark:  13 :warning:](jetty-project-12.1.16.buildcompare) | 1 :recycle: 6 :rotating_light: 6 :no_entry_sign: | 186M |
 | [12.1.15](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.15/pom) | [mvn jdk25](jetty-project-12.1.15.buildspec) | :x: | |
 | [12.1.14](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.14/pom) | [mvn jdk25](jetty-project-12.1.14.buildspec) | [result](jetty-project-12.1.14.buildinfo): [937 :white_check_mark: ](jetty-project-12.1.14.buildcompare) | | 275M |
 | [12.1.13](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.13/pom) | [mvn jdk25](jetty-project-12.1.13.buildspec) | [result](jetty-project-12.1.13.buildinfo): [937 :white_check_mark: ](jetty-project-12.1.13.buildcompare) | | 274M |
