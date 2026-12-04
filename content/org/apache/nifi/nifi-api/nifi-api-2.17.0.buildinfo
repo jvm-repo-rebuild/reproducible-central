@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=nifi-api
+group-id=org.apache.nifi
+artifact-id=nifi-api
+version=2.17.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/apache/nifi-api
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.1
+java.vendor=Oracle Corporation
+os.name=Linux
+os.version=7.0.0-44-generic
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.0
+
+# output
+
+outputs.0.groupId=org.apache.nifi
+outputs.0.filename=nifi-api-2.17.0.pom
+outputs.0.length=13251
+outputs.0.checksums.sha512=1e26e5cc41b2d6b490983bdc1c5e9095f350d4ac14f21d372f126d54981bc44f1f8b911ec0450919178e275c126bf3d2e1c7e93ea5da3fcc99a86ab2d74f6971
+
+outputs.1.groupId=org.apache.nifi
+outputs.1.filename=nifi-api-2.17.0.jar
+outputs.1.length=476731
+outputs.1.checksums.sha512=54ce5b9993ddcd99562a7b823a184d432c4d61e1f505b90e94e6136ef29087986d6debfea25181040e31f845a1c249ca5ef6551325fce52bb725a9e022851104
+
+outputs.2.groupId=org.apache.nifi
+outputs.2.filename=nifi-api-2.17.0-source-release.zip
+outputs.2.length=596556
+outputs.2.checksums.sha512=950b13b80f3995baeb25969c3006d22ebc49e614780712742323222cbd61f5f48415dae2b8cae9cda5e8098e7e4f19fc2191e6beb735ff529915abbb6170b9fa
+
+outputs.3.groupId=org.apache.nifi
+outputs.3.filename=nifi-api-2.17.0-sources.jar
+outputs.3.length=513767
+outputs.3.checksums.sha512=d80e7ce2943a8c71f276ba5b6426feeab444dd62f4fc1a972c8653fe64431052e31f933d43ef7fd88050f6d1278ce43b4a2c38435df10c0b4b61e4e231dacf5d
