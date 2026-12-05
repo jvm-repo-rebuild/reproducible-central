@@ -26,13 +26,13 @@ Source code: [https://github.com/google/mug.git](https://github.com/google/mug.g
 * [com.google.mug:mug-spanner](https://central.sonatype.com/artifact/com.google.mug/mug-spanner/overview)
 </details>
 
-rebuilding **23 releases** of com.google.mug:mug-root:
-- **23** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **24 releases** of com.google.mug:mug-root:
+- **24** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [11.4](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.4/pom) | | | |
+| [11.4](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.4/pom) | [mvn jdk24](mug-11.4.buildspec) | [result](mug-root-11.4.buildinfo): [40 :white_check_mark: ](mug-root-11.4.buildcompare) | | 1.7M |
 | [11.3](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.3/pom) | [mvn jdk24](mug-11.3.buildspec) | [result](mug-root-11.3.buildinfo): [40 :white_check_mark: ](mug-root-11.3.buildcompare) | | 1.7M |
 | [11.2](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.2/pom) | [mvn jdk24](mug-11.2.buildspec) | [result](mug-root-11.2.buildinfo): [40 :white_check_mark: ](mug-root-11.2.buildcompare) | | 1.7M |
 | [11.1](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.1/pom) | [mvn jdk24](mug-11.1.buildspec) | [result](mug-root-11.1.buildinfo): [39 :white_check_mark: ](mug-root-11.1.buildcompare) | | 1.6M |
