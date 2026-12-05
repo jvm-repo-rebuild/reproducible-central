@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=net.osslabz:lnd-rest-client
+group-id=net.osslabz
+artifact-id=lnd-rest-client
+version=1.0.3
+
+# source information
+source.scm.uri=scm:git:https://github.com/osslabz/lnd-rest-client.git
+source.scm.tag=1.0.3
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=net.osslabz
+outputs.0.filename=lnd-rest-client-1.0.3.pom
+outputs.0.length=31124
+outputs.0.checksums.sha512=3a27284c84161cb8eb9db2d28c9146887c271384d5932649cb245604769ac7459627697f7383b7c6edccd649620feca47790c69f2c1f1e331c74979eb18d8df7
+
+outputs.1.groupId=net.osslabz
+outputs.1.filename=lnd-rest-client-1.0.3.jar
+outputs.1.length=1255635
+outputs.1.checksums.sha512=16b18245a02e33639b87d2e01cea1a46971d60c240f65aa33a3202abe961c8b8cbfa37644009cd1a8ede370b7532e36cba9145e62a7ba25f1ac90912ebc81f0f
+
+outputs.2.groupId=net.osslabz
+outputs.2.filename=lnd-rest-client-1.0.3-sources.jar
+outputs.2.length=645891
+outputs.2.checksums.sha512=87374acee1a0a249215ebaa33de8971c84714ff1d18d4d807f44a3df41f3c7fe9b324562359a2184de4c7b881994d0a17d005e02ad4d82afc287a018aa97f080
