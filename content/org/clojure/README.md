@@ -14,6 +14,7 @@ rebuilding **12 releases** of org.clojure:clojure:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.13.0-alpha12](https://central.sonatype.com/artifact/org.clojure/clojure/1.13.0-alpha12/pom) | | | |
 | [1.13.0-alpha11](https://central.sonatype.com/artifact/org.clojure/clojure/1.13.0-alpha11/pom) | [mvn jdk17](clojure-1.13.0-alpha11.buildspec) | [result](clojure-1.13.0-alpha11.buildinfo): [3 :white_check_mark:  1 :warning:](clojure-1.13.0-alpha11.buildcompare) [:memo:](https://clojure.atlassian.net/browse/CLJ-2959) | 1 :rotating_light: | 6.0M |
 | [1.13.0-alpha10](https://central.sonatype.com/artifact/org.clojure/clojure/1.13.0-alpha10/pom) | [mvn jdk17](clojure-1.13.0-alpha10.buildspec) | [result](clojure-1.13.0-alpha10.buildinfo): [3 :white_check_mark:  1 :warning:](clojure-1.13.0-alpha10.buildcompare) [:memo:](https://clojure.atlassian.net/browse/CLJ-2959) | 1 :rotating_light: | 6.0M |
 | [1.13.0-alpha9](https://central.sonatype.com/artifact/org.clojure/clojure/1.13.0-alpha9/pom) | [mvn jdk17](clojure-1.13.0-alpha9.buildspec) | [result](clojure-1.13.0-alpha9.buildinfo): [3 :white_check_mark:  1 :warning:](clojure-1.13.0-alpha9.buildcompare) [:mag:](clojure-1.13.0-alpha9.diffoscope) [:memo:](https://clojure.atlassian.net/browse/CLJ-2959) | 1 :rotating_light: | 6.0M |
