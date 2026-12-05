@@ -360,8 +360,8 @@ Source code: [https://github.com/eclipse/jetty.project.git](https://github.com/e
 * [org.eclipse.jetty:jetty-xml](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-xml/overview)
 </details>
 
-rebuilding **65 releases** of org.eclipse.jetty:jetty-project:
-- **45** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **66 releases** of org.eclipse.jetty:jetty-project:
+- **46** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 20 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 11, 0 had all their differences removed :recycle:, 11 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
@@ -391,7 +391,7 @@ rebuilding **65 releases** of org.eclipse.jetty:jetty-project:
 | [12.1.0.alpha2](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.0.alpha2/pom) | [mvn jdk22](jetty-project-12.1.0.alpha2.buildspec) | [result](jetty-project-12.1.0.alpha2.buildinfo): [929 :white_check_mark:  8 :warning:](jetty-project-12.1.0.alpha2.buildcompare) [:mag:](jetty-project-12.1.0.alpha2.diffoscope) | - | 322M |
 | [12.1.0.alpha1](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.0.alpha1/pom) | [mvn jdk22](jetty-project-12.1.0.alpha1.buildspec) | [result](jetty-project-12.1.0.alpha1.buildinfo): [889 :white_check_mark: ](jetty-project-12.1.0.alpha1.buildcompare) | | 308M |
 | [12.1.0.alpha0](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.1.0.alpha0/pom) | [mvn jdk22](jetty-project-12.1.0.alpha0.buildspec) | [result](jetty-project-12.1.0.alpha0.buildinfo): [890 :white_check_mark: ](jetty-project-12.1.0.alpha0.buildcompare) | | 308M |
-| [12.0.42](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.0.42/pom) | | | |
+| [12.0.42](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.0.42/pom) | [mvn jdk25](jetty-project-12.0.42.buildspec) | [result](jetty-project-12.0.42.buildinfo): [781 :white_check_mark: ](jetty-project-12.0.42.buildcompare) | | 248M |
 | [12.0.41](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.0.41/pom) | [mvn jdk25](jetty-project-12.0.41.buildspec) | [result](jetty-project-12.0.41.buildinfo): [781 :white_check_mark: ](jetty-project-12.0.41.buildcompare) | | 247M |
 | [12.0.40](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.0.40/pom) | [mvn jdk25](jetty-project-12.0.40.buildspec) | [result](jetty-project-12.0.40.buildinfo): [781 :white_check_mark: ](jetty-project-12.0.40.buildcompare) | | 247M |
 | [12.0.39](https://central.sonatype.com/artifact/org.eclipse.jetty/jetty-project/12.0.39/pom) | [mvn jdk25](jetty-project-12.0.39.buildspec) | [result](jetty-project-12.0.39.buildinfo): [781 :white_check_mark: ](jetty-project-12.0.39.buildcompare) | | 247M |
