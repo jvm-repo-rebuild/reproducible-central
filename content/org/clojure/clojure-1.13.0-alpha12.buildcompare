@@ -1,0 +1,16 @@
+version=1.13.0-alpha12
+ok=3
+ko=1
+ignored=0
+okFiles="clojure-1.13.0-alpha12.pom clojure-1.13.0-alpha12-slim.jar clojure-1.13.0-alpha12-sources.jar"
+koFiles="clojure-1.13.0-alpha12.jar"
+ignoredFiles=""
+reference_java_version="17 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# diffoscope target/reference/org.clojure/clojure-1.13.0-alpha12.jar target/clojure-1.13.0-alpha12.jar
+stabilize_ok=1
+stabilize_ko=0
+stabilize_ignored=0
+stabilize_okFiles="clojure-1.13.0-alpha12.jar.stabilized"
+stabilize_koFiles=""
+stabilize_ignoredFiles=""
