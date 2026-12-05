@@ -20,14 +20,14 @@ Source code: [https://github.com/telicent-oss/rdf-abac](https://github.com/telic
 * [io.telicent.smart-caches:data-security-plugin-rdf-abac-registration](https://central.sonatype.com/artifact/io.telicent.smart-caches/data-security-plugin-rdf-abac-registration/overview)
 </details>
 
-rebuilding **43 releases** of io.telicent.jena:rdf-abac:
+rebuilding **44 releases** of io.telicent.jena:rdf-abac:
 - **38** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 5 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 5, 0 had all their differences removed :recycle:, 5 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 6 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 6, 0 had all their differences removed :recycle:, 6 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [4.2.5](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.5/pom) | | | |
+| [4.2.5](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.5/pom) | [mvn jdk21](rdf-abac-4.2.5.buildspec) | [result](rdf-abac-4.2.5.buildinfo): [21 :white_check_mark:  3 :warning:](rdf-abac-4.2.5.buildcompare) | 2 :rotating_light: 1 :no_entry_sign: | 2.8M |
 | [4.2.4](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.4/pom) | [mvn jdk21](rdf-abac-4.2.4.buildspec) | [result](rdf-abac-4.2.4.buildinfo): [21 :white_check_mark:  3 :warning:](rdf-abac-4.2.4.buildcompare) | 2 :rotating_light: 1 :no_entry_sign: | 2.7M |
 | [4.2.3](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.3/pom) | [mvn jdk21](rdf-abac-4.2.3.buildspec) | [result](rdf-abac-4.2.3.buildinfo): [21 :white_check_mark:  3 :warning:](rdf-abac-4.2.3.buildcompare) | 2 :rotating_light: 1 :no_entry_sign: | 2.7M |
 | [4.2.2](https://central.sonatype.com/artifact/io.telicent.jena/rdf-abac/4.2.2/pom) | [mvn jdk21](rdf-abac-4.2.2.buildspec) | [result](rdf-abac-4.2.2.buildinfo): [21 :white_check_mark:  3 :warning:](rdf-abac-4.2.2.buildcompare) | 2 :rotating_light: 1 :no_entry_sign: | 2.8M |
