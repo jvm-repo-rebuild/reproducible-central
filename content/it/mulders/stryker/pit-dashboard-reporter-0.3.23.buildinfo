@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=PIT Stryker Dashboard reporter
+group-id=it.mulders.stryker
+artifact-id=pit-dashboard-reporter
+version=0.3.23
+
+# source information
+source.scm.uri=scm:git:https://github.com/mthmulders/pit-stryker-dashboard-reporter.git
+source.scm.tag=v0.3.23
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.33.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.16
+
+# output
+
+outputs.0.groupId=it.mulders.stryker
+outputs.0.filename=pit-dashboard-reporter-0.3.23.pom
+outputs.0.length=14732
+outputs.0.checksums.sha512=0ea018ad7559246cbf08f33bab9661390e5f540b5b2b085d77a1caf4fcbef32227608f6b5dc5c861e00b1b78413174def67909dabae158a76039829d4cd50af4
+
+outputs.1.groupId=it.mulders.stryker
+outputs.1.filename=pit-dashboard-reporter-0.3.23.jar
+outputs.1.length=15335
+outputs.1.checksums.sha512=ff12dcfc4ccd913a8f48f66989348dbed6763546bdc2767b0253a1d31e4a79da6d8d71ea70fb70a65f238cfd68fcfbee17c29488521daba84dafdb4d51f08933
+
+outputs.2.groupId=it.mulders.stryker
+outputs.2.filename=pit-dashboard-reporter-0.3.23-sources.jar
+outputs.2.length=11770
+outputs.2.checksums.sha512=1d7f5b67dedf5ac580cca4e52b32d458b7bebab3f911548ef83053f12f482eb8845e62e8bb25e4d2a991e40c7ec8bab8ad695c4907c7f1f2db31ff1b5624ac61
