@@ -1,0 +1,9 @@
+version=428
+ok=6
+ko=0
+ignored=0
+okFiles="airbase-root-428.pom airbase-enforcer-428.pom airbase-enforcer-428.jar airbase-policy-428.pom airbase-policy-428.jar airbase-428.pom"
+koFiles=""
+ignoredFiles=""
+reference_java_version="25 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
