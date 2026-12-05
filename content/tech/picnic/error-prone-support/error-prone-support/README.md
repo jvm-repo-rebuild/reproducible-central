@@ -21,13 +21,13 @@ Source code: [https://github.com/PicnicSupermarket/error-prone-support.git](http
 * [tech.picnic.error-prone-support:refaster-test-support](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/refaster-test-support/overview)
 </details>
 
-rebuilding **30 releases** of tech.picnic.error-prone-support:error-prone-support:
-- **29** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **31 releases** of tech.picnic.error-prone-support:error-prone-support:
+- **30** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 1 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.31.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.31.0/pom) | | | |
+| [0.31.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.31.0/pom) | [mvn jdk25](error-prone-support-0.31.0.buildspec) | [result](error-prone-support-0.31.0.buildinfo): [29 :white_check_mark: ](error-prone-support-0.31.0.buildcompare) | | 8.3M |
 | [0.30.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.30.0/pom) | [mvn jdk25](error-prone-support-0.30.0.buildspec) | [result](error-prone-support-0.30.0.buildinfo): [28 :white_check_mark: ](error-prone-support-0.30.0.buildcompare) | | 8.2M |
 | [0.29.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.29.0/pom) | [mvn jdk25](error-prone-support-0.29.0.buildspec) | [result](error-prone-support-0.29.0.buildinfo): [28 :white_check_mark: ](error-prone-support-0.29.0.buildcompare) | | 8.3M |
 | [0.28.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.28.0/pom) | [mvn jdk25](error-prone-support-0.28.0.buildspec) | [result](error-prone-support-0.28.0.buildinfo): [28 :white_check_mark: ](error-prone-support-0.28.0.buildcompare) | | 7.9M |
