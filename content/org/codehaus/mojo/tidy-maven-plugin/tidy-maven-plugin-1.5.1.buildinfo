@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Tidy Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=tidy-maven-plugin
+version=1.5.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/tidy-maven-plugin.git
+source.scm.tag=1.5.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=tidy-maven-plugin-1.5.1.pom
+outputs.0.length=5986
+outputs.0.checksums.sha512=38e26b539bedee0883d9322d82ac9c5d3f89ff3611dc17d4f8607f302d6118cbe8d7676cc358731c87a4f780f91037a836768b54c293cc7e7299efc6084fa719
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=tidy-maven-plugin-1.5.1.jar
+outputs.1.length=36718
+outputs.1.checksums.sha512=f9275c078650571df496e25dd4a530a4fa6590077d9a0f35dc142879dbaada58bf00375292950cbe6e4e8bb91ff0cedb546985a8e17decd9c5f27fd37829d8da
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=tidy-maven-plugin-1.5.1-source-release.zip
+outputs.2.length=115057
+outputs.2.checksums.sha512=f93110e050dd93207c011ad17c2747a78d4c1aef7aba78256b80a7b90c130520eeccdb16a5d07a902863f0f6b9887411e913819b543371738f8510787d71cf7c
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=tidy-maven-plugin-1.5.1-sources.jar
+outputs.3.length=26522
+outputs.3.checksums.sha512=aaa1872fd05d3b3e06b47650b379287830de2d0f2e32b02409fb6ec79c18e4969314441d927eebb0a2adb9b4bfcca0b48fb7a91c1a33e4f523477c574b8d9b36
