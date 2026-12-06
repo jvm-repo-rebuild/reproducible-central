@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus XML Utilities
+group-id=org.codehaus.plexus
+artifact-id=plexus-xml
+version=4.2.2
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-xml.git
+source.scm.tag=plexus-xml-4.2.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-xml-4.2.2.pom
+outputs.0.length=4830
+outputs.0.checksums.sha512=3ca2b07bfd5d1dd429eb4d88cacf8185b6e4cba4163e4def600e9cea124099bbfe54c6d52623247a6e1b9b1b4fa53594475a7fc5a77d21b2a2c74f612172e8a4
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-xml-4.2.2.jar
+outputs.1.length=93262
+outputs.1.checksums.sha512=d8b1d671aaa2642e93cb4bd0f931333d6da3857b0cb73fac25fbd1ea8e04396b2eb81a068a1404c7420ddc410edded45b2ce63b92e8a2a228c26b738d0023922
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-xml-4.2.2-source-release.zip
+outputs.2.length=187911
+outputs.2.checksums.sha512=2fa5e054a6182b1196a7d4d57fb8a9e739571f6c70b6396ba5c6c24ab8dbb8c4e197ba3ae106c73f377bf6009b924cad13230e1d4cb0e92d445d61a87d5abad5
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-xml-4.2.2-sources.jar
+outputs.3.length=97133
+outputs.3.checksums.sha512=2611ce1041a2ef7128c5ba6fa6ac65ef4434e41d1e82d6052d63d01ac9f802afd618da6fdf3ef304bc1a10af144117849ea29129786f3ea293088bb4636f1164
