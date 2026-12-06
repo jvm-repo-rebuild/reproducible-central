@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Archiver Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-archiver
+version=4.16.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-archiver.git
+source.scm.tag=plexus-archiver-4.16.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-archiver-4.16.1.pom
+outputs.0.length=6579
+outputs.0.checksums.sha512=1ee0670f5e82e6e89c126cb1b260a6254358bccd972523c34a0414ae10bdfd584a64624a27955c0a1ae940fafe24cef13cfea46c21024e22696781ee83066ec9
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-archiver-4.16.1.jar
+outputs.1.length=287409
+outputs.1.checksums.sha512=766dc2397a8948c465cc6473d74bf31fa62823c5ae7be4dd014578054da93bf11f7545f8b053355ce24e209e8c5de5b2f8899f206fccf5b78d3102c2b311d0ea
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-archiver-4.16.1-source-release.zip
+outputs.2.length=577028
+outputs.2.checksums.sha512=68da8bad53098d99ea3b96816b9a79fa252efab2cb9ee27ba4edfbc338a7f6f44b2313ca4982969e8f86c53598997fd8f4d79f876495b271cefef573953e4944
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-archiver-4.16.1-sources.jar
+outputs.3.length=256012
+outputs.3.checksums.sha512=49924fa21d549abe627d41dd0f146ca45438df6eb6d9a076da91af5fe3ffe3df5163b6b22cec8b3899ebe10116ea4fff4194bcc409d31705ee1d37e1870b5c65
