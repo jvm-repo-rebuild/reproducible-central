@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Testing
+group-id=org.codehaus.plexus
+artifact-id=plexus-testing
+version=2.3.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-testing.git
+source.scm.tag=plexus-testing-2.3.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-testing-2.3.0.pom
+outputs.0.length=4350
+outputs.0.checksums.sha512=35a523ee6817280a4bcf623322ad0dec167d272a6780f7c51e237db122ddde6380f0014ee4830de76cd4a0fb17f5158320a8d6cb3097f01eaf4f43876aea8158
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-testing-2.3.0.jar
+outputs.1.length=9359
+outputs.1.checksums.sha512=70977e78c5ab29a47df1b3b622c3157c1306f113a0046e310202adb6652fc1597eb228b0476351edebc63fccb9c74c0168ae24e6b6e6bee1e72e14b767df0349
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-testing-2.3.0-source-release.zip
+outputs.2.length=21312
+outputs.2.checksums.sha512=d445a3c19be99306956b81932162f73b55ffe5f8e270be91540aed5391b90ee790a07b5e29dc702d5a6b9c7632f075f22053e1012185d801f2b77e8ae4bec9c2
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-testing-2.3.0-sources.jar
+outputs.3.length=7429
+outputs.3.checksums.sha512=cb6b512aadd58cc9826b6b923c3494cb5065c652933f3202d0ff7d320a1134bf76b518e3a8dfca0d2ce3277110e998b9acb03d828cc65e5b99e2ec50afd71eab
