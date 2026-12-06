@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Interactivity Handler Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-interactivity
+version=1.6.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-interactivity.git
+source.scm.tag=plexus-interactivity-1.6.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=plexus-interactivity-api
+
+# aggregated output
+
+outputs.0.coordinates=org.codehaus.plexus:plexus-interactivity
+
+outputs.0.0.groupId=org.codehaus.plexus
+outputs.0.0.filename=plexus-interactivity-1.6.1.pom
+outputs.0.0.length=1768
+outputs.0.0.checksums.sha512=db5614def72204de44970ec721254c547d229ac41c88aa7aabe8940eb6aed23cb089d45d4f0324545f486c45cafd578c68231c0576e66b2265c8e00cb05d4a6a
+
+outputs.0.1.groupId=org.codehaus.plexus
+outputs.0.1.filename=plexus-interactivity-1.6.1-source-release.zip
+outputs.0.1.length=25623
+outputs.0.1.checksums.sha512=46d334a19d759a94a3cd1ae95dd03fd6269a8afdff3d3f9f35122da87bb4dccc1eb3286f267d57b0d1d01f2f65356e6a347434b1bc19e96f8e833d07ca24d4af
+
+outputs.1.coordinates=org.codehaus.plexus:plexus-interactivity-api
+
+outputs.1.0.groupId=org.codehaus.plexus
+outputs.1.0.filename=plexus-interactivity-api-1.6.1.pom
+outputs.1.0.length=2065
+outputs.1.0.checksums.sha512=407833fc294119f7129c8141dfdbf4def563eadb1f6fbb742132e199c35a3dc85f7823e12edbe38249f6d93ce570a7e44396efeddfdee8dc44fb8cda78d56e55
+
+outputs.1.1.groupId=org.codehaus.plexus
+outputs.1.1.filename=plexus-interactivity-api-1.6.1.jar
+outputs.1.1.length=10320
+outputs.1.1.checksums.sha512=579ed89349a7b8ba21e37415df10042da4fc080acdee258a49790ca403abfd5b219a641211032534f16725ca8cae009b636a8ca2fc35cfdfed5feb0e0d91b35e
+
+outputs.1.2.groupId=org.codehaus.plexus
+outputs.1.2.filename=plexus-interactivity-api-1.6.1-sources.jar
+outputs.1.2.length=14198
+outputs.1.2.checksums.sha512=57b5da7bb3e19f0d5a1e395a2a5998bac05d2cc7a8aad266a4302c167e43f4eaa78fa3e11079496b015ca50fcfdbf3ffcf59bcea9897b176a852d69d9ee70a8c
