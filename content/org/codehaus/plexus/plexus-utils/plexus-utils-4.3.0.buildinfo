@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Common Utilities
+group-id=org.codehaus.plexus
+artifact-id=plexus-utils
+version=4.3.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-utils.git
+source.scm.tag=plexus-utils-4.3.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-utils-4.3.0.pom
+outputs.0.length=8082
+outputs.0.checksums.sha512=f349cb633961475df46688428820bc336ed5fcae465cf6472b4d22a95016a2e17cf55c737e592d32f5b4dd4892625b3f50a7cea2a3f82eb4a1ebd945db57c997
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-utils-4.3.0.jar
+outputs.1.length=196051
+outputs.1.checksums.sha512=f9ca47822040a1f223b5a147bd70908e957295e1e75bc296ed5694b6e9d7a9d003b28fdd881dcaa9f97791c7512bafc1e29c2bd931a3d217035e02d6601c133b
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-utils-4.3.0-source-release.zip
+outputs.2.length=296295
+outputs.2.checksums.sha512=295fd936ce12402c93a0217121d85de2c90fd45204ce6c18fce5e8f7a011a98731dd0dee59b33f8a7399a0d61ce60a4260d589416559e81aed98ef30198a3740
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-utils-4.3.0-sources.jar
+outputs.3.length=186582
+outputs.3.checksums.sha512=42f062a4c5cdaee12ee4ab0ea018ef498f3d7a16e2f184d6d09924478d4958e35e580ebd83b18e8a602c4bcc849075e668e5aa886973dc156e41bf9bbe481e72
