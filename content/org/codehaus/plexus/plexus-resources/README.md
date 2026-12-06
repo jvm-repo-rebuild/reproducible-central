@@ -7,13 +7,13 @@
 
 Source code: [https://github.com/codehaus-plexus/plexus-resources.git](https://github.com/codehaus-plexus/plexus-resources.git)
 
-rebuilding **5 releases** of org.codehaus.plexus:plexus-resources:
-- **5** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **6 releases** of org.codehaus.plexus:plexus-resources:
+- **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.4.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-resources/1.4.2/pom) | | | |
+| [1.4.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-resources/1.4.2/pom) | [mvn jdk21](plexus-resources-1.4.2.buildspec) | [result](plexus-resources-1.4.2.buildinfo): [4 :white_check_mark: ](plexus-resources-1.4.2.buildcompare) | | 103K |
 | [1.4.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-resources/1.4.1/pom) | [mvn jdk25](plexus-resources-1.4.1.buildspec) | [result](plexus-resources-1.4.1.buildinfo): [4 :white_check_mark: ](plexus-resources-1.4.1.buildcompare) | | 97K |
 | [1.4.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-resources/1.4.0/pom) | [mvn jdk25](plexus-resources-1.4.0.buildspec) | [result](plexus-resources-1.4.0.buildinfo): [4 :white_check_mark: ](plexus-resources-1.4.0.buildcompare) | | 95K |
 | [1.3.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-resources/1.3.1/pom) | [mvn jdk25](plexus-resources-1.3.1.buildspec) | [result](plexus-resources-1.3.1.buildinfo): [4 :white_check_mark: ](plexus-resources-1.3.1.buildcompare) | | 94K |
