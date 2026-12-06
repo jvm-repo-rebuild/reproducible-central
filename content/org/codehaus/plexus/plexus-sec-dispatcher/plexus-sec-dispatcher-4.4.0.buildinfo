@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Security Dispatcher Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-sec-dispatcher
+version=4.4.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-sec-dispatcher.git
+source.scm.tag=sec-dispatcher-4.4.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-sec-dispatcher-4.4.0.pom
+outputs.0.length=4858
+outputs.0.checksums.sha512=8d5d263c843f28b75ac1f9d0787fb92f25d07b30df79c965fc46b0b6ceec99ed021a869dc5af87ed36c14e1bb8efe2bf1bf3b282e50c520bab833cdd1c6988ff
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-sec-dispatcher-4.4.0.jar
+outputs.1.length=92154
+outputs.1.checksums.sha512=ccfaf04a0c16e47512b667edafda1412bac0bd7f5ddf15f889adaab1bbd4818e30d9edb6279d044db85a63a2fe1e8af83d955a357f4c91fe4ff72ffe8007f56f
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-sec-dispatcher-4.4.0-source-release.zip
+outputs.2.length=77521
+outputs.2.checksums.sha512=23cdff76df7b4b4af3d6bf5a53f237ea4a10474a141accab4740707fa7bb515f41e5d4901864cabb39ccd82512a5e996e9aa4844d2868cce30e501f3b73eddc7
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-sec-dispatcher-4.4.0-sources.jar
+outputs.3.length=62576
+outputs.3.checksums.sha512=f8a197af9db7f0b4bd77d28d74e59acb1c904a3161f63378da0b88d82cd6326362d694d1fc3ed108bf6d2d8b637f89e7d5473eb46e5cb25f79ae45cf388339d6
