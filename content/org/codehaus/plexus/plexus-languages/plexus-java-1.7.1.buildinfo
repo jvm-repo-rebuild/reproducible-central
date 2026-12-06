@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Languages
+group-id=org.codehaus.plexus
+artifact-id=plexus-languages
+version=1.7.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-languages.git
+source.scm.tag=plexus-languages-1.7.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+mvn.aggregate.artifact-id=plexus-java
+
+# aggregated output
+
+outputs.0.coordinates=org.codehaus.plexus:plexus-languages
+
+outputs.0.0.groupId=org.codehaus.plexus
+outputs.0.0.filename=plexus-languages-1.7.1.pom
+outputs.0.0.length=4173
+outputs.0.0.checksums.sha512=8dd6a041bfb8ed6818c53b798c71dfd7dd5b2603eec13c6fef27c4c068d86dd892a58527fecd4bfdb1a13a8778cfc454a167e4851284686445d11bbd1a1b58bb
+
+outputs.0.1.groupId=org.codehaus.plexus
+outputs.0.1.filename=plexus-languages-1.7.1-source-release.zip
+outputs.0.1.length=516003
+outputs.0.1.checksums.sha512=450254d46beaea4af44c5d27dccae403714be20dbfad3c7cb6cf32b2cbab1d497b4a1e9ca798ed1015ecbb3a15fbf08801ff19837c3ab243b693b5d8f9400aeb
+
+outputs.1.coordinates=org.codehaus.plexus:plexus-java
+
+outputs.1.0.groupId=org.codehaus.plexus
+outputs.1.0.filename=plexus-java-1.7.1.pom
+outputs.1.0.length=3957
+outputs.1.0.checksums.sha512=0a3ee66436b3272f25a0c8a953a630be66798213dbcc019471927fcdef8cdc845afbf95dc9734e435202bded4442b2af51cf4438e8cd1bd43590d021b9a0d693
+
+outputs.1.1.groupId=org.codehaus.plexus
+outputs.1.1.filename=plexus-java-1.7.1.jar
+outputs.1.1.length=59198
+outputs.1.1.checksums.sha512=5eb01e348710151e20313c1e7393ebd464ae890546825d7a2a982a086caf906baba9597eebeb50db933d38b284ef815f5542be2fb41a84c5553b74808e94c681
+
+outputs.1.2.groupId=org.codehaus.plexus
+outputs.1.2.filename=plexus-java-1.7.1-sources.jar
+outputs.1.2.length=36076
+outputs.1.2.checksums.sha512=d0ed1b3337a106151db1065e0ee4914c4a291ad48e7380b236e941088ef11ec2934e25b5869421363b9ccc8a8dc10d0edbdd2bb8d2225839690a8743f2d9f73d
