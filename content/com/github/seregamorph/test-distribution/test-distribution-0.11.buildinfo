@@ -1,0 +1,86 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=test-distribution
+group-id=com.github.seregamorph
+artifact-id=test-distribution
+version=0.11
+
+# source information
+source.scm.uri=scm:git:git@github.com:seregamorph/test-distribution.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+mvn.aggregate.artifact-id=test-distribution-spring-provider
+
+# aggregated output
+
+outputs.0.coordinates=com.github.seregamorph:test-distribution
+
+outputs.0.0.groupId=com.github.seregamorph
+outputs.0.0.filename=test-distribution-0.11.pom
+outputs.0.0.length=12126
+outputs.0.0.checksums.sha512=eab6c1e11e1a9724f037f1f0e9ebd3e386f106cf999b7744b928b0e4361ec7a2f654ccb7c823d7d59edf696073e59f5aefb9e8157a6aec9522de1a0e2145d4fd
+
+outputs.1.coordinates=com.github.seregamorph:test-distribution-provider
+
+outputs.1.0.groupId=com.github.seregamorph
+outputs.1.0.filename=test-distribution-provider-0.11.pom
+outputs.1.0.length=1153
+outputs.1.0.checksums.sha512=1de33b17b26f7842269ddc321451d52bda2534ef61d2abf92eab9c0cabc977d90280c46398f02acc753ab16bf2cab114e9a823c72c3b1636b4efc2f4d2b6843b
+
+outputs.1.1.groupId=com.github.seregamorph
+outputs.1.1.filename=test-distribution-provider-0.11.jar
+outputs.1.1.length=5918
+outputs.1.1.checksums.sha512=1297b949380c1299748ba03aba264ee875235cebbfbb472dfde72b9e60529d29df2409e99ca8abbc176f5d91378ba3bbaf241c86b22474bbdf79e8daff6fdb8f
+
+outputs.1.2.groupId=com.github.seregamorph
+outputs.1.2.filename=test-distribution-provider-0.11-sources.jar
+outputs.1.2.length=4737
+outputs.1.2.checksums.sha512=9858d0d1250faedcb3e5de217486dac3ea690acdabddeccf4719f8a3ee404f3e7af84d6173e0b11e7a0b6d2d78c9a18a094b17b69c99d4644e0c102a5cc91e7b
+
+outputs.2.coordinates=com.github.seregamorph:test-distribution-maven-plugin
+
+outputs.2.0.groupId=com.github.seregamorph
+outputs.2.0.filename=test-distribution-maven-plugin-0.11.pom
+outputs.2.0.length=3010
+outputs.2.0.checksums.sha512=f39e74dadd19fd1c950d7747f6110c0e878f67e2ecb9473901ea339983545d78f4c56eabf9a0330346ad4933f2cb0ccf9d7b8eeb8c7e8abdb18e6103bde940ba
+
+outputs.2.1.groupId=com.github.seregamorph
+outputs.2.1.filename=test-distribution-maven-plugin-0.11.jar
+outputs.2.1.length=21051
+outputs.2.1.checksums.sha512=1c33f7e6e8d4870bfd5f11f98fab115cdd757ae62435e92b522fb1ae2b2012dabb1a208402cab27f4ee9c593dae820ab5ffa7576c74ebfb7068877fa78cd98ef
+
+outputs.2.2.groupId=com.github.seregamorph
+outputs.2.2.filename=test-distribution-maven-plugin-0.11-sources.jar
+outputs.2.2.length=10679
+outputs.2.2.checksums.sha512=5c70e46681d2e74bd737102149043d54803e57cf2a0d8d73af3ea4ab733d14ab04936fb0a43ab2f72a9913b8617822eb981a320b3331138d1e3c35b9f3c8ee0f
+
+outputs.3.coordinates=com.github.seregamorph:test-distribution-spring-provider
+
+outputs.3.0.groupId=com.github.seregamorph
+outputs.3.0.filename=test-distribution-spring-provider-0.11.pom
+outputs.3.0.length=2429
+outputs.3.0.checksums.sha512=56d5157e110c09c259cdd71485c72182569a281c9fcdf09908b694c4f88c93cbdba57fb03b22f80c1570a3a95e86ff85e902909e1ce1f27e471bff0d9944e818
+
+outputs.3.1.groupId=com.github.seregamorph
+outputs.3.1.filename=test-distribution-spring-provider-0.11.jar
+outputs.3.1.length=14536
+outputs.3.1.checksums.sha512=6b17bba62bf7cc2cf7c66b1f5842c610218ad20d6453552ce570695c71978d0596a38f909c14dcb4541113b07808c03ddb622ca5bc0f59bab39c0e4256d8dcaf
+
+outputs.3.2.groupId=com.github.seregamorph
+outputs.3.2.filename=test-distribution-spring-provider-0.11-sources.jar
+outputs.3.2.length=9390
+outputs.3.2.checksums.sha512=7f0901e22cf06aaa750d2f960f01088acf3d3f024bbacccaadf858cc5ce64b8f3a9b17111fbef66b5ff47d535a63e5fabbf4009abcdc858f6fa6a9bb81e843f7
