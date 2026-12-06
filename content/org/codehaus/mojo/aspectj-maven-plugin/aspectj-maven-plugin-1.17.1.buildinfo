@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Mojo's AspectJ Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=aspectj-maven-plugin
+version=1.17.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/aspectj-maven-plugin.git
+source.scm.tag=1.17.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.5
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=aspectj-maven-plugin-1.17.1.pom
+outputs.0.length=13140
+outputs.0.checksums.sha512=35f88be18b8e003f9230e03f6222ae56a36a4e5fee477edb88a79a6f028740f44dfb1631c8644ceb1c2d9539371aa855f451190eace12826d96ba0a2a238f57f
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=aspectj-maven-plugin-1.17.1.jar
+outputs.1.length=64019
+outputs.1.checksums.sha512=a96e3bb945c689a0f478830142afcfb66d30621c970c9ba6702737a389fa76b179a8886c57d73c9d7b1a7831dc94657c6d5d66bdee27bfbbdcfa57d2b7bcf7f6
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=aspectj-maven-plugin-1.17.1-source-release.zip
+outputs.2.length=259717
+outputs.2.checksums.sha512=c399b948ebf82dd76dd72d50e512aeb2f2e5316acc0bfc3b5f440c60c2a27996f726c093e6466835340197e9d03471217d0faffc0d4ee5268e1b604fec94faa6
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=aspectj-maven-plugin-1.17.1-sources.jar
+outputs.3.length=46098
+outputs.3.checksums.sha512=b6733ca06bc0f2050c6d0b4e16c245e4687b281354e1191392ae6404a17c93425e044aa606e536de22c5d8bd26b7308d9bdc684975d206dc2d33b5359a4430a5
