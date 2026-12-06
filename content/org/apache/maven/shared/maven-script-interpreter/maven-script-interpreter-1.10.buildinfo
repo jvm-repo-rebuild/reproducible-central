@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Script Interpreter
+group-id=org.apache.maven.shared
+artifact-id=maven-script-interpreter
+version=1.10
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-script-interpreter.git
+source.scm.tag=maven-script-interpreter-1.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.maven.shared
+outputs.0.filename=maven-script-interpreter-1.10.pom
+outputs.0.length=4605
+outputs.0.checksums.sha512=2112fd67c53f7ca3f58362ab501d158e852212cbd326a64370a14f4f9549fd1158e76d9e6875fed34632caf2ee74cb2ff34b8773caab0a6e52c329d6f062707d
+
+outputs.1.groupId=org.apache.maven.shared
+outputs.1.filename=maven-script-interpreter-1.10.jar
+outputs.1.length=30408
+outputs.1.checksums.sha512=94e066698af3eef3162956a9bfc066fda62af272e079825b150b8ae5c18ff3e28345106432c61fd4efcc2033f4f5fdb38c145acc43a02026700197b8f439df27
+
+outputs.2.groupId=org.apache.maven.shared
+outputs.2.filename=maven-script-interpreter-1.10-source-release.zip
+outputs.2.length=67318
+outputs.2.checksums.sha512=3690a92c0a2f0f5ba6001dbe45fc48104008fc76e968e3879372943d3970a7300313fa9555dae3cffcb44eabd79f6fcec62c43b08badbbbadcc5d40f30051971
+
+outputs.3.groupId=org.apache.maven.shared
+outputs.3.filename=maven-script-interpreter-1.10-sources.jar
+outputs.3.length=26781
+outputs.3.checksums.sha512=d4e9a553e1ba5038f5181a769ec8d7a24156fdb303f308579ef0c38b56586e5d9eefaa108c722cfd08d97247f2262581416dac439e357848a19facfd69bf0f00
+
+outputs.4.groupId=org.apache.maven.shared
+outputs.4.filename=maven-script-interpreter-1.10-cyclonedx.xml
+outputs.4.length=13231
+outputs.4.checksums.sha512=98e73a7e15f1c3c4ca1556de891bcdd590b864428cb2b9aa105a9df7f8431db541d341f9b6e104172aad1b94310f80cb938949a8faad0295d15946bb1fc01159
+
+outputs.5.groupId=org.apache.maven.shared
+outputs.5.filename=maven-script-interpreter-1.10-cyclonedx.json
+outputs.5.length=14647
+outputs.5.checksums.sha512=2f6310d68d0f30840383a2a5a4b28ab64f6227ca304a1150803adcb0f4ccd56ed9c222cf9513bb3560576673a5e72b84f7beaa03b78040a989ab2e2a04605505
