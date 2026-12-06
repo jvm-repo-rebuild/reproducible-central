@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=BuildPlan Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=buildplan-maven-plugin
+version=2.4.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/buildplan-maven-plugin.git
+source.scm.tag=v2.4.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=buildplan-maven-plugin-2.4.1.pom
+outputs.0.length=9916
+outputs.0.checksums.sha512=7799b04b22d885215ee5e5ad99effc00b917b2e95d81aff2e315e9ce2764245a7434bfea9fba175f8f0faa9fdeda1d6e4ba111100d1c3db533c2a8a915ce5597
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=buildplan-maven-plugin-2.4.1.jar
+outputs.1.length=53649
+outputs.1.checksums.sha512=49f54b7330a5d1fdd859976d351b371ee68f8ec5a835b8be91846b817681a14108374db28bad03d56bf72c0b452b10bcbddfb217c66e236fff995bb73d40f14c
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=buildplan-maven-plugin-2.4.1-source-release.zip
+outputs.2.length=407929
+outputs.2.checksums.sha512=acb3b24760cf3d7cacefc186a1cb9ed7bb0e192d061e5c19bd106b53e0d4ed8a46f182b5845286d7e531799fba0bd3ac9ee1defaa53c29295213b7dc1c5be473
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=buildplan-maven-plugin-2.4.1-sources.jar
+outputs.3.length=32928
+outputs.3.checksums.sha512=86c98070883613c219f980cc3c9504b305a70e1675e710423e680dff855d334ea0cab42b2425f9c07358811573f65aa0d140bb86ef3ea33169270eb05e732bd0
