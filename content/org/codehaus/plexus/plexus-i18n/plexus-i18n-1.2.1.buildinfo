@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus I18N Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-i18n
+version=1.2.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-i18n.git
+source.scm.tag=plexus-i18n-1.2.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-i18n-1.2.1.pom
+outputs.0.length=3258
+outputs.0.checksums.sha512=30e202545d59ec998066e9c19992bdc89c71f60d142c6cfc8e97ae44b490ce5fb5feefd79526ea8671d1ddd8b9011230648e3b5e428aadbce24122f71e13e3e7
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-i18n-1.2.1.jar
+outputs.1.length=10368
+outputs.1.checksums.sha512=c965f3cd912ea50eef313a8d2833e03497f38f73fd7f30bd6a83ba6558e64d7426d0faed95a63fa3122aff7f44db8e72e7ad562ec39b0e999eebbbf4aeb34943
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-i18n-1.2.1-source-release.zip
+outputs.2.length=24463
+outputs.2.checksums.sha512=5e38adc4bfa596de67976c3fb2f86f9e57f17eb0431efb2baaa24b50350f490e6cf650335ccd2de579e1f5bcfe3b8eab2ed78ecfe2ed62ac4575214ac0b7f3ea
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-i18n-1.2.1-sources.jar
+outputs.3.length=8882
+outputs.3.checksums.sha512=bdb6491a56cc264607874ea36e491ad2da4fb0a7f111050e206359a09b499fd3513f145a6423167cd095eb0502bab316bfa478bb0fb2eb45abae02bdbd533e52
