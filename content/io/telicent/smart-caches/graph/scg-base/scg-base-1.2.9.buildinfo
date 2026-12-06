@@ -1,0 +1,62 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Telicent Smart Cache Graph - Parent
+group-id=io.telicent.smart-caches.graph
+artifact-id=scg-base
+version=1.2.9
+
+# source information
+source.scm.uri=scm:git:git@github.com:Telicent-oss/smart-cache-graph
+source.scm.tag=1.2.9
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=scg-system
+
+# aggregated output
+
+outputs.0.coordinates=io.telicent.smart-caches.graph:scg-base
+
+outputs.0.0.groupId=io.telicent.smart-caches.graph
+outputs.0.0.filename=scg-base-1.2.9.pom
+outputs.0.0.length=35378
+outputs.0.0.checksums.sha512=8c4a18f6dc00274446290863eb38a72a5a9e50c3130880c670087b73211905804e5558ed0293cca3ae9b89ac179bffff8d96e2a418ca0059c25df64cf8034948
+
+outputs.0.1.groupId=io.telicent.smart-caches.graph
+outputs.0.1.filename=scg-base-1.2.9-cyclonedx.json
+outputs.0.1.length=544670
+outputs.0.1.checksums.sha512=24952ce30f5073a47822f6ff0656a0a46d662b5436b1875d8d6478b11bcaa91f25667196377e201082cb1f286be44eb9a8ebf32d2deab5bcc307b11f5aa53eff
+
+outputs.1.coordinates=io.telicent.smart-caches.graph:scg-system
+
+outputs.1.0.groupId=io.telicent.smart-caches.graph
+outputs.1.0.filename=scg-system-1.2.9.pom
+outputs.1.0.length=15081
+outputs.1.0.checksums.sha512=49c5feb3b2cb84dc7a7f9a29947afd748bd137931e5f044a31681b78c632f8c867e8eff626be1dcd9ef419a51ee3d13f2d81f3adf3c5c06575a66c8cecb6489f
+
+outputs.1.1.groupId=io.telicent.smart-caches.graph
+outputs.1.1.filename=scg-system-1.2.9.jar
+outputs.1.1.length=313092
+outputs.1.1.checksums.sha512=76244b026604f352c9bd032586a754875ab76a3ce07afd2d66ce6fa955a226ed1f24d1f974a742c12e3721fc1653ae906175a7363923e784f90551a7ce20b57e
+
+outputs.1.2.groupId=io.telicent.smart-caches.graph
+outputs.1.2.filename=scg-system-1.2.9-sources.jar
+outputs.1.2.length=184864
+outputs.1.2.checksums.sha512=c737112ae2bc79aed408bd205889a191df3312e2e1c11567c5bfc985527066ac3315239fb2e5b0098970563d3b83a950559535c2c363879db91b19cbd04ffe06
+
+outputs.1.3.groupId=io.telicent.smart-caches.graph
+outputs.1.3.filename=scg-system-1.2.9-cyclonedx.json
+outputs.1.3.length=418157
+outputs.1.3.checksums.sha512=9b1fef457443f76f35aa26f88de3678c723b4fce4817d9afef6ec593649f0b30fed5a97f3161bb7d91461a3b889cc30fb380838c46e8e675b5c9dd61d288607d
