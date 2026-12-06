@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Velocity Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-velocity
+version=2.4.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-velocity.git
+source.scm.tag=plexus-velocity-2.4.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-velocity-2.4.1.pom
+outputs.0.length=4707
+outputs.0.checksums.sha512=4ea190c3966243b0cb66eced310249346030a4be8d68194b8246c051396d745ed92b41b260717d12bdd83e7a856d852fb64155945ba37120155dd8edba7d3925
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-velocity-2.4.1.jar
+outputs.1.length=6349
+outputs.1.checksums.sha512=84129fbcfe6edd35fb0c291a17d2ed8e9ee70eaa5c894cab094967761b8ce99482a76c4c1bab6ce78ea20ffc33ebc7006eaf84a6c1cfda63fbbd32060fecc681
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-velocity-2.4.1-source-release.zip
+outputs.2.length=19618
+outputs.2.checksums.sha512=cbf483a643be989336a43564fb55c37fb4598832f7f05d4ecfffd3d9fc58cba080daedffdc776729d76354f927aeca1187cce04abd54317d1adb5f4a6df64c1e
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-velocity-2.4.1-sources.jar
+outputs.3.length=6752
+outputs.3.checksums.sha512=98c238a3bf96d6311c4c5ef3622af88cd906dd28731935b0f87bb25e08c45cc901d4a7fff33ec7677199489aa3820b13641196bf9aac386efb766f82e5651b39
