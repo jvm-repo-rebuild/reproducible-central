@@ -3,14 +3,15 @@
   <groupId>org.codehaus.plexus</groupId>
   <artifactId>plexus-xml</artifactId>
   <versioning>
-    <latest>4.2.1</latest>
-    <release>4.2.1</release>
+    <latest>4.2.2</latest>
+    <release>4.2.2</release>
     <versions>
       <version>3.0.0</version>
       <version>3.0.1</version>
       <version>3.0.2</version>
       <version>3.1.0</version>
       <version>3.1.1</version>
+      <version>3.1.2</version>
       <version>4.0.0</version>
       <version>4.0.1</version>
       <version>4.0.2</version>
@@ -20,7 +21,8 @@
       <version>4.1.1</version>
       <version>4.2.0</version>
       <version>4.2.1</version>
+      <version>4.2.2</version>
     </versions>
-    <lastUpdated>20261114143754</lastUpdated>
+    <lastUpdated>20261205223908</lastUpdated>
   </versioning>
 </metadata>

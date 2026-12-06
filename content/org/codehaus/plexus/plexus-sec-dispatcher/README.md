@@ -13,6 +13,7 @@ rebuilding **8 releases** of org.codehaus.plexus:plexus-sec-dispatcher:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.4.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-sec-dispatcher/4.4.0/pom) | | | |
 | [4.3.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-sec-dispatcher/4.3.0/pom) | [mvn jdk25](plexus-sec-dispatcher-4.3.0.buildspec) | [result](plexus-sec-dispatcher-4.3.0.buildinfo): [4 :white_check_mark: ](plexus-sec-dispatcher-4.3.0.buildcompare) | | 209K |
 | [4.2.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-sec-dispatcher/4.2.0/pom) | [mvn jdk25](plexus-sec-dispatcher-4.2.0.buildspec) | [result](plexus-sec-dispatcher-4.2.0.buildinfo): [4 :white_check_mark: ](plexus-sec-dispatcher-4.2.0.buildcompare) | | 194K |
 | [4.1.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-sec-dispatcher/4.1.0/pom) | [mvn jdk17](plexus-sec-dispatcher-4.1.0.buildspec) | [result](plexus-sec-dispatcher-4.1.0.buildinfo): [4 :white_check_mark: ](plexus-sec-dispatcher-4.1.0.buildcompare) | | 191K |

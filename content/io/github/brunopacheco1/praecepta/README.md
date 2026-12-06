@@ -36,6 +36,7 @@ rebuilding **13 releases** of io.github.brunopacheco1:praecepta:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.15.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.15.0/pom) | | | |
 | [0.14.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.14.0/pom) | [mvn jdk25](praecepta-0.14.0.buildspec) | [result](praecepta-0.14.0.buildinfo): [56 :white_check_mark: ](praecepta-0.14.0.buildcompare) | | 2.8M |
 | [0.13.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.13.0/pom) | [mvn jdk25](praecepta-0.13.0.buildspec) | [result](praecepta-0.13.0.buildinfo): [56 :white_check_mark: ](praecepta-0.13.0.buildcompare) | | 2.7M |
 | [0.12.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.12.0/pom) | [mvn jdk25](praecepta-0.12.0.buildspec) | [result](praecepta-0.12.0.buildinfo): [44 :white_check_mark: ](praecepta-0.12.0.buildcompare) | | 2.2M |

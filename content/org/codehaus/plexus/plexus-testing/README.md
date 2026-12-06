@@ -13,6 +13,7 @@ rebuilding **14 releases** of org.codehaus.plexus:plexus-testing:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.3.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-testing/2.3.0/pom) | | | |
 | [2.2.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-testing/2.2.0/pom) | [mvn jdk25](plexus-testing-2.2.0.buildspec) | [result](plexus-testing-2.2.0.buildinfo): [4 :white_check_mark: ](plexus-testing-2.2.0.buildcompare) | | 38K |
 | [2.1.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-testing/2.1.0/pom) | [mvn jdk25](plexus-testing-2.1.0.buildspec) | [result](plexus-testing-2.1.0.buildinfo): [4 :white_check_mark: ](plexus-testing-2.1.0.buildcompare) | | 37K |
 | [2.0.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-testing/2.0.2/pom) | [mvn jdk21](plexus-testing-2.0.2.buildspec) | [result](plexus-testing-2.0.2.buildinfo): [4 :white_check_mark: ](plexus-testing-2.0.2.buildcompare) | | 37K |

@@ -3,8 +3,8 @@
   <groupId>org.codehaus.mojo</groupId>
   <artifactId>versions-maven-plugin</artifactId>
   <versioning>
-    <latest>2.25.3</latest>
-    <release>2.25.3</release>
+    <latest>2.26.0</latest>
+    <release>2.26.0</release>
     <versions>
       <version>1.0-alpha-1</version>
       <version>1.0-alpha-2</version>
@@ -50,7 +50,8 @@
       <version>2.25.1</version>
       <version>2.25.2</version>
       <version>2.25.3</version>
+      <version>2.26.0</version>
     </versions>
-    <lastUpdated>20261122235810</lastUpdated>
+    <lastUpdated>20261206013414</lastUpdated>
   </versioning>
 </metadata>

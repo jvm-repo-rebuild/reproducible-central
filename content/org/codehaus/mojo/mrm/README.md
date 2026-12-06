@@ -24,6 +24,7 @@ rebuilding **9 releases** of org.codehaus.mojo:mrm:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.1.1](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.1.1/pom) | | | |
 | [2.1.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.1.0/pom) | [mvn jdk25](mrm-2.1.0.buildspec) | [result](mrm-2.1.0.buildinfo): [17 :white_check_mark: ](mrm-2.1.0.buildcompare) | | 572K |
 | [2.0.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/2.0.0/pom) | [mvn jdk25](mrm-2.0.0.buildspec) | [result](mrm-2.0.0.buildinfo): [17 :white_check_mark: ](mrm-2.0.0.buildcompare) | | 569K |
 | [1.8.0](https://central.sonatype.com/artifact/org.codehaus.mojo/mrm/1.8.0/pom) | [mvn jdk17](mrm-1.8.0.buildspec) | [result](mrm-1.8.0.buildinfo): [11 :white_check_mark: ](mrm-1.8.0.buildcompare) | | 429K |

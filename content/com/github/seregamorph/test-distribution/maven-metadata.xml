@@ -3,8 +3,8 @@
   <groupId>com.github.seregamorph</groupId>
   <artifactId>test-distribution</artifactId>
   <versioning>
-    <latest>0.10</latest>
-    <release>0.10</release>
+    <latest>0.11</latest>
+    <release>0.11</release>
     <versions>
       <version>0.1</version>
       <version>0.2</version>
@@ -16,7 +16,8 @@
       <version>0.8</version>
       <version>0.9</version>
       <version>0.10</version>
+      <version>0.11</version>
     </versions>
-    <lastUpdated>20260606085912</lastUpdated>
+    <lastUpdated>20261205111803</lastUpdated>
   </versioning>
 </metadata>
