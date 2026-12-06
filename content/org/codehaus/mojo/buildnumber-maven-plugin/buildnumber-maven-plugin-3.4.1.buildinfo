@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Build Number Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=buildnumber-maven-plugin
+version=3.4.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/buildnumber-maven-plugin.git
+source.scm.tag=3.4.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=buildnumber-maven-plugin-3.4.1.pom
+outputs.0.length=11682
+outputs.0.checksums.sha512=c942d9cc76c25b7bc76a725cfe511bbcb712008016634bb3f4a398504fed64781df46c899057271ac8e7fe83fbfe46742f97f57001ce87ee3e148e96e433c100
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=buildnumber-maven-plugin-3.4.1.jar
+outputs.1.length=45693
+outputs.1.checksums.sha512=fc2c14b6116117022c863f0fe1539b61c2c31c27f8fd4eb4449bf233edaf95b182f3b89ac90a162fc89d3966494af734642df5c7f68c209033dd2b1703c0b660
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=buildnumber-maven-plugin-3.4.1-source-release.zip
+outputs.2.length=145087
+outputs.2.checksums.sha512=26772b13819b77aa0cd6d7b255293d40b58934028ab0b0fd4e88b4fe0029b2222e7ee3994c085410a73f1566188bfcd6f27ab4a7a27624f4a7f465e4e7dc9ae0
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=buildnumber-maven-plugin-3.4.1-sources.jar
+outputs.3.length=29731
+outputs.3.checksums.sha512=ee42eb5036bc5a9031ddcd89a3bc8a1528395eefc9cf00c8c7a1c7df9797dba4e17fdf363e975e80bdae8208fe9fe9a30bda9107a03213637ab47b1cfc9c0fa4
