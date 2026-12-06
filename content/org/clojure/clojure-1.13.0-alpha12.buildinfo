@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=clojure
+group-id=org.clojure
+artifact-id=clojure
+version=1.13.0-alpha12
+
+# source information
+source.scm.uri=scm:git:git@github.com:clojure/clojure.git
+source.scm.tag=clojure-1.13.0-alpha12
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.clojure
+outputs.0.filename=clojure-1.13.0-alpha12.pom
+outputs.0.length=11078
+outputs.0.checksums.sha512=37c78abb5c28981f34c4333a2a87f28d8a654709b8043be0eac4a6f76a9926bc7087b88210366db591e315b181845f6ddbb2b0705c65aa304bdc01e85443511b
+
+outputs.1.groupId=org.clojure
+outputs.1.filename=clojure-1.13.0-alpha12.jar
+outputs.1.length=4697528
+outputs.1.checksums.sha512=b95cef102480d68755b6aa16161d5c3424ae2a654196dcb7e90a5eff6da42b9fe4953cb846f80808812ff9c49ea5a63503bc86260503928c982d78801ce95060
+
+outputs.2.groupId=org.clojure
+outputs.2.filename=clojure-1.13.0-alpha12-slim.jar
+outputs.2.length=1192453
+outputs.2.checksums.sha512=5326df91baea1dd065a5fb951afa3651d922b44aef6c20baf337695f327ca621dde6c0e98c265a0558674b059dfd62e029d515f31b5e70746d80968f5a469685
+
+outputs.3.groupId=org.clojure
+outputs.3.filename=clojure-1.13.0-alpha12-sources.jar
+outputs.3.length=703474
+outputs.3.checksums.sha512=49b45e467ae61d866c1154b13739ac71ef1c0752f2c1a3550ee415235e46ef7798ab9edc1893a64f1d20366fde2d734c7d972b15eb56c9c4f03d0395417ffa3a
