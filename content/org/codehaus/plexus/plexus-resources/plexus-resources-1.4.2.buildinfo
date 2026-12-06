@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Resource Component
+group-id=org.codehaus.plexus
+artifact-id=plexus-resources
+version=1.4.2
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-resources.git
+source.scm.tag=plexus-resources-1.4.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-resources-1.4.2.pom
+outputs.0.length=4736
+outputs.0.checksums.sha512=f1d042daa6459678f6aa0f4700f8d683fcdc0b04950dcc25ab4291c389c3d88b5fa549f2d7efd5bc58e04d343799c540a393fce067da737a07d737b852c2f87c
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-resources-1.4.2.jar
+outputs.1.length=23822
+outputs.1.checksums.sha512=c9c6db7798e5e876c0759b7d48a7a3a6d4966bbb870d474227cb348f6caa4381e162c6ee985c53e42f1beff8e0cf7da9495c71d17a90def0293a82c0788779d4
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-resources-1.4.2-source-release.zip
+outputs.2.length=51702
+outputs.2.checksums.sha512=ff0ea3ca924b0e1161a1f666bee6a6aa060a15e30ce2389c66930b4b4619a2cfd32c4710329d9d5c43f8a184ece923aec0999934c3ba969849ecf9c29093052d
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-resources-1.4.2-sources.jar
+outputs.3.length=25143
+outputs.3.checksums.sha512=fc2dbd975018300221a78a3aeafd5f5676b653e9fd5edfb5f07a2108ed741e24730f54c669c74990bd6310352480b760461f25124b37c23b078dbe05392c54b2
