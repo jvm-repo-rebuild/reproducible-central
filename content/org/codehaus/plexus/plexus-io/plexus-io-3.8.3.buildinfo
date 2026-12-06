@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus IO Components
+group-id=org.codehaus.plexus
+artifact-id=plexus-io
+version=3.8.3
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-io.git
+source.scm.tag=plexus-io-3.8.3
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-io-3.8.3.pom
+outputs.0.length=4013
+outputs.0.checksums.sha512=22ba5d4b0204074afed60c45610f508283b21747f404afffcaccbd8cfd87c53ecdb1565d4655e8b707d0c565e842cb8bbbf1db4dfd525d2555bb939327f1fd32
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-io-3.8.3.jar
+outputs.1.length=83155
+outputs.1.checksums.sha512=43e5fba8bc5eecf79828e9db6767b444078255c4a9d65c317a059000389e6a31c01fd432055c2aea2051d61b2f0da246f6ac9f6f49954ae815cc8e1481636b02
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-io-3.8.3-source-release.zip
+outputs.2.length=117562
+outputs.2.checksums.sha512=d8b152fb72596db10f054027478b243507d5f24564b3be347a8fe427b72dcfd60e7338c1c487d8957f1c9f90f2a0ecad0927fb8cebf931e47e2148571ab52396
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-io-3.8.3-sources.jar
+outputs.3.length=70864
+outputs.3.checksums.sha512=c37428b9bebbb31b20678bbd334b507466a6b9e22e17ad9c2187f91c85f425c1f5bbc4340963f88b8becb1906198bf5173dd481b1a2430341bd40502733f62b4
