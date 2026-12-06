@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/brunopacheco1/praecepta.git](https://github.com/brunopacheco1/praecepta.git)
 
-<details><summary>This project defines 19 modules:</summary>
+<details><summary>This project defines 20 modules:</summary>
 
 * [io.github.brunopacheco1.praecepta:io.github.brunopacheco1.praecepta.gradle.plugin](https://central.sonatype.com/artifact/io.github.brunopacheco1.praecepta/io.github.brunopacheco1.praecepta.gradle.plugin/overview)
 * [io.github.brunopacheco1:praecepta](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/overview)
@@ -15,6 +15,7 @@ Source code: [https://github.com/brunopacheco1/praecepta.git](https://github.com
 * [io.github.brunopacheco1:praecepta-engine](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-engine/overview)
 * [io.github.brunopacheco1:praecepta-gradle-plugin](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-gradle-plugin/overview)
 * [io.github.brunopacheco1:praecepta-integration](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-integration/overview)
+* [io.github.brunopacheco1:praecepta-kotlin](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-kotlin/overview)
 * [io.github.brunopacheco1:praecepta-loader](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-loader/overview)
 * [io.github.brunopacheco1:praecepta-maven-plugin](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-maven-plugin/overview)
 * [io.github.brunopacheco1:praecepta-micronaut](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-micronaut/overview)
@@ -30,13 +31,13 @@ Source code: [https://github.com/brunopacheco1/praecepta.git](https://github.com
 * [io.github.brunopacheco1:praecepta-spring-boot4-starter](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-spring-boot4-starter/overview)
 </details>
 
-rebuilding **13 releases** of io.github.brunopacheco1:praecepta:
-- **13** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **14 releases** of io.github.brunopacheco1:praecepta:
+- **14** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.15.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.15.0/pom) | | | |
+| [0.15.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.15.0/pom) | [mvn jdk25](praecepta-0.15.0.buildspec) | [result](praecepta-0.15.0.buildinfo): [60 :white_check_mark: ](praecepta-0.15.0.buildcompare) | | 3.0M |
 | [0.14.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.14.0/pom) | [mvn jdk25](praecepta-0.14.0.buildspec) | [result](praecepta-0.14.0.buildinfo): [56 :white_check_mark: ](praecepta-0.14.0.buildcompare) | | 2.8M |
 | [0.13.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.13.0/pom) | [mvn jdk25](praecepta-0.13.0.buildspec) | [result](praecepta-0.13.0.buildinfo): [56 :white_check_mark: ](praecepta-0.13.0.buildcompare) | | 2.7M |
 | [0.12.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.12.0/pom) | [mvn jdk25](praecepta-0.12.0.buildspec) | [result](praecepta-0.12.0.buildinfo): [44 :white_check_mark: ](praecepta-0.12.0.buildcompare) | | 2.2M |
