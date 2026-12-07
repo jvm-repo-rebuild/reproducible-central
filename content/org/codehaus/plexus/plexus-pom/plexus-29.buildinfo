@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus
+group-id=org.codehaus.plexus
+artifact-id=plexus
+version=29
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-pom.git
+source.scm.tag=plexus-29
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-29.pom
+outputs.0.length=36013
+outputs.0.checksums.sha512=61775b1eecf5f1a1d96f038bbb5cbb7fb038a63b7d6e1c10956ee1e7e23c2893caaa9f45802121497c3661d114d1a901cd8559a91b35c71a32b0de6ca984994a
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-29-site.xml
+outputs.1.length=3291
+outputs.1.checksums.sha512=ed29424a4c674bd28a6bfb2726cf7a09801319647915b63d57050885e970a94afb312f6603e0568f1474214d4d7901c8a21634f921e3d1facc850484967786b5
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-29-source-release.zip
+outputs.2.length=32450
+outputs.2.checksums.sha512=b5e6bc212a1b31f77ac9644c76392b9d1ca449bd699ba539c2e153bae348ddb18d482dce3a122c9a1200007ebcec6b57a27be1d2525ecd0c125b5f892cdd4053
