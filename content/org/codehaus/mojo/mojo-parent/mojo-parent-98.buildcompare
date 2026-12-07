@@ -1,0 +1,8 @@
+version=98
+ok=4
+ko=0
+ignored=0
+okFiles="mojo-parent-98.pom mojo-parent-98-site.xml mojo-parent-98-config.jar mojo-parent-98-source-release.zip"
+koFiles=""
+ignoredFiles=""
+reference_java_version="21 (from MANIFEST.MF Build-Jdk-Spec)"
