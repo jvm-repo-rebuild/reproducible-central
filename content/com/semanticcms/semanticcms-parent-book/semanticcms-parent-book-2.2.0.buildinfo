@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=SemanticCMS Parent Book
+group-id=com.semanticcms
+artifact-id=semanticcms-parent-book
+version=2.2.0
+
+# source information
+source.scm.uri=scm:git:git://github.com/ao-apps/semanticcms-parent.git
+source.scm.tag=semanticcms-parent-book-2.2.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+
+# output
+
+outputs.0.groupId=com.semanticcms
+outputs.0.filename=semanticcms-parent-book-2.2.0.pom
+outputs.0.length=12634
+outputs.0.checksums.sha512=9aee7c923d300f6382cd76888796ccbb7661f6b575b8c8c2299d2b605ca0914325ea7c17a894d03bbecf1c327a4a4288333eeee2c54f0639d43b420cba728e76
+
+outputs.1.groupId=com.semanticcms
+outputs.1.filename=semanticcms-parent-book-2.2.0.jar
+outputs.1.length=353494
+outputs.1.checksums.sha512=c9f17092416eb19d0e764dbe9579e66ca607fdb4cba7512b937361b7818b042bf9f3aefd9dc6a8777d2240d2061e73314507103fba5133b182c1137265dfdf79
+
+outputs.2.groupId=com.semanticcms
+outputs.2.filename=semanticcms-parent-book-2.2.0-sources.jar
+outputs.2.length=353353
+outputs.2.checksums.sha512=a86c7e7b7a179df5e7cbd4bed73cab8273294935d004c67357157e2c6727288c68081ef45836144c0cf56ba21be050a07cedf5d8e31c61053b1b7ee11da63ceb
