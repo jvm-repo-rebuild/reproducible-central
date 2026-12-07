@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=License Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=license-maven-plugin
+version=2.10.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/license-maven-plugin.git
+source.scm.tag=2.10.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=license-maven-plugin-2.10.1.pom
+outputs.0.length=25589
+outputs.0.checksums.sha512=eecf1a8778d04b3cb8b67f6d11a58dc5587827d1c890c1223cba739f6a1d098c86b62eb1ba35430e47e29078c9ed8b5c9e66ddc896c497c0bb086ba769d1a0a2
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=license-maven-plugin-2.10.1.jar
+outputs.1.length=659224
+outputs.1.checksums.sha512=a2c6cdb2dd9d7df5bb47c91d6b12c3040c949ddcfa42213174a81871a4ccd490d9d3e69709a674d7117336db6a26f184df00821e4801e41839aa54f90840bea8
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=license-maven-plugin-2.10.1-third-party.properties
+outputs.2.length=966
+outputs.2.checksums.sha512=af679b6ba78a2e9ff1672dc60dc4eef5ca53a184d124468a50ed3af10257751bd62250b498605b1eb63a02013709f5b18fe0842cf82496135318eec019257380
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=license-maven-plugin-2.10.1-source-release.zip
+outputs.3.length=1218377
+outputs.3.checksums.sha512=5de0ef311b10b8a52066dd170a53d234b95956f48781ffab31e49f3b9b79335f7be6dff3b799fddb2e4018df36d032367a13938dafac481d8eda2da77cf27a73
+
+outputs.4.groupId=org.codehaus.mojo
+outputs.4.filename=license-maven-plugin-2.10.1-sources.jar
+outputs.4.length=433415
+outputs.4.checksums.sha512=0ebf227fc65d6426d7d510626f3cf6effd00d1687c17a5d0b49e0f3542af30037c550eae57f533de0e9b4e799f8415fc1159a89e105f807843d55f400143d39e
