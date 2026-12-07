@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=MojoHaus Parent
+group-id=org.codehaus.mojo
+artifact-id=mojo-parent
+version=98
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/mojo-parent.git
+source.scm.tag=98
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=mojo-parent-98.pom
+outputs.0.length=38637
+outputs.0.checksums.sha512=ce9688435366aa186c904112d87e9bd3a03db0bbc6023490cd078b284dfc16ac1b5e238e748c23387b49bc50d7ef65bede6a2c09dcfc7e20bbecf94eeae92349
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=mojo-parent-98-site.xml
+outputs.1.length=2251
+outputs.1.checksums.sha512=567afff2b57c7e7d7d5726a6719195cab649add53ed9380120c3136dad4bd2eec177404d4c16a4ac17fd01c082a875d42ff3a66f2320589e59106562f3d5914a
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=mojo-parent-98-config.jar
+outputs.2.length=884
+outputs.2.checksums.sha512=f6546527beb0ce4161f02a8a560ea23dece3df51f9053d878c71e34bc837767db344496681c60e4221ac575bef766c2e103d4622887bba3d137bf366973341e7
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=mojo-parent-98-source-release.zip
+outputs.3.length=15139
+outputs.3.checksums.sha512=0f372cbae186abc209cf6f92a380517b034fad24e3dfa7ef67161931badea964344b367746bc1be872fda8228a1ea78657d8cb6cfb0bd77a2483597597afb10a
