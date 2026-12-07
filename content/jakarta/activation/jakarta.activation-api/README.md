@@ -14,6 +14,7 @@ rebuilding **4 releases** of jakarta.activation:jakarta.activation-api:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.2.0-M3](https://central.sonatype.com/artifact/jakarta.activation/jakarta.activation-api/2.2.0-M3/pom) | | | |
 | [2.2.0-M2](https://central.sonatype.com/artifact/jakarta.activation/jakarta.activation-api/2.2.0-M2/pom) | [mvn jdk17](jakarta.activation-api-2.2.0-M2.buildspec) | [result](jakarta.activation-api-2.2.0-M2.buildinfo): [3 :white_check_mark:  1 :warning:](jakarta.activation-api-2.2.0-M2.buildcompare) | 1 :no_entry_sign: | 82K |
 | [2.2.0-M1](https://central.sonatype.com/artifact/jakarta.activation/jakarta.activation-api/2.2.0-M1/pom) | [mvn jdk11](jakarta.activation-api-2.2.0-M1.buildspec) | [result](jakarta.activation-api-2.2.0-M1.buildinfo): [4 :white_check_mark: ](jakarta.activation-api-2.2.0-M1.buildcompare) | | 81K |
 | [2.1.4](https://central.sonatype.com/artifact/jakarta.activation/jakarta.activation-api/2.1.4/pom) | [mvn jdk11](jakarta.activation-api-2.1.4.buildspec) | [result](jakarta.activation-api-2.1.4.buildinfo): [4 :white_check_mark: ](jakarta.activation-api-2.1.4.buildcompare) | | 90K |

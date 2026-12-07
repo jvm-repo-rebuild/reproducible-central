@@ -13,6 +13,7 @@ rebuilding **28 releases** of org.codehaus.plexus:plexus:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [29](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus/29/pom) | | | |
 | [28](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus/28/pom) | [mvn jdk17](plexus-pom-28.buildspec) | [result](plexus-28.buildinfo): [3 :white_check_mark: ](plexus-28.buildcompare) | | 71K |
 | [27](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus/27/pom) | [mvn jdk17](plexus-pom-27.buildspec) | [result](plexus-27.buildinfo): [3 :white_check_mark: ](plexus-27.buildcompare) | | 71K |
 | [26](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus/26/pom) | [mvn jdk17](plexus-pom-26.buildspec) | [result](plexus-26.buildinfo): [3 :white_check_mark: ](plexus-26.buildcompare) | | 66K |

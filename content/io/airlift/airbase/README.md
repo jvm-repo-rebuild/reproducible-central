@@ -21,6 +21,7 @@ rebuilding **274 releases** of io.airlift:airbase:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [429](https://central.sonatype.com/artifact/io.airlift/airbase/429/pom) | | | |
 | [428](https://central.sonatype.com/artifact/io.airlift/airbase/428/pom) | [mvn jdk25](airbase-428.buildspec) | [result](airbase-428.buildinfo): [6 :white_check_mark: ](airbase-428.buildcompare) | | 112K |
 | [427](https://central.sonatype.com/artifact/io.airlift/airbase/427/pom) | [mvn jdk25](airbase-427.buildspec) | [result](airbase-427.buildinfo): [6 :white_check_mark: ](airbase-427.buildcompare) | | 111K |
 | [426](https://central.sonatype.com/artifact/io.airlift/airbase/426/pom) | [mvn jdk25](airbase-426.buildspec) | [result](airbase-426.buildinfo): [6 :white_check_mark: ](airbase-426.buildcompare) | | 111K |

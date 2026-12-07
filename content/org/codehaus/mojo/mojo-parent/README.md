@@ -13,6 +13,7 @@ rebuilding **38 releases** of org.codehaus.mojo:mojo-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [98](https://central.sonatype.com/artifact/org.codehaus.mojo/mojo-parent/98/pom) | | | |
 | [97](https://central.sonatype.com/artifact/org.codehaus.mojo/mojo-parent/97/pom) | [mvn jdk25](mojo-parent-97.buildspec) | [result](mojo-parent-97.buildinfo): [4 :white_check_mark: ](mojo-parent-97.buildcompare) | | 57K |
 | [96](https://central.sonatype.com/artifact/org.codehaus.mojo/mojo-parent/96/pom) | [mvn jdk25](mojo-parent-96.buildspec) | [result](mojo-parent-96.buildinfo): [4 :white_check_mark: ](mojo-parent-96.buildcompare) | | 57K |
 | [95](https://central.sonatype.com/artifact/org.codehaus.mojo/mojo-parent/95/pom) | [mvn jdk25](mojo-parent-95.buildspec) | [result](mojo-parent-95.buildinfo): [4 :white_check_mark: ](mojo-parent-95.buildcompare) | | 57K |

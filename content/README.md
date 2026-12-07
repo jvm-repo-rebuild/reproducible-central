@@ -22,7 +22,7 @@ Reproducible Builds for Maven Central Repository
 | ch.qos.logback.access | [logback-access](../content/ch/qos/logback/access/README.md) | 17 | 17 :white_check_mark: |
 | ch.qos.logback.db | [logback-db](../content/ch/qos/logback/db/README.md) | 3 | 1 :white_check_mark: / 2 :warning: |
 | ch.vorburger.mariaDB4j | [mariaDB4j](../content/ch/vorburger/mariaDB4j/README.md) | 4 | 4 :white_check_mark: |
-| com.flowlogix | [flowlogix](../content/com/flowlogix/README.md) | 55 | 44 :white_check_mark: / 11 :warning: |
+| com.flowlogix | [flowlogix](../content/com/flowlogix/README.md) | 56 | 45 :white_check_mark: / 11 :warning: |
 | com.webauthn4j | [webauthn4j-core](../content/com/webauthn4j/README.md) | 8 | 6 :white_check_mark: / 2 :warning: |
 | com.adobe.acs | [acs-aem-commons](../content/com/adobe/acs/aem-commons/README.md) | 14 | 14 :warning: |
 | com.cognite.units | [units-catalog](../content/com/cognite/units/units-catalog/README.md) | 29 | 20 :white_check_mark: / 9 :warning: |
@@ -98,7 +98,7 @@ Reproducible Builds for Maven Central Repository
 | com.github.seregamorph | [maven-surefire-cached](../content/com/github/seregamorph/maven-surefire-cached/README.md) | 18 | 18 :white_check_mark: |
 | | [maven-turbo-builder](../content/com/github/seregamorph/maven-turbo-builder/README.md) | 16 | 16 :white_check_mark: |
 | | [spring-test-smart-context-parent](../content/com/github/seregamorph/spring-test-smart-context/README.md) | 6 | 6 :white_check_mark: |
-| | [test-distribution](../content/com/github/seregamorph/test-distribution/README.md) | 3 | 3 :white_check_mark: |
+| | [test-distribution](../content/com/github/seregamorph/test-distribution/README.md) | 4 | 4 :white_check_mark: |
 | com.github.sitture | [env-config](../content/com/github/sitture/env-config/README.md) | 20 | 14 :white_check_mark: / 6 :warning: |
 | com.github.spotbugs | [spotbugs-maven-plugin](../content/com/github/spotbugs/spotbugs-maven-plugin/README.md) | 52 | 33 :white_check_mark: / 19 :warning: |
 | com.github.veithen.* | [alta](../content/com/github/veithen/alta/README.md) | 3 | 3 :white_check_mark: |
@@ -238,7 +238,7 @@ Reproducible Builds for Maven Central Repository
 | | [s8cms-core-docs-book](../content/com/semanticcms/semanticcms-core-docs-book/README.md) | 3 | 3 :white_check_mark: |
 | | [s8cms-news-all](../content/com/semanticcms/semanticcms-news-all/README.md) | 3 | 3 :white_check_mark: |
 | | [s8cms-news-all-book](../content/com/semanticcms/semanticcms-news-all-book/README.md) | 3 | 3 :white_check_mark: |
-| | [s8cms-parent](../content/com/semanticcms/semanticcms-parent/README.md) | 8 | 8 :white_check_mark: |
+| | [s8cms-parent](../content/com/semanticcms/semanticcms-parent/README.md) | 9 | 9 :white_check_mark: |
 | | [s8cms-parent-book](../content/com/semanticcms/semanticcms-parent-book/README.md) | 14 | 14 :white_check_mark: |
 | | [s8cms-tag-reference](../content/com/semanticcms/semanticcms-tag-reference/README.md) | 4 | 3 :white_check_mark: / 1 :warning: |
 | | [s8cms-tag-reference-book](../content/com/semanticcms/semanticcms-tag-reference-book/README.md) | 4 | 4 :white_check_mark: |
@@ -307,7 +307,7 @@ Reproducible Builds for Maven Central Repository
 | | [avaje-jex](../content/io/avaje/jex/README.md) | 53 | 45 :white_check_mark: / 8 :warning: |
 | | [avaje-jsonb](../content/io/avaje/jsonb/README.md) | 72 | 65 :white_check_mark: / 7 :warning: |
 | | [avaje-logback-encoder](../content/io/avaje/logback-encoder/README.md) | 16 | 16 :white_check_mark: |
-| | [avaje-metrics](../content/io/avaje/metrics/README.md) | 43 | 6 :white_check_mark: / 37 :warning: |
+| | [avaje-metrics](../content/io/avaje/metrics/README.md) | 44 | 6 :white_check_mark: / 38 :warning: |
 | | [avaje-prisms](../content/io/avaje/prisms/README.md) | 22 | 19 :white_check_mark: / 3 :warning: |
 | | [avaje-provides-maven-plugin](../content/io/avaje/provides-maven-plugin/README.md) | 2 | 2 :white_check_mark: |
 | | [avaje-sigma](../content/io/avaje/sigma/README.md) | 3 | 3 :white_check_mark: |
@@ -344,7 +344,7 @@ Reproducible Builds for Maven Central Repository
 | io.github.xfoundries | [jfoundry](../content/io/github/xfoundries/README.md) | 8 | 8 :white_check_mark: |
 | io.github.albertus82 | [jface-utils](../content/io/github/albertus82/jface-utils/README.md) | 12 | 12 :white_check_mark: |
 | | [unexepack](../content/io/github/albertus82/unexepack/README.md) | 6 | 6 :warning: |
-| io.github.brunopacheco1 | [praecepta](../content/io/github/brunopacheco1/praecepta/README.md) | 13 | 13 :white_check_mark: |
+| io.github.brunopacheco1 | [praecepta](../content/io/github/brunopacheco1/praecepta/README.md) | 14 | 14 :white_check_mark: |
 | io.github.cbarlin | [advanced-record-utils](../content/io/github/cbarlin/aru/README.md) | 45 | 45 :white_check_mark: |
 | io.github.chains-project | [maven-lockfile](../content/io/github/chains-project/maven-lockfile/README.md) | 122 | 85 :white_check_mark: / 37 :warning: |
 | io.github.derkrischan | [jpdftest](../content/io/github/derkrischan/jpdftest/README.md) | 4 | 4 :white_check_mark: |
@@ -383,7 +383,7 @@ Reproducible Builds for Maven Central Repository
 | | [takari-plugin-testing](../content/io/takari/maven/plugins/takari-plugin-testing/README.md) | 5 | 3 :white_check_mark: / 2 :warning: |
 | io.telicent.jena | [jena-kafka](../content/io/telicent/jena/jena-kafka/README.md) | 32 | 32 :white_check_mark: |
 | | [rdf-abac](../content/io/telicent/jena/rdf-abac/README.md) | 44 | 38 :white_check_mark: / 6 :warning: |
-| io.telicent.smart-caches.graph | [scg-base](../content/io/telicent/smart-caches/graph/scg-base/README.md) | 95 | 75 :white_check_mark: / 20 :warning: |
+| io.telicent.smart-caches.graph | [scg-base](../content/io/telicent/smart-caches/graph/scg-base/README.md) | 96 | 75 :white_check_mark: / 21 :warning: |
 | io.wcm | [*.caconfig.editor](../content/io/wcm/io.wcm.caconfig/README.md) | 14 | 14 :warning: |
 | | [*.parent_toplevel](../content/io/wcm/tooling/README.md) | 29 | 29 :white_check_mark: |
 | | [*.handler.commons](../content/io/wcm/io.wcm.handler/commons/README.md) | 1 | 1 :white_check_mark: |
@@ -446,7 +446,7 @@ Reproducible Builds for Maven Central Repository
 | nl.hsac | [hsac-fitnesse-fixtures](../content/nl/hsac/hsac-fitnesse-fixtures/README.md) | 114 | 81 :white_check_mark: / 33 :warning: |
 | | [hsac-fitnesse-pdf](../content/nl/hsac/hsac-fitnesse-pdf/README.md) | 9 | 5 :white_check_mark: / 4 :warning: |
 | | [hsac-fitnesse-plugin](../content/nl/hsac/hsac-fitnesse-plugin/README.md) | 4 | 2 :white_check_mark: / 2 :warning: |
-| org.clojure | [clojure](../content/org/clojure/README.md) | 12 | 12 :warning: |
+| org.clojure | [clojure](../content/org/clojure/README.md) | 13 | 13 :warning: |
 | org.dbunit | [dbunit](../content/org/dbunit/README.md) | 8 | 7 :white_check_mark: / 1 :warning: |
 | org.jdbi.internal | [jdbi3-root](../content/org/jdbi/README.md) | 22 | 12 :white_check_mark: / 10 :warning: |
 | org.jline | [jline](../content/org/jline/README.md) | 70 | 49 :white_check_mark: / 21 :warning: |
@@ -638,7 +638,7 @@ Reproducible Builds for Maven Central Repository
 | | [maven-filtering](../content/org/apache/maven/shared/maven-filtering/README.md) | 9 | 8 :white_check_mark: / 1 :warning: |
 | | [maven-invoker](../content/org/apache/maven/shared/maven-invoker/README.md) | 3 | 3 :white_check_mark: |
 | | [maven-jarsigner](../content/org/apache/maven/shared/maven-jarsigner/README.md) | 1 | 1 :white_check_mark: |
-| | [maven-script-interpreter](../content/org/apache/maven/shared/maven-script-interpreter/README.md) | 7 | 7 :white_check_mark: |
+| | [maven-script-interpreter](../content/org/apache/maven/shared/maven-script-interpreter/README.md) | 8 | 8 :white_check_mark: |
 | | [maven-shared-jar](../content/org/apache/maven/shared/maven-shared-jar/README.md) | 5 | 5 :white_check_mark: |
 | | [maven-shared-resources](../content/org/apache/maven/shared/maven-shared-resources/README.md) | 4 | 4 :white_check_mark: |
 | | [maven-shared-utils](../content/org/apache/maven/shared/maven-shared-utils/README.md) | 4 | 3 :white_check_mark: / 1 :warning: |
@@ -700,7 +700,7 @@ Reproducible Builds for Maven Central Repository
 | | [*.distribution.journal](../content/org/apache/sling/org.apache.sling.distribution.journal/README.md) | 6 | 6 :white_check_mark: |
 | | [*.distribution.journal.kafka](../content/org/apache/sling/org.apache.sling.distribution.journal.kafka/README.md) | 1 | 1 :white_check_mark: |
 | | [*.distribution.journal.messages](../content/org/apache/sling/org.apache.sling.distribution.journal.messages/README.md) | 5 | 5 :white_check_mark: |
-| | [*.engine](../content/org/apache/sling/org.apache.sling.engine/README.md) | 27 | 27 :white_check_mark: |
+| | [*.engine](../content/org/apache/sling/org.apache.sling.engine/README.md) | 28 | 28 :white_check_mark: |
 | | [*.event](../content/org/apache/sling/org.apache.sling.event/README.md) | 14 | 5 :white_check_mark: / 9 :warning: |
 | | [*.event](../content/org/apache/sling/org.apache.sling.event.api/README.md) | 1 | 1 :white_check_mark: |
 | | [*.event.dea](../content/org/apache/sling/org.apache.sling.event.dea/README.md) | 1 | 1 :white_check_mark: |
@@ -795,12 +795,12 @@ Reproducible Builds for Maven Central Repository
 | org.apache.ws.xmlschema | [xmlschema](../content/org/apache/ws/xmlschema/xmlschema/README.md) | 3 | 3 :white_check_mark: |
 | org.chabala.brick | [brick-control-lab](../content/org/chabala/brick/brick-control-lab/README.md) | 2 | 2 :white_check_mark: |
 | org.clojure | [test.check](../content/org/clojure/test.check/README.md) | 1 | 1 :warning: |
-| org.codehaus.modello | [modello](../content/org/codehaus/modello/README.md) | 15 | 14 :white_check_mark: / 1 :warning: |
+| org.codehaus.modello | [modello](../content/org/codehaus/modello/README.md) | 16 | 15 :white_check_mark: / 1 :warning: |
 | org.codehaus.mojo | [animal-sniffer](../content/org/codehaus/mojo/animal-sniffer/README.md) | 12 | 12 :white_check_mark: |
-| | [aspectj-maven-plugin](../content/org/codehaus/mojo/aspectj-maven-plugin/README.md) | 5 | 5 :white_check_mark: |
+| | [aspectj-maven-plugin](../content/org/codehaus/mojo/aspectj-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
 | | [build-helper-maven-plugin](../content/org/codehaus/mojo/build-helper-maven-plugin/README.md) | 8 | 8 :white_check_mark: |
-| | [buildnumber-maven-plugin](../content/org/codehaus/mojo/buildnumber-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
-| | [buildplan-maven-plugin](../content/org/codehaus/mojo/buildplan-maven-plugin/README.md) | 8 | 8 :white_check_mark: |
+| | [buildnumber-maven-plugin](../content/org/codehaus/mojo/buildnumber-maven-plugin/README.md) | 7 | 7 :white_check_mark: |
+| | [buildplan-maven-plugin](../content/org/codehaus/mojo/buildplan-maven-plugin/README.md) | 9 | 9 :white_check_mark: |
 | | [cassandra-maven-plugin](../content/org/codehaus/mojo/cassandra-maven-plugin/README.md) | 4 | 4 :white_check_mark: |
 | | [exec-maven-plugin](../content/org/codehaus/mojo/exec-maven-plugin/README.md) | 15 | 15 :white_check_mark: |
 | | [extra-enforcer-rules](../content/org/codehaus/mojo/extra-enforcer-rules/README.md) | 14 | 14 :white_check_mark: |
@@ -809,33 +809,33 @@ Reproducible Builds for Maven Central Repository
 | | [l10n-maven-plugin](../content/org/codehaus/mojo/l10n-maven-plugin/README.md) | 7 | 7 :white_check_mark: |
 | | [license-maven-plugin](../content/org/codehaus/mojo/license-maven-plugin/README.md) | 12 | 10 :white_check_mark: / 2 :warning: |
 | | [mojo-parent](../content/org/codehaus/mojo/mojo-parent/README.md) | 38 | 38 :white_check_mark: |
-| | [mrm](../content/org/codehaus/mojo/mrm/README.md) | 9 | 9 :white_check_mark: |
-| | [native-maven-plugin](../content/org/codehaus/mojo/native/README.md) | 5 | 5 :white_check_mark: |
-| | [properties-maven-plugin](../content/org/codehaus/mojo/properties-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
+| | [mrm](../content/org/codehaus/mojo/mrm/README.md) | 10 | 10 :white_check_mark: |
+| | [native-maven-plugin](../content/org/codehaus/mojo/native/README.md) | 6 | 6 :white_check_mark: |
+| | [properties-maven-plugin](../content/org/codehaus/mojo/properties-maven-plugin/README.md) | 7 | 7 :white_check_mark: |
 | | [taglist-maven-plugin](../content/org/codehaus/mojo/taglist-maven-plugin/README.md) | 8 | 8 :white_check_mark: |
-| | [tidy-maven-plugin](../content/org/codehaus/mojo/tidy-maven-plugin/README.md) | 5 | 5 :white_check_mark: |
-| | [versions-maven-plugin](../content/org/codehaus/mojo/versions-maven-plugin/README.md) | 28 | 28 :white_check_mark: |
+| | [tidy-maven-plugin](../content/org/codehaus/mojo/tidy-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
+| | [versions-maven-plugin](../content/org/codehaus/mojo/versions-maven-plugin/README.md) | 29 | 29 :white_check_mark: |
 | | [wagon-maven-plugin](../content/org/codehaus/mojo/wagon-maven-plugin/README.md) | 6 | 5 :white_check_mark: / 1 :warning: |
 | | [xml-maven-plugin](../content/org/codehaus/mojo/xml-maven-plugin/README.md) | 7 | 2 :white_check_mark: / 5 :warning: |
-| org.codehaus.plexus | [plexus-archiver](../content/org/codehaus/plexus/plexus-archiver/README.md) | 30 | 29 :white_check_mark: / 1 :warning: |
+| org.codehaus.plexus | [plexus-archiver](../content/org/codehaus/plexus/plexus-archiver/README.md) | 31 | 30 :white_check_mark: / 1 :warning: |
 | | [plexus-cipher](../content/org/codehaus/plexus/plexus-cipher/README.md) | 3 | 3 :white_check_mark: |
-| | [plexus-classworlds](../content/org/codehaus/plexus/plexus-classworlds/README.md) | 8 | 6 :white_check_mark: / 2 :warning: |
+| | [plexus-classworlds](../content/org/codehaus/plexus/plexus-classworlds/README.md) | 9 | 7 :white_check_mark: / 2 :warning: |
 | | [plexus-cli](../content/org/codehaus/plexus/plexus-cli/README.md) | 1 | 1 :white_check_mark: |
-| | [plexus-compiler](../content/org/codehaus/plexus/plexus-compiler/README.md) | 21 | 19 :white_check_mark: / 2 :warning: |
+| | [plexus-compiler](../content/org/codehaus/plexus/plexus-compiler/README.md) | 22 | 20 :white_check_mark: / 2 :warning: |
 | | [plexus-components](../content/org/codehaus/plexus/plexus-components/README.md) | 9 | 7 :white_check_mark: / 2 :warning: |
 | | [plexus-digest](../content/org/codehaus/plexus/plexus-digest/README.md) | 1 | 1 :white_check_mark: |
-| | [plexus-i18n](../content/org/codehaus/plexus/plexus-i18n/README.md) | 3 | 3 :white_check_mark: |
-| | [plexus-interactivity](../content/org/codehaus/plexus/plexus-interactivity/README.md) | 6 | 6 :white_check_mark: |
-| | [plexus-interpolation](../content/org/codehaus/plexus/plexus-interpolation/README.md) | 4 | 4 :white_check_mark: |
-| | [plexus-io](../content/org/codehaus/plexus/plexus-io/README.md) | 12 | 12 :white_check_mark: |
-| | [plexus-languages](../content/org/codehaus/plexus/plexus-languages/README.md) | 14 | 9 :white_check_mark: / 5 :warning: |
+| | [plexus-i18n](../content/org/codehaus/plexus/plexus-i18n/README.md) | 4 | 4 :white_check_mark: |
+| | [plexus-interactivity](../content/org/codehaus/plexus/plexus-interactivity/README.md) | 7 | 7 :white_check_mark: |
+| | [plexus-interpolation](../content/org/codehaus/plexus/plexus-interpolation/README.md) | 5 | 5 :white_check_mark: |
+| | [plexus-io](../content/org/codehaus/plexus/plexus-io/README.md) | 14 | 14 :white_check_mark: |
+| | [plexus-languages](../content/org/codehaus/plexus/plexus-languages/README.md) | 15 | 10 :white_check_mark: / 5 :warning: |
 | | [plexus](../content/org/codehaus/plexus/plexus-pom/README.md) | 28 | 26 :white_check_mark: / 2 :warning: |
-| | [plexus-resources](../content/org/codehaus/plexus/plexus-resources/README.md) | 5 | 5 :white_check_mark: |
-| | [plexus-sec-dispatcher](../content/org/codehaus/plexus/plexus-sec-dispatcher/README.md) | 8 | 8 :white_check_mark: |
-| | [plexus-testing](../content/org/codehaus/plexus/plexus-testing/README.md) | 14 | 14 :white_check_mark: |
-| | [plexus-utils](../content/org/codehaus/plexus/plexus-utils/README.md) | 16 | 13 :white_check_mark: / 3 :warning: |
-| | [plexus-velocity](../content/org/codehaus/plexus/plexus-velocity/README.md) | 7 | 7 :white_check_mark: |
-| | [plexus-xml](../content/org/codehaus/plexus/plexus-xml/README.md) | 14 | 14 :white_check_mark: |
+| | [plexus-resources](../content/org/codehaus/plexus/plexus-resources/README.md) | 6 | 6 :white_check_mark: |
+| | [plexus-sec-dispatcher](../content/org/codehaus/plexus/plexus-sec-dispatcher/README.md) | 9 | 9 :white_check_mark: |
+| | [plexus-testing](../content/org/codehaus/plexus/plexus-testing/README.md) | 15 | 15 :white_check_mark: |
+| | [plexus-utils](../content/org/codehaus/plexus/plexus-utils/README.md) | 18 | 15 :white_check_mark: / 3 :warning: |
+| | [plexus-velocity](../content/org/codehaus/plexus/plexus-velocity/README.md) | 8 | 8 :white_check_mark: |
+| | [plexus-xml](../content/org/codehaus/plexus/plexus-xml/README.md) | 16 | 16 :white_check_mark: |
 | org.complate | [complate-java](../content/org/complate/java/README.md) | 3 | 3 :white_check_mark: |
 | | [complate-spring-mvc](../content/org/complate/spring/README.md) | 2 | 2 :white_check_mark: |
 | org.cyclonedx | [cyclonedx-core-java](../content/org/cyclonedx/cyclonedx-core-java/README.md) | 54 | 54 :white_check_mark: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 13 | 13 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13184** | **9815** :white_check_mark:<br>**3369** :warning: |
+| **Count:** | **982** | **13219** | **9847** :white_check_mark:<br>**3372** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1037,7 +1037,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      15 mvn        22
      24 mvn        23
      41 mvn        24
-    191 mvn        25
+    192 mvn        25
      17 mvn        26
       1 mvn        27
       2 mvn-3.10.0  11
@@ -1076,7 +1076,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-3.9.0   8
       4 mvn-3.9.0  11
      15 mvn-3.9.0  17
-      4 mvn-3.9.0  21
+      5 mvn-3.9.0  21
       2 mvn-3.9.0  22
       7 mvn-3.9.0  25
      13 mvn-3.9.1   8
@@ -1091,18 +1091,18 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     236 mvn-3.9.11   8
     128 mvn-3.9.11  11
     334 mvn-3.9.11  17
-    469 mvn-3.9.11  21
+    476 mvn-3.9.11  21
       5 mvn-3.9.11  22
       3 mvn-3.9.11  24
     130 mvn-3.9.11  25
       3 mvn-3.9.11  26
      49 mvn-3.9.12   8
      61 mvn-3.9.12  11
-    180 mvn-3.9.12  17
-    500 mvn-3.9.12  21
+    182 mvn-3.9.12  17
+    515 mvn-3.9.12  21
      11 mvn-3.9.12  22
      24 mvn-3.9.12  24
-    290 mvn-3.9.12  25
+    292 mvn-3.9.12  25
       9 mvn-3.9.12  26
      19 mvn-3.9.12  27
       1 mvn-3.9.13  17
@@ -1116,7 +1116,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      12 mvn-3.9.15  25
       6 mvn-3.9.16  11
      12 mvn-3.9.16  17
-     35 mvn-3.9.16  21
+     36 mvn-3.9.16  21
      20 mvn-3.9.16  22
     100 mvn-3.9.16  25
       3 mvn-3.9.16  26
@@ -1128,7 +1128,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-3.9.2  23
       1 mvn-3.9.2  25
     190 mvn-3.9.3   8
-    108 mvn-3.9.3  11
+    109 mvn-3.9.3  11
       1 mvn-3.9.3  11.0.18
       3 mvn-3.9.3  11.0.2
       4 mvn-3.9.3  11.0.5
@@ -1149,7 +1149,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-3.9.3  17.0.8.1
       2 mvn-3.9.3  17.0.9
       7 mvn-3.9.3  19
-    212 mvn-3.9.3  21
+    213 mvn-3.9.3  21
       1 mvn-3.9.3  21.ea
       8 mvn-3.9.3  22
      26 mvn-3.9.3  25
@@ -1165,7 +1165,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      26 mvn-3.9.5  17
       2 mvn-3.9.5  17.0.7
       1 mvn-3.9.5  17.0.9
-     74 mvn-3.9.5  21
+     75 mvn-3.9.5  21
      11 mvn-3.9.5  22
       1 mvn-3.9.5  24
       9 mvn-3.9.5  25
@@ -1173,7 +1173,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      64 mvn-3.9.6  11
      95 mvn-3.9.6  17
       3 mvn-3.9.6  17.0.7
-     94 mvn-3.9.6  21
+     95 mvn-3.9.6  21
      35 mvn-3.9.6  22
       3 mvn-3.9.6  25
       1 mvn-3.9.7  11
@@ -1194,7 +1194,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     168 mvn-3.9.9  11
     358 mvn-3.9.9  17
       2 mvn-3.9.9  18
-    559 mvn-3.9.9  21
+    560 mvn-3.9.9  21
      13 mvn-3.9.9  21.0.2
      17 mvn-3.9.9  22
       4 mvn-3.9.9  23
@@ -1230,7 +1230,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-4.0.0-rc-6  22
       9 mvn-4.0.0-rc-6  25
       2 mvn-4.0.0-rc-7  21
-      7 mvn-4.0.0-rc-7  27
+      8 mvn-4.0.0-rc-7  27
       2 sbt         8
 ```
 <!-- END GENERATED STATS -->
