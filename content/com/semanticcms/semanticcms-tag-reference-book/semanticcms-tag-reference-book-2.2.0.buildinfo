@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=SemanticCMS Tag Reference Book
+group-id=com.semanticcms
+artifact-id=semanticcms-tag-reference-book
+version=2.2.0
+
+# source information
+source.scm.uri=scm:git:git://github.com/ao-apps/semanticcms-tag-reference.git
+source.scm.tag=semanticcms-tag-reference-book-2.2.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.2
+
+# output
+
+outputs.0.groupId=com.semanticcms
+outputs.0.filename=semanticcms-tag-reference-book-2.2.0.pom
+outputs.0.length=16964
+outputs.0.checksums.sha512=fee31109b0751eefb16c068c50182e15983386f54ff1a450a968c666ecab3822b706e6f99cb81b431822d8989e9f4001b3ee4f6176a0f90c742c5dd3520d21cc
+
+outputs.1.groupId=com.semanticcms
+outputs.1.filename=semanticcms-tag-reference-book-2.2.0.jar
+outputs.1.length=352199
+outputs.1.checksums.sha512=591e081484c56abf28cc4755735e0908605ddf54d612f46c51818ab13fba9a1693ac1d1669d8b90e4598475edb667ca31e1b806e86e030e4d45827ba7e27fcbb
+
+outputs.2.groupId=com.semanticcms
+outputs.2.filename=semanticcms-tag-reference-book-2.2.0-sources.jar
+outputs.2.length=352015
+outputs.2.checksums.sha512=6661c7004747155ed34c7107db09096ece74892ab34cad436f3be155783d8247300b3e3d5a898249dc25612ac7ab2cc43983b47687f7c7b557c57ac0e3378416
