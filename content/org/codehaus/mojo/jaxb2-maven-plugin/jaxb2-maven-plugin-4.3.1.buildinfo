@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=JAXB-2 Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=jaxb2-maven-plugin
+version=4.3.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/jaxb2-maven-plugin.git
+source.scm.tag=4.3.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=jaxb2-maven-plugin-4.3.1.pom
+outputs.0.length=15965
+outputs.0.checksums.sha512=efb2dce673d826f0bba6cb65eaa618a7496057c3d4d459971fbb4b2c0ec58423367ddfc369be3e910a7b237185c1528bd2c246bc34505e9de58edaa12a6b7563
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=jaxb2-maven-plugin-4.3.1.jar
+outputs.1.length=210279
+outputs.1.checksums.sha512=8f27379c2d6789a83f995f2dbcfaa91629b4ad5c3e438010705f5df45138b80aeafcbdccd3a4322fb1c28340756e2ef8b67396b0f99448866c3c1fd5592caf8b
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=jaxb2-maven-plugin-4.3.1-source-release.zip
+outputs.2.length=762570
+outputs.2.checksums.sha512=171556d0282aeced4cd6de838e4caa0b4376cfa1d326203425a64a762567f290dfb05c513abe70344d19dd351c93e3a3ababf8364e6df38e78be0f789d79d24f
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=jaxb2-maven-plugin-4.3.1-sources.jar
+outputs.3.length=189625
+outputs.3.checksums.sha512=c267c46cd391da1db49d9fa5e4f0ccf7d466a67c9b14324affd7b74e9562ec710091c505e6300f22fbd42e2528a317ba4fd2175f94fab2d6962493f3c2779517
