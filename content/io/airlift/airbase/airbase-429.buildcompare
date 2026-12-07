@@ -1,0 +1,9 @@
+version=429
+ok=6
+ko=0
+ignored=0
+okFiles="airbase-root-429.pom airbase-enforcer-429.pom airbase-enforcer-429.jar airbase-policy-429.pom airbase-policy-429.jar airbase-429.pom"
+koFiles=""
+ignoredFiles=""
+reference_java_version="25 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
