@@ -61,6 +61,7 @@ rebuilding **6 releases** of org.apache.wayang:wayang:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.2.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.2.0/pom) | | | |
 | [1.1.1](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.1.1/pom) | [mvn jdk17](wayang-1.1.1.buildspec) | [result](wayang-1.1.1.buildinfo): [77 :white_check_mark: ](wayang-1.1.1.buildcompare) | | 14M |
 | [1.1.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.1.0/pom) | [mvn jdk17](wayang-1.1.0.buildspec) | [result](wayang-1.1.0.buildinfo): [77 :white_check_mark: ](wayang-1.1.0.buildcompare) | | 16M |
 | [1.0.0](https://central.sonatype.com/artifact/org.apache.wayang/wayang/1.0.0/pom) | [mvn jdk11](wayang-1.0.0.buildspec) | [result](wayang-1.0.0.buildinfo): [72 :white_check_mark:  2 :warning:](wayang-1.0.0.buildcompare) [:mag:](wayang-1.0.0.diffoscope) [:memo:](https://github.com/apache/incubator-wayang/pull/503) | - | 18M |

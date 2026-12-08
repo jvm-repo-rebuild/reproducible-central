@@ -299,6 +299,7 @@
       <version>7.4.15.Final</version>
       <version>7.4.16.Final</version>
       <version>7.4.17.Final</version>
+      <version>7.4.18.Final</version>
       <version>8.0.0.Alpha1</version>
       <version>8.0.0.Beta1</version>
       <version>8.0.0.Beta2</version>
@@ -307,6 +308,6 @@
       <version>8.0.0.CR1</version>
       <version>8.0.0.CR2</version>
     </versions>
-    <lastUpdated>20261124150926</lastUpdated>
+    <lastUpdated>20261207132314</lastUpdated>
   </versioning>
 </metadata>

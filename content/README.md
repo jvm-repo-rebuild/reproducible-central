@@ -239,9 +239,9 @@ Reproducible Builds for Maven Central Repository
 | | [s8cms-news-all](../content/com/semanticcms/semanticcms-news-all/README.md) | 3 | 3 :white_check_mark: |
 | | [s8cms-news-all-book](../content/com/semanticcms/semanticcms-news-all-book/README.md) | 3 | 3 :white_check_mark: |
 | | [s8cms-parent](../content/com/semanticcms/semanticcms-parent/README.md) | 9 | 9 :white_check_mark: |
-| | [s8cms-parent-book](../content/com/semanticcms/semanticcms-parent-book/README.md) | 14 | 14 :white_check_mark: |
-| | [s8cms-tag-reference](../content/com/semanticcms/semanticcms-tag-reference/README.md) | 4 | 3 :white_check_mark: / 1 :warning: |
-| | [s8cms-tag-reference-book](../content/com/semanticcms/semanticcms-tag-reference-book/README.md) | 4 | 4 :white_check_mark: |
+| | [s8cms-parent-book](../content/com/semanticcms/semanticcms-parent-book/README.md) | 15 | 15 :white_check_mark: |
+| | [s8cms-tag-reference](../content/com/semanticcms/semanticcms-tag-reference/README.md) | 5 | 4 :white_check_mark: / 1 :warning: |
+| | [s8cms-tag-reference-book](../content/com/semanticcms/semanticcms-tag-reference-book/README.md) | 5 | 5 :white_check_mark: |
 | com.spotify.fmt | [fmt-maven-plugin](../content/com/spotify/fmt-maven-plugin/README.md) | 11 | 11 :white_check_mark: |
 | com.spotify | [github-client](../content/com/spotify/github-client/README.md) | 69 | 68 :white_check_mark: / 1 :warning: |
 | com.taobao.arthas | [arthas-all](../content/com/taobao/arthas/README.md) | 40 | 40 :warning: |
@@ -298,7 +298,7 @@ Reproducible Builds for Maven Central Repository
 | io.liftwizard | [liftwizard](../content/io/liftwizard/README.md) | 96 | 95 :white_check_mark: / 1 :warning: |
 | io.quarkus | [quarkus-project](../content/io/quarkus/README.md) | 234 | 234 :warning: |
 | io.trino | [trino](../content/io/trino/README.md) | 32 | 25 :white_check_mark: / 7 :warning: |
-| io.airlift | [airbase](../content/io/airlift/airbase/README.md) | 274 | 267 :white_check_mark: / 7 :warning: |
+| io.airlift | [airbase](../content/io/airlift/airbase/README.md) | 275 | 268 :white_check_mark: / 7 :warning: |
 | io.avaje | [avaje-applog](../content/io/avaje/applog/README.md) | 2 | 2 :white_check_mark: |
 | | [avaje-config](../content/io/avaje/config/README.md) | 12 | 4 :white_check_mark: / 8 :warning: |
 | | [avaje-config-toml](../content/io/avaje/config-toml/README.md) | 6 | 5 :white_check_mark: / 1 :warning: |
@@ -346,7 +346,7 @@ Reproducible Builds for Maven Central Repository
 | | [unexepack](../content/io/github/albertus82/unexepack/README.md) | 6 | 6 :warning: |
 | io.github.brunopacheco1 | [praecepta](../content/io/github/brunopacheco1/praecepta/README.md) | 14 | 14 :white_check_mark: |
 | io.github.cbarlin | [advanced-record-utils](../content/io/github/cbarlin/aru/README.md) | 45 | 45 :white_check_mark: |
-| io.github.chains-project | [maven-lockfile](../content/io/github/chains-project/maven-lockfile/README.md) | 122 | 85 :white_check_mark: / 37 :warning: |
+| io.github.chains-project | [maven-lockfile](../content/io/github/chains-project/maven-lockfile/README.md) | 123 | 86 :white_check_mark: / 37 :warning: |
 | io.github.derkrischan | [jpdftest](../content/io/github/derkrischan/jpdftest/README.md) | 4 | 4 :white_check_mark: |
 | io.github.hboutemy | [sigstore-maven-plugin](../content/io/github/hboutemy/sigstore-maven-plugin/README.md) | 1 | 1 :white_check_mark: |
 | io.github.jmkeyes | [curator-kubernetes-ensemble-provider](../content/io/github/jmkeyes/curator-kubernetes-ensemble-provider/README.md) | 2 | 2 :white_check_mark: |
@@ -805,10 +805,10 @@ Reproducible Builds for Maven Central Repository
 | | [exec-maven-plugin](../content/org/codehaus/mojo/exec-maven-plugin/README.md) | 15 | 15 :white_check_mark: |
 | | [extra-enforcer-rules](../content/org/codehaus/mojo/extra-enforcer-rules/README.md) | 14 | 14 :white_check_mark: |
 | | [flatten-maven-plugin](../content/org/codehaus/mojo/flatten-maven-plugin/README.md) | 14 | 11 :white_check_mark: / 3 :warning: |
-| | [jaxb2-maven-plugin](../content/org/codehaus/mojo/jaxb2-maven-plugin/README.md) | 7 | 6 :white_check_mark: / 1 :warning: |
+| | [jaxb2-maven-plugin](../content/org/codehaus/mojo/jaxb2-maven-plugin/README.md) | 8 | 7 :white_check_mark: / 1 :warning: |
 | | [l10n-maven-plugin](../content/org/codehaus/mojo/l10n-maven-plugin/README.md) | 7 | 7 :white_check_mark: |
-| | [license-maven-plugin](../content/org/codehaus/mojo/license-maven-plugin/README.md) | 12 | 10 :white_check_mark: / 2 :warning: |
-| | [mojo-parent](../content/org/codehaus/mojo/mojo-parent/README.md) | 38 | 38 :white_check_mark: |
+| | [license-maven-plugin](../content/org/codehaus/mojo/license-maven-plugin/README.md) | 13 | 11 :white_check_mark: / 2 :warning: |
+| | [mojo-parent](../content/org/codehaus/mojo/mojo-parent/README.md) | 39 | 39 :white_check_mark: |
 | | [mrm](../content/org/codehaus/mojo/mrm/README.md) | 10 | 10 :white_check_mark: |
 | | [native-maven-plugin](../content/org/codehaus/mojo/native/README.md) | 6 | 6 :white_check_mark: |
 | | [properties-maven-plugin](../content/org/codehaus/mojo/properties-maven-plugin/README.md) | 7 | 7 :white_check_mark: |
@@ -829,7 +829,7 @@ Reproducible Builds for Maven Central Repository
 | | [plexus-interpolation](../content/org/codehaus/plexus/plexus-interpolation/README.md) | 5 | 5 :white_check_mark: |
 | | [plexus-io](../content/org/codehaus/plexus/plexus-io/README.md) | 14 | 14 :white_check_mark: |
 | | [plexus-languages](../content/org/codehaus/plexus/plexus-languages/README.md) | 15 | 10 :white_check_mark: / 5 :warning: |
-| | [plexus](../content/org/codehaus/plexus/plexus-pom/README.md) | 28 | 26 :white_check_mark: / 2 :warning: |
+| | [plexus](../content/org/codehaus/plexus/plexus-pom/README.md) | 29 | 27 :white_check_mark: / 2 :warning: |
 | | [plexus-resources](../content/org/codehaus/plexus/plexus-resources/README.md) | 6 | 6 :white_check_mark: |
 | | [plexus-sec-dispatcher](../content/org/codehaus/plexus/plexus-sec-dispatcher/README.md) | 9 | 9 :white_check_mark: |
 | | [plexus-testing](../content/org/codehaus/plexus/plexus-testing/README.md) | 15 | 15 :white_check_mark: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 13 | 13 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13219** | **9847** :white_check_mark:<br>**3372** :warning: |
+| **Count:** | **982** | **13228** | **9856** :white_check_mark:<br>**3372** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1046,7 +1046,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       4 mvn-3.10.0  25
       1 mvn-3.10.1  17
       1 mvn-3.10.1  21
-      5 mvn-3.10.1  25
+      6 mvn-3.10.1  25
       3 mvn-3.10.2  17
       1 mvn-3.10.2  25
       1 mvn-3.10.2  27
@@ -1098,8 +1098,8 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       3 mvn-3.9.11  26
      49 mvn-3.9.12   8
      61 mvn-3.9.12  11
-    182 mvn-3.9.12  17
-    515 mvn-3.9.12  21
+    183 mvn-3.9.12  17
+    517 mvn-3.9.12  21
      11 mvn-3.9.12  22
      24 mvn-3.9.12  24
     292 mvn-3.9.12  25
@@ -1124,7 +1124,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      36 mvn-3.9.2   8
       1 mvn-3.9.2  11
      20 mvn-3.9.2  17
-      9 mvn-3.9.2  21
+     11 mvn-3.9.2  21
       1 mvn-3.9.2  23
       1 mvn-3.9.2  25
     190 mvn-3.9.3   8
@@ -1149,7 +1149,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-3.9.3  17.0.8.1
       2 mvn-3.9.3  17.0.9
       7 mvn-3.9.3  19
-    213 mvn-3.9.3  21
+    215 mvn-3.9.3  21
       1 mvn-3.9.3  21.ea
       8 mvn-3.9.3  22
      26 mvn-3.9.3  25
@@ -1192,7 +1192,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       2 mvn-3.9.8  26
     131 mvn-3.9.9   8
     168 mvn-3.9.9  11
-    358 mvn-3.9.9  17
+    359 mvn-3.9.9  17
       2 mvn-3.9.9  18
     560 mvn-3.9.9  21
      13 mvn-3.9.9  21.0.2
