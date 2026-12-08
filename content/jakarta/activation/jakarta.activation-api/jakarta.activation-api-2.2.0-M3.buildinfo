@@ -1,0 +1,37 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jakarta Activation API
+group-id=jakarta.activation
+artifact-id=jakarta.activation-api
+version=2.2.0-M3
+
+# source information
+source.scm.uri=scm:git:ssh://git@github.com/jakartaee/jaf-api.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=jakarta.activation
+outputs.0.filename=jakarta.activation-api-2.2.0-M3.pom
+outputs.0.length=18568
+outputs.0.checksums.sha512=383bba0def2c97458c0165bacdfb619c25416d69e76a809bce52e0f52e51b252c3ea458d46b6c6c1909f4fba28b8cd4ec490b65a5377073e3ffc0e8599724e7c
+
+outputs.1.groupId=jakarta.activation
+outputs.1.filename=jakarta.activation-api-2.2.0-M3.jar
+outputs.1.length=59982
+outputs.1.checksums.sha512=52f77d71563d2bff00b06fec8d2de1d1422b819bec7b574c8c6849b579ab293727685828bb512ceee3ad756d86e1699d1526c1ee703b682c752c145eac2149a2
