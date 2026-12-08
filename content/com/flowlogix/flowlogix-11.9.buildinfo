@@ -1,0 +1,122 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Flow Logix Root
+group-id=com.flowlogix
+artifact-id=flowlogix
+version=11.9
+
+# source information
+source.scm.uri=scm:git:git://github.com/flowlogix/flowlogix.git
+source.scm.tag=Version-11.9
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=27.0.1.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=4.0.0-rc-7
+mvn.aggregate.artifact-id=flowlogix-datamodel
+
+# aggregated output
+
+outputs.0.coordinates=com.flowlogix:flowlogix
+
+outputs.0.0.groupId=com.flowlogix
+outputs.0.0.filename=flowlogix-11.9.pom
+outputs.0.0.length=10482
+outputs.0.0.checksums.sha512=9ac8ddd55497f1fc59d8e22f8aef6da5ff1de032af10bf3843e8f9ba927e3b44036a7d3bdad6e20351f2a1cbdbe6b4956d5f0e4932f211d2876b3a973271f3d7
+
+outputs.0.1.groupId=com.flowlogix
+outputs.0.1.filename=flowlogix-11.9-build.pom
+outputs.0.1.length=13086
+outputs.0.1.checksums.sha512=03e595bebe08a285e2d0bee16e8b89926a896510ee94cfdbbdc626fae405a8fb04c776b89991f92225c32245894a7c381c1aabb7a2672282134bc414d0371a8c
+# ignored flowlogix-11.9-cyclonedx.xml
+# ignored flowlogix-11.9-cyclonedx.json
+# ignored flowlogix-11.9.spdx.json
+# ignored flowlogix-11.9.spdx.json-ld.json
+
+outputs.1.coordinates=com.flowlogix:flowlogix-jee
+
+outputs.1.0.groupId=com.flowlogix
+outputs.1.0.filename=flowlogix-jee-11.9.pom
+outputs.1.0.length=2835
+outputs.1.0.checksums.sha512=2fb563158efe41be47d84e8314aae16c066be47b0958e82b582be6866c33a970812405921f4beb31f48f0d062329743b52d297b2fd879bb9971929d3c908ec34
+
+outputs.1.1.groupId=com.flowlogix
+outputs.1.1.filename=flowlogix-jee-11.9-build.pom
+outputs.1.1.length=4739
+outputs.1.1.checksums.sha512=da1a53d334dc5d71939c5a0b412a30e8c06503d4729b4c304564a34a21a30129f5a4b8cff705ce75c524553c45dd280f059e9637e195135a79664802593e8f14
+
+outputs.1.2.groupId=com.flowlogix
+outputs.1.2.filename=flowlogix-jee-11.9.jar
+outputs.1.2.length=68681
+outputs.1.2.checksums.sha512=0a63930ccf77e831b9a430a7cd46d58bc9813c13ccaafe172045db3186c297be287b11795e675c5796138c32112b5401aaf6dc9a12fd83dc99f18883fe9e24e5
+
+outputs.1.3.groupId=com.flowlogix
+outputs.1.3.filename=flowlogix-jee-11.9-sources.jar
+outputs.1.3.length=44767
+outputs.1.3.checksums.sha512=7a05dc59442b00c7b2081d08cb7ef7f865d24105351d5ea33d6e1a6e6a86bcbaba0676aa6ec85e0c5a4bcb5b5285a3325538977e6161c11617692b5666179fbf
+
+outputs.1.4.groupId=com.flowlogix
+outputs.1.4.filename=flowlogix-jee-11.9-tests.jar
+outputs.1.4.length=44478
+outputs.1.4.checksums.sha512=20dee3e78cc74e019c0cf7246b50de44ba96b4e273967126793ca3b3c92d9fd487a04422505dea6a83833fce2bc9f94a2cf4757fe0825ae2f12f22c8f48a149a
+
+outputs.1.5.groupId=com.flowlogix
+outputs.1.5.filename=flowlogix-jee-11.9-cyclonedx.xml
+outputs.1.5.length=316187
+outputs.1.5.checksums.sha512=367d3a725143f6997daca499488353bf5eecf51725e7a045858a438c4b8e8b2e8ff62105c3f97720b2edd0d7f0392f337f784d8e19b8dcd503c1b3b1fe73c974
+
+outputs.1.6.groupId=com.flowlogix
+outputs.1.6.filename=flowlogix-jee-11.9-cyclonedx.json
+outputs.1.6.length=346323
+outputs.1.6.checksums.sha512=366aa993d040303f577e47e48f7262442fdd23006c54d8475db1a73f930ccc536af122ab6b826d5237f7460eb6b773bffb7b91388de6b4e40c38fcca71084b3b
+# ignored flowlogix-jee-11.9.spdx.json
+# ignored flowlogix-jee-11.9.spdx.json-ld.json
+
+outputs.2.coordinates=com.flowlogix:flowlogix-datamodel
+
+outputs.2.0.groupId=com.flowlogix
+outputs.2.0.filename=flowlogix-datamodel-11.9.pom
+outputs.2.0.length=3280
+outputs.2.0.checksums.sha512=ad196c58ca3d951f313fedb3dbf750330ca7fe8c4abff5b361853fae8191d527f9622ae4a8b78152a4260acd2d6c4afcaf8eaa8e9419d2aecee0f7b8eb342ba6
+
+outputs.2.1.groupId=com.flowlogix
+outputs.2.1.filename=flowlogix-datamodel-11.9-build.pom
+outputs.2.1.length=1583
+outputs.2.1.checksums.sha512=ce54f403fdd3192e74dc8f9a12b251a726f7b8b36654f4f90e631600b85b89f6bd4de204f8bed1adb7a89f2b99cd0674097a3d3a8012dc4c0b94cdbfa4379fea
+
+outputs.2.2.groupId=com.flowlogix
+outputs.2.2.filename=flowlogix-datamodel-11.9.jar
+outputs.2.2.length=86907
+outputs.2.2.checksums.sha512=0fd59587af11b9357b79d94abaeb48f4f3b262eb92791a9ebdcf7d51b56e4d0d6ff87c3acbbfb7d228bd1aec3db4c05389e84fa83b25dbf3315f9f08d68515be
+
+outputs.2.3.groupId=com.flowlogix
+outputs.2.3.filename=flowlogix-datamodel-11.9-sources.jar
+outputs.2.3.length=32920
+outputs.2.3.checksums.sha512=868b31d3481622d629423b56db522d9deb179424bb1c3d1488519e70d09a78a809660b7501dd682496658c379b6bac9ed4c056e12f295530e1d58cdbfef5acc0
+
+outputs.2.4.groupId=com.flowlogix
+outputs.2.4.filename=flowlogix-datamodel-11.9-tests.jar
+outputs.2.4.length=75993
+outputs.2.4.checksums.sha512=30d61b0b122fb7e1483f84ea167042797f4f79232ce6bdcf9f8527cf065c548b769fb650d8bc2ae097150ef3f868051593c882034e00f5f4d257b2d030c42954
+
+outputs.2.5.groupId=com.flowlogix
+outputs.2.5.filename=flowlogix-datamodel-11.9-cyclonedx.xml
+outputs.2.5.length=105439
+outputs.2.5.checksums.sha512=77716afcb9e3c490377874d713dbc7b69b1482bf36503e83e4ed90b780acf5998699ef5222d493c9700ed6e23b1f8facc2723ce26f08b12e01e9818498c14274
+
+outputs.2.6.groupId=com.flowlogix
+outputs.2.6.filename=flowlogix-datamodel-11.9-cyclonedx.json
+outputs.2.6.length=116916
+outputs.2.6.checksums.sha512=84d410130e0b6a986bcc9c9e2177b12f14c25b944d3e8dc0ac2c15b7e83c32f43626a909d9475534004f323c444dd2334c35e5fa6ab1814d989688a4c7189636
+# ignored flowlogix-datamodel-11.9.spdx.json
+# ignored flowlogix-datamodel-11.9.spdx.json-ld.json
