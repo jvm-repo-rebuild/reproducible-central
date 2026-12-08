@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Sling I18N Support
+group-id=org.apache.sling
+artifact-id=org.apache.sling.i18n
+version=2.6.8
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/sling-org-apache-sling-i18n.git
+source.scm.tag=org.apache.sling.i18n-2.6.8
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=org.apache.sling
+outputs.0.filename=org.apache.sling.i18n-2.6.8.pom
+outputs.0.length=11210
+outputs.0.checksums.sha512=dd704eedac5558608e4141419761afb9c97ce18ec9d0b3e0f316b119969514a280cb3d352521010f5de243661b327eceaa694fdc40d905c321c4a9ca7288e279
+
+outputs.1.groupId=org.apache.sling
+outputs.1.filename=org.apache.sling.i18n-2.6.8.jar
+outputs.1.length=81827
+outputs.1.checksums.sha512=68a591b6032c14116e4d168e4b3cd3717c66aec5abdee14ac90b38b816d1d350452c3109e49e97bc1af736b32d4d39e43f184418b6980be67c712241e2fc04f7
+
+outputs.2.groupId=org.apache.sling
+outputs.2.filename=org.apache.sling.i18n-2.6.8-source-release.zip
+outputs.2.length=84871
+outputs.2.checksums.sha512=24db2f4e93edc5c85a6448d37ae4e93812a0fa54534fdb6c5ffba8c9d7d32054f09163794b36d08d6008a4af80258ca52416a5264c0adad436cb84349979d883
+
+outputs.3.groupId=org.apache.sling
+outputs.3.filename=org.apache.sling.i18n-2.6.8-sources.jar
+outputs.3.length=42209
+outputs.3.checksums.sha512=997098411520c3fb0d11870ebf7cadfbdcc7c36e62a1f9768540255155586a1e3b4a164ef30350664850746fae48ae063c4082ab772cd01c8fce2890e9586df1
