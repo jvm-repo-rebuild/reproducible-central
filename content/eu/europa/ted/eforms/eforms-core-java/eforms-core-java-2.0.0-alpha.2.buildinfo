@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=eForms Core Library
+group-id=eu.europa.ted.eforms
+artifact-id=eforms-core-java
+version=2.0.0-alpha.2
+
+# source information
+source.scm.uri=scm:git:git://github.com/OP-TED/eforms-core-java.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=eu.europa.ted.eforms
+outputs.0.filename=eforms-core-java-2.0.0-alpha.2.pom
+outputs.0.length=20440
+outputs.0.checksums.sha512=43e2c5604da293a0f470b535067f89d01d8ed31c6526811a5f09116e337989ad13164febc5c38ae8d85ff8c00965db511aa09bf1a0e980ea3ba61b7f5bf688b7
+
+outputs.1.groupId=eu.europa.ted.eforms
+outputs.1.filename=eforms-core-java-2.0.0-alpha.2.jar
+outputs.1.length=246734
+outputs.1.checksums.sha512=544e87e9c57f4e05ff42e49c58d19849be494d9b4cde7e4266a683b639cb305adc0de8381ae14c7220e5b84877d27af0cacccbad6d352c3c76470429c610c85b
+
+outputs.2.groupId=eu.europa.ted.eforms
+outputs.2.filename=eforms-core-java-2.0.0-alpha.2-sources.jar
+outputs.2.length=143524
+outputs.2.checksums.sha512=ce1a725cefd34561216422e1438eb76958dba22d7ba0d888cd11be87679476a2ed401b0329f5f05d65be8201644000f7c5b2b0185a5e4cb8d55a8b778ad31a59
