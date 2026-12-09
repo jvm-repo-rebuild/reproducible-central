@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=land.oras:oras-java-sdk
+group-id=land.oras
+artifact-id=oras-java-sdk
+version=0.10.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:oras-project/oras-java.git
+source.scm.tag=0.10.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.2
+
+# output
+
+outputs.0.groupId=land.oras
+outputs.0.filename=oras-java-sdk-0.10.0.pom
+outputs.0.length=23664
+outputs.0.checksums.sha512=e90752ea793a1a8ca292e54fd6eaa93925cbc171151cf16f97331ac3461f5e7e825ac3a89853f0ec187fc37ceae939a8678cf6307cc733fe52a648058a25087d
+
+outputs.1.groupId=land.oras
+outputs.1.filename=oras-java-sdk-0.10.0.jar
+outputs.1.length=239988
+outputs.1.checksums.sha512=c9027cb0b106f43ad0d68e434866848590201eae5651723e764ae2ed266fc88dc6840e1b267f1954f81af7fb745767a9244f8af3a752184040688161f87b9553
+
+outputs.2.groupId=land.oras
+outputs.2.filename=oras-java-sdk-0.10.0-tests.jar
+outputs.2.length=297920
+outputs.2.checksums.sha512=dfb2ddd13a2bf809825eaabe8cb16ce695acd10f0752d23d5a037a47f9c3443f884603c83ee0dafc035d078b388de7d6c5da7958f4ff136e453038be3511c50f
+
+outputs.3.groupId=land.oras
+outputs.3.filename=oras-java-sdk-0.10.0-sources.jar
+outputs.3.length=152368
+outputs.3.checksums.sha512=71ed7d56849ed259c90dacea9fd3634390cbca8b173158dfa62bdb4b3697b2bc24b11749efc5330e486033c41a11b19d7516fd033f9a31efd29d2331a4177ec8
