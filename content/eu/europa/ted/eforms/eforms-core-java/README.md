@@ -14,6 +14,7 @@ rebuilding **17 releases** of eu.europa.ted.eforms:eforms-core-java:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.0.0-alpha.2](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/2.0.0-alpha.2/pom) | | | |
 | [2.0.0-alpha.1](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/2.0.0-alpha.1/pom) | [mvn jdk21](eforms-core-java-2.0.0-alpha.1.buildspec) | [result](eforms-core-java-2.0.0-alpha.1.buildinfo): [3 :white_check_mark: ](eforms-core-java-2.0.0-alpha.1.buildcompare) | | 391K |
 | [1.10.0](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/1.10.0/pom) | [mvn jdk11](eforms-core-java-1.10.0.buildspec) | [result](eforms-core-java-1.10.0.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-core-java-1.10.0.buildcompare) | 1 :rotating_light: | 388K |
 | [1.9.1](https://central.sonatype.com/artifact/eu.europa.ted.eforms/eforms-core-java/1.9.1/pom) | [mvn jdk11](eforms-core-java-1.9.1.buildspec) | [result](eforms-core-java-1.9.1.buildinfo): [2 :white_check_mark:  1 :warning:](eforms-core-java-1.9.1.buildcompare) | 1 :rotating_light: | 360K |

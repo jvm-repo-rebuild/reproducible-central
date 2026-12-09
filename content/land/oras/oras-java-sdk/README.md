@@ -13,6 +13,7 @@ rebuilding **46 releases** of land.oras:oras-java-sdk:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.10.0](https://central.sonatype.com/artifact/land.oras/oras-java-sdk/0.10.0/pom) | | | |
 | [0.9.5](https://central.sonatype.com/artifact/land.oras/oras-java-sdk/0.9.5/pom) | [mvn jdk17](oras-java-sdk-0.9.5.buildspec) | [result](oras-java-sdk-0.9.5.buildinfo): [4 :white_check_mark: ](oras-java-sdk-0.9.5.buildcompare) | | 664K |
 | [0.9.4](https://central.sonatype.com/artifact/land.oras/oras-java-sdk/0.9.4/pom) | [mvn jdk17](oras-java-sdk-0.9.4.buildspec) | [result](oras-java-sdk-0.9.4.buildinfo): [4 :white_check_mark: ](oras-java-sdk-0.9.4.buildcompare) | | 646K |
 | [0.9.3](https://central.sonatype.com/artifact/land.oras/oras-java-sdk/0.9.3/pom) | [mvn jdk17](oras-java-sdk-0.9.3.buildspec) | [result](oras-java-sdk-0.9.3.buildinfo): [4 :white_check_mark: ](oras-java-sdk-0.9.3.buildcompare) | | 643K |
