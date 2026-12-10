@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Reporting Executor
+group-id=org.apache.maven.reporting
+artifact-id=maven-reporting-exec
+version=2.1.0
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-reporting-exec.git
+source.scm.tag=maven-reporting-exec-2.1.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.15
+
+# output
+
+outputs.0.groupId=org.apache.maven.reporting
+outputs.0.filename=maven-reporting-exec-2.1.0.pom
+outputs.0.length=9534
+outputs.0.checksums.sha512=3773ef3163bd74dedd4e4d9814d463a42fd576098d3be5e63c90260f15b9476068bb78661f05744e6ff3e4d4faa031dd8f142e9d605635225b715036184cb1ac
+
+outputs.1.groupId=org.apache.maven.reporting
+outputs.1.filename=maven-reporting-exec-2.1.0.jar
+outputs.1.length=27631
+outputs.1.checksums.sha512=3942adefaab1df368a7e9968fdb0304a168eb033cce00c33a3084728e8b2e086c59a6581aa9e850488837b6802058508eb23e753891ad01d4c449a5017ec74d9
+
+outputs.2.groupId=org.apache.maven.reporting
+outputs.2.filename=maven-reporting-exec-2.1.0-source-release.zip
+outputs.2.length=63840
+outputs.2.checksums.sha512=618fde2cca617a6c19fca4c268c0c7b77bdc260dbe28cc2166a2d7622fee6f6ba55ec4ca56ecf8752bfeffbed1d25ad86a74ee32a3fb4145de96c8b94abeac48
+
+outputs.3.groupId=org.apache.maven.reporting
+outputs.3.filename=maven-reporting-exec-2.1.0-sources.jar
+outputs.3.length=24931
+outputs.3.checksums.sha512=c9a8ea85555376517d872ed530a16514bce5c56912d77bb2745fa7c4d3499bbca709cbaac66da51cbb69f90206f436d7d8eb1402294e86a7c7a841142c906fae
+
+outputs.4.groupId=org.apache.maven.reporting
+outputs.4.filename=maven-reporting-exec-2.1.0-cyclonedx.xml
+outputs.4.length=99989
+outputs.4.checksums.sha512=68b076394fbe202b055dc024de9ffaf1816d6ba26999c77532ccb45dcf4f39acff85983f16a002ebf94ae2c9aee3337c39de23776918afc55413e298ab3f88a1
+
+outputs.5.groupId=org.apache.maven.reporting
+outputs.5.filename=maven-reporting-exec-2.1.0-cyclonedx.json
+outputs.5.length=108530
+outputs.5.checksums.sha512=5b18c88099f9dce21efd3a1afeff0d9c298564857a197e46c23b43392f9c7e736931e7d308a6b2bc46dcc51f8f2e4c6ce549e265f83dce2e7699eaad3c9b120e
