@@ -3,8 +3,8 @@
   <groupId>io.quarkus</groupId>
   <artifactId>quarkus-project</artifactId>
   <versioning>
-    <latest>4.0.1</latest>
-    <release>4.0.1</release>
+    <latest>4.0.2</latest>
+    <release>4.0.2</release>
     <versions>
       <version>3.1.0.Final</version>
       <version>3.1.1.Final</version>
@@ -299,7 +299,8 @@
       <version>4.0.0.CR1</version>
       <version>4.0.0</version>
       <version>4.0.1</version>
+      <version>4.0.2</version>
     </versions>
-    <lastUpdated>20261125151110</lastUpdated>
+    <lastUpdated>20261209161943</lastUpdated>
   </versioning>
 </metadata>

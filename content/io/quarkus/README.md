@@ -1207,6 +1207,7 @@ rebuilding **234 releases** of io.quarkus:quarkus-project:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.0.2](https://central.sonatype.com/artifact/io.quarkus/quarkus-project/4.0.2/pom) | | | |
 | [4.0.1](https://central.sonatype.com/artifact/io.quarkus/quarkus-project/4.0.1/pom) | [mvn jdk21](quarkus-4.0.1.buildspec) | [result](quarkus-project-4.0.1.buildinfo): [2546 :white_check_mark:  3 :warning:](quarkus-project-4.0.1.buildcompare) | 3 :rotating_light: | 162M |
 | [4.0.0](https://central.sonatype.com/artifact/io.quarkus/quarkus-project/4.0.0/pom) | [mvn jdk21](quarkus-4.0.0.buildspec) | [result](quarkus-project-4.0.0.buildinfo): [2545 :white_check_mark:  2 :warning:](quarkus-project-4.0.0.buildcompare) | 2 :rotating_light: | 162M |
 | [4.0.0.CR1](https://central.sonatype.com/artifact/io.quarkus/quarkus-project/4.0.0.CR1/pom) | [mvn jdk21](quarkus-4.0.0.CR1.buildspec) | [result](quarkus-project-4.0.0.CR1.buildinfo): [2544 :white_check_mark:  3 :warning:](quarkus-project-4.0.0.CR1.buildcompare) | 3 :rotating_light: | 159M |

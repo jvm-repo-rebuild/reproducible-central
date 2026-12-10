@@ -40,6 +40,7 @@ rebuilding **58 releases** of io.avaje:avaje-http-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.13](https://central.sonatype.com/artifact/io.avaje/avaje-http-parent/3.13/pom) | | | |
 | [3.13-RC4](https://central.sonatype.com/artifact/io.avaje/avaje-http-parent/3.13-RC4/pom) | [mvn jdk25](avaje-http-3.13-RC4.buildspec) | [result](avaje-http-parent-3.13-RC4.buildinfo): [63 :white_check_mark:  1 :warning:](avaje-http-parent-3.13-RC4.buildcompare) | 1 :rotating_light: | 5.9M |
 | [3.13-RC3](https://central.sonatype.com/artifact/io.avaje/avaje-http-parent/3.13-RC3/pom) | [mvn jdk25](avaje-http-3.13-RC3.buildspec) | [result](avaje-http-parent-3.13-RC3.buildinfo): [64 :white_check_mark: ](avaje-http-parent-3.13-RC3.buildcompare) | | 5.9M |
 | [3.13-RC2](https://central.sonatype.com/artifact/io.avaje/avaje-http-parent/3.13-RC2/pom) | [mvn jdk25](avaje-http-3.13-RC2.buildspec) | [result](avaje-http-parent-3.13-RC2.buildinfo): [64 :white_check_mark: ](avaje-http-parent-3.13-RC2.buildcompare) | | 5.9M |

@@ -29,6 +29,7 @@ rebuilding **72 releases** of io.avaje:avaje-jsonb-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.17](https://central.sonatype.com/artifact/io.avaje/avaje-jsonb-parent/3.17/pom) | | | |
 | [3.17-RC5](https://central.sonatype.com/artifact/io.avaje/avaje-jsonb-parent/3.17-RC5/pom) | [mvn jdk25](avaje-jsonb-3.17-RC5.buildspec) | [result](avaje-jsonb-parent-3.17-RC5.buildinfo): [26 :white_check_mark: ](avaje-jsonb-parent-3.17-RC5.buildcompare) | | 938K |
 | [3.17-RC4](https://central.sonatype.com/artifact/io.avaje/avaje-jsonb-parent/3.17-RC4/pom) | [mvn jdk25](avaje-jsonb-3.17-RC4.buildspec) | [result](avaje-jsonb-parent-3.17-RC4.buildinfo): [26 :white_check_mark: ](avaje-jsonb-parent-3.17-RC4.buildcompare) | | 928K |
 | [3.17-RC3](https://central.sonatype.com/artifact/io.avaje/avaje-jsonb-parent/3.17-RC3/pom) | [mvn jdk25](avaje-jsonb-3.17-RC3.buildspec) | [result](avaje-jsonb-parent-3.17-RC3.buildinfo): [26 :white_check_mark: ](avaje-jsonb-parent-3.17-RC3.buildcompare) | | 912K |

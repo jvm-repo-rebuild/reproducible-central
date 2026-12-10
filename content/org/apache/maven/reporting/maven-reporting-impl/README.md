@@ -13,6 +13,7 @@ rebuilding **18 releases** of org.apache.maven.reporting:maven-reporting-impl:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.1.0](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-impl/4.1.0/pom) | | | |
 | [4.0.0](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-impl/4.0.0/pom) | [mvn jdk8 w](maven-reporting-impl-4.0.0.buildspec) | [result](maven-reporting-impl-4.0.0.buildinfo): [6 :white_check_mark: ](maven-reporting-impl-4.0.0.buildcompare) | | 408K |
 | [4.0.0-M15](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-impl/4.0.0-M15/pom) | [mvn jdk8 w](maven-reporting-impl-4.0.0-M15.buildspec) | [result](maven-reporting-impl-4.0.0-M15.buildinfo): [6 :white_check_mark: ](maven-reporting-impl-4.0.0-M15.buildcompare) | | 415K |
 | [4.0.0-M14](https://central.sonatype.com/artifact/org.apache.maven.reporting/maven-reporting-impl/4.0.0-M14/pom) | [mvn jdk8 w](maven-reporting-impl-4.0.0-M14.buildspec) | [result](maven-reporting-impl-4.0.0-M14.buildinfo): [6 :white_check_mark: ](maven-reporting-impl-4.0.0-M14.buildcompare) | | 381K |
