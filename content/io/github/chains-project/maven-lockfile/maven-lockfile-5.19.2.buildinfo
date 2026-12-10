@@ -1,0 +1,58 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=maven-lockfile-plugin
+group-id=io.github.chains-project
+artifact-id=maven-lockfile
+version=5.19.2
+
+# source information
+source.scm.uri=scm:git:https://github.com/chains-project/maven-lockfile
+source.scm.tag=v5.19.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.2.5
+
+# output
+
+outputs.0.groupId=io.github.chains-project
+outputs.0.filename=maven-lockfile-5.19.2.pom
+outputs.0.length=18595
+outputs.0.checksums.sha512=5b154f367e42d25bd2f1f3bcea76c85ae142ecdf284a7dd0bbe682db9db3b8183f85b777eb27f48e73935f18a07fa209972b2be26ec3aaf0422b97669632d350
+
+outputs.1.groupId=io.github.chains-project
+outputs.1.filename=maven-lockfile-5.19.2.jar
+outputs.1.length=162481
+outputs.1.checksums.sha512=d5e15276d39727d7c1ff8b3225fad54fc1239f6b590c0fe716c1708a1d6c67bf7b9fbdbd0da61333fc33585fe9d56768dd96e0d0f903c93174c863a9922cce73
+
+outputs.2.groupId=io.github.chains-project
+outputs.2.filename=maven-lockfile-5.19.2-cyclonedx.xml
+outputs.2.length=179320
+outputs.2.checksums.sha512=3a0429eef2d8f4f11bd269f80e58656c357178c58422f3cb53afa31fe8a733f28fc1c61cb76d95b736e748a4a1c4e2eec23b0b40207735719fb2bbcfd95116be
+
+outputs.3.groupId=io.github.chains-project
+outputs.3.filename=maven-lockfile-5.19.2-cyclonedx.json
+outputs.3.length=195899
+outputs.3.checksums.sha512=df6e89e157de3678eb8ef4fd19f1f70b6828377700559c2194ae3b4687a54c89440c20a88cdae9dce319f59da3021ce2ecf46bed544b203e80d0cbde03443e6d
+
+outputs.4.groupId=io.github.chains-project
+outputs.4.filename=maven-lockfile-5.19.2-sources.jar
+outputs.4.length=84165
+outputs.4.checksums.sha512=e4bd66633a26a57fef3d08294042683ebab3599b9dc3aae0706788c47151b6d71d1e49786bcddcb382bf54240c9d258950cba28de77207f5f0db723adce319d6
+
+outputs.5.groupId=io.github.chains-project
+outputs.5.filename=maven-lockfile-5.19.2-tests.jar
+outputs.5.length=76581
+outputs.5.checksums.sha512=d0d3ba2cf90c358f7ad2a517a7ad8a641774023df629155c5a4e97b11868a788ad8512e87875cc7018db7aad123667d02a89ababda05cf267c58c96d623fc38f
