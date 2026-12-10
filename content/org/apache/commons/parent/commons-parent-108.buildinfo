@@ -1,0 +1,48 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Commons Parent
+group-id=org.apache.commons
+artifact-id=commons-parent
+version=108
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/commons-parent.git
+source.scm.tag=rel/commons-parent-108
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.apache.commons
+outputs.0.filename=commons-parent-108.pom
+outputs.0.length=82091
+outputs.0.checksums.sha512=6e60416102a8a331a6cacf15a58d09e40cf2fc388a01021e1495c12db4a26fd2aff97766240dc9db1510e29019c567ef45060b06067c1b42190642d78b482b06
+
+outputs.1.groupId=org.apache.commons
+outputs.1.filename=commons-parent-108-cyclonedx.xml
+outputs.1.length=3509
+outputs.1.checksums.sha512=0c4f6e4dd182b7d49351513756fec2f7abef1d336849e92d1377288e517b399a05ed4565ea997993e2056ae0a6c9682b57d640594325e8d1fa14a03c4fe48392
+
+outputs.2.groupId=org.apache.commons
+outputs.2.filename=commons-parent-108-cyclonedx.json
+outputs.2.length=3853
+outputs.2.checksums.sha512=5b66451b2906700b65cd1c882bcc03a51d176263547b2f4af354613205db8e55c7ba491456045a74d9364574d2884df63dc1f80f17049ca22e3a3047615b512f
+# ignored commons-parent-108.spdx.json
+
+outputs.3.groupId=org.apache.commons
+outputs.3.filename=commons-parent-108-site.xml
+outputs.3.length=7172
+outputs.3.checksums.sha512=47fbbb940e8a0d52b05cacf5a233acd1dab808caa4d81a9067573962c559d5a8b19ce655a4179a7827d31118b7566e99ce8b5ca202a8bfe30bab078823378202
