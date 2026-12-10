@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/nbbrd/nbbrd-maven-tools.git](https://github.com/nbbrd/nbbrd-maven-tools.git)
 
-<details><summary>This project defines 10 modules:</summary>
+<details><summary>This project defines 11 modules:</summary>
 
 * [com.github.nbbrd.nbbrd-maven-tools:actionlint-maven-plugin](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/actionlint-maven-plugin/overview)
 * [com.github.nbbrd.nbbrd-maven-tools:buf-api](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/buf-api/overview)
@@ -19,15 +19,16 @@ Source code: [https://github.com/nbbrd/nbbrd-maven-tools.git](https://github.com
 * [com.github.nbbrd.nbbrd-maven-tools:nbbrd-enforcer-rules](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-enforcer-rules/overview)
 * [com.github.nbbrd.nbbrd-maven-tools:nbbrd-maven-bom](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-bom/overview)
 * [com.github.nbbrd.nbbrd-maven-tools:nbbrd-maven-tools](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/overview)
+* [com.github.nbbrd.nbbrd-maven-tools:pages-maven-plugin](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/pages-maven-plugin/overview)
 </details>
 
-rebuilding **13 releases** of com.github.nbbrd.nbbrd-maven-tools:nbbrd-maven-tools:
-- **13** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **14 releases** of com.github.nbbrd.nbbrd-maven-tools:nbbrd-maven-tools:
+- **14** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.7.1](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/1.7.1/pom) | | | |
+| [1.7.1](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/1.7.1/pom) | [mvn jdk21](nbbrd-maven-tools-1.7.1.buildspec) | [result](nbbrd-maven-tools-1.7.1.buildinfo): [29 :white_check_mark: ](nbbrd-maven-tools-1.7.1.buildcompare) | | 673K |
 | [1.6.1](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/1.6.1/pom) | [mvn jdk21](nbbrd-maven-tools-1.6.1.buildspec) | [result](nbbrd-maven-tools-1.6.1.buildinfo): [26 :white_check_mark: ](nbbrd-maven-tools-1.6.1.buildcompare) | | 599K |
 | [1.6.0](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/1.6.0/pom) | [mvn jdk21](nbbrd-maven-tools-1.6.0.buildspec) | [result](nbbrd-maven-tools-1.6.0.buildinfo): [26 :white_check_mark: ](nbbrd-maven-tools-1.6.0.buildcompare) | | 599K |
 | [1.5.0](https://central.sonatype.com/artifact/com.github.nbbrd.nbbrd-maven-tools/nbbrd-maven-tools/1.5.0/pom) | [mvn jdk21](nbbrd-maven-tools-1.5.0.buildspec) | [result](nbbrd-maven-tools-1.5.0.buildinfo): [17 :white_check_mark: ](nbbrd-maven-tools-1.5.0.buildcompare) | | 467K |
