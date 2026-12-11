@@ -1,0 +1,87 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=PlantUML Maven Plugin :: Parent
+group-id=it.mulders.puml
+artifact-id=puml-parent
+version=0.5.7
+
+# source information
+source.scm.uri=scm:git:https://github.com/mthmulders/puml-maven-plugin.git
+source.scm.tag=v0.5.7
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.16
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(net.sourceforge.plantuml:plantuml:(1.2026.10,))
+mvn.aggregate.artifact-id=plantuml-v1-adapter
+
+# aggregated output
+
+outputs.0.coordinates=it.mulders.puml:puml-parent
+
+outputs.0.0.groupId=it.mulders.puml
+outputs.0.0.filename=puml-parent-0.5.7.pom
+outputs.0.0.length=17390
+outputs.0.0.checksums.sha512=299e51ddc6435050070c12613834136fba58926399be8f3339667caabf95a95fc71f000919d7fd2fe78edd96082b09018fd65c321cd112a466dd1a8a0933facc
+
+outputs.1.coordinates=it.mulders.puml:plantuml-api
+
+outputs.1.0.groupId=it.mulders.puml
+outputs.1.0.filename=plantuml-api-0.5.7.pom
+outputs.1.0.length=1838
+outputs.1.0.checksums.sha512=63bbd3bc0d16075f7b1d72c8150a0bd19e1f2a831cecc523a88242208b0c872b8b184acb85cd0a78bc5ac68b6454a9122d0df216ed87098ef0244b1e23255d3b
+
+outputs.1.1.groupId=it.mulders.puml
+outputs.1.1.filename=plantuml-api-0.5.7.jar
+outputs.1.1.length=8455
+outputs.1.1.checksums.sha512=7b4c981b1aa9145972aa51b2b8f697228ea3a2b307aa6a4edf2b89469886c265db2c30218fd370d1f6bd3842d789056fd36773a618751df457d5a03349b08bcb
+
+outputs.1.2.groupId=it.mulders.puml
+outputs.1.2.filename=plantuml-api-0.5.7-sources.jar
+outputs.1.2.length=5331
+outputs.1.2.checksums.sha512=65c82d6e0a02849c44d82ea19c35a4e572d164e6b39ace97c9a274eb313f2e6acc03e0115ffaa954c85bd4f5e6a37083979fb2f7ca546bb0d694549f060bee00
+
+outputs.2.coordinates=it.mulders.puml:plantuml-maven-plugin
+
+outputs.2.0.groupId=it.mulders.puml
+outputs.2.0.filename=plantuml-maven-plugin-0.5.7.pom
+outputs.2.0.length=4465
+outputs.2.0.checksums.sha512=d8aa576841fcb394a4f636f94cc8048985788f298d5a06ff13031a8d8687ce6d8be3e63e6088e6e1ab7011e0e122d14b8bb019de670ff255782a2e2f98116ffe
+
+outputs.2.1.groupId=it.mulders.puml
+outputs.2.1.filename=plantuml-maven-plugin-0.5.7.jar
+outputs.2.1.length=12939
+outputs.2.1.checksums.sha512=93d2d02637e43bb849cd753bd045a439a84f5a2908bf11b7344edebd209275cdaf1ee4e42848277cd7eba99640d7efd24f7af3aebcf79e95ad5a44f2b0180a9b
+
+outputs.2.2.groupId=it.mulders.puml
+outputs.2.2.filename=plantuml-maven-plugin-0.5.7-sources.jar
+outputs.2.2.length=8849
+outputs.2.2.checksums.sha512=41735a53bb08eeca921e494ab7a0dc21c3b01640323439f245c2e5080c449a7d61727b039665a56334db01fd99d43b6943c7ca801dc9d99bd8175e46bd03703e
+
+outputs.3.coordinates=it.mulders.puml:plantuml-v1-adapter
+
+outputs.3.0.groupId=it.mulders.puml
+outputs.3.0.filename=plantuml-v1-adapter-0.5.7.pom
+outputs.3.0.length=2828
+outputs.3.0.checksums.sha512=a81cb4a1963de6304325697947d3043fc0386d97c4d971f795516570cf0d7333a95589b6d96cc046fdfb372dcd2684fcee4d5747a16a14b6f101b6920c4e7846
+
+outputs.3.1.groupId=it.mulders.puml
+outputs.3.1.filename=plantuml-v1-adapter-0.5.7.jar
+outputs.3.1.length=14232
+outputs.3.1.checksums.sha512=1008984b378880f641404eb7672bc6a5a0c56bf22614ede79790422d09b832605a71d2beb38729fe2bbb2dcef5ee94199357c535bee3dd52b5017cf794cde3fe
+
+outputs.3.2.groupId=it.mulders.puml
+outputs.3.2.filename=plantuml-v1-adapter-0.5.7-sources.jar
+outputs.3.2.length=8751
+outputs.3.2.checksums.sha512=5796bafd9ad4d39143812803cb81403972186e48b6db779041f297d364f416f3f4d34d058a566bddc034f23b4a63359250ff6f38fc1811bad2dac5d9b19cd6d4
