@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Reporting Implementation
+group-id=org.apache.maven.reporting
+artifact-id=maven-reporting-impl
+version=4.1.0
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-reporting-impl.git
+source.scm.tag=maven-reporting-impl-4.1.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.maven.reporting
+outputs.0.filename=maven-reporting-impl-4.1.0.pom
+outputs.0.length=7174
+outputs.0.checksums.sha512=90049a393471120a64a46164c52b759a087d58208206783143e9a18f32d0d5adb216c11079e4bd75c20f9c97fcddd87250ef3e44827365a2ba539db4a0d47758
+
+outputs.1.groupId=org.apache.maven.reporting
+outputs.1.filename=maven-reporting-impl-4.1.0.jar
+outputs.1.length=23170
+outputs.1.checksums.sha512=22228fb9ebead61a1348744e50d41605d5168cbce88589d2534f12f759343d62fe95c30d606cfdbbf35bc260dcb51b26f163ddd28b60f2fc8dddde0f6cd2f9f6
+
+outputs.2.groupId=org.apache.maven.reporting
+outputs.2.filename=maven-reporting-impl-4.1.0-source-release.zip
+outputs.2.length=59810
+outputs.2.checksums.sha512=28b8cff14bbc51b1106f6712040b4bf2051850accc07a076ae56b215bc21e40d67099ac76d64dbdbd6586e5333bf5bb4563103f2ca82bae69256f1fec9dda540
+
+outputs.3.groupId=org.apache.maven.reporting
+outputs.3.filename=maven-reporting-impl-4.1.0-sources.jar
+outputs.3.length=21187
+outputs.3.checksums.sha512=0cd6574cf8bd3848255254148789247b5fb57c3685e09445c1d0815b7635364836991a75f554999e02aeb7513250e1ce90048dda087c7ba57c4fc21e959567e5
+
+outputs.4.groupId=org.apache.maven.reporting
+outputs.4.filename=maven-reporting-impl-4.1.0-cyclonedx.xml
+outputs.4.length=164967
+outputs.4.checksums.sha512=33d489da09d5de71e0d3ea05051f697cc3007a5cf9db1984bbd877c9c8525c4256cd526f5eac2e2cd7bd10c4e0493957ae79da095b0d77c70dde3ae99ad68f8e
+
+outputs.5.groupId=org.apache.maven.reporting
+outputs.5.filename=maven-reporting-impl-4.1.0-cyclonedx.json
+outputs.5.length=178687
+outputs.5.checksums.sha512=653b216f9b816a502f9ecbf07d8eac120efe1ade6f85d4690bffc600ce2e560b0660693ab649e5b6bb36c15735ed2236e82620cd6ff14edc36093b5c40cc5258
