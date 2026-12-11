@@ -13,6 +13,7 @@ rebuilding **13 releases** of uk.org.okapibarcode:okapibarcode:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.6.0](https://central.sonatype.com/artifact/uk.org.okapibarcode/okapibarcode/0.6.0/pom) | | | |
 | [0.5.7](https://central.sonatype.com/artifact/uk.org.okapibarcode/okapibarcode/0.5.7/pom) | [gradle jdk21](okapibarcode-0.5.7.buildspec) | [result](okapibarcode-0.5.7.buildinfo): [3 :white_check_mark: ](okapibarcode-0.5.7.buildcompare) | | 939K |
 | [0.5.6](https://central.sonatype.com/artifact/uk.org.okapibarcode/okapibarcode/0.5.6/pom) | [gradle jdk21](okapibarcode-0.5.6.buildspec) | [result](okapibarcode-0.5.6.buildinfo): [3 :white_check_mark: ](okapibarcode-0.5.6.buildcompare) | | 938K |
 | [0.5.5](https://central.sonatype.com/artifact/uk.org.okapibarcode/okapibarcode/0.5.5/pom) | [gradle jdk21](okapibarcode-0.5.5.buildspec) | [result](okapibarcode-0.5.5.buildinfo): [3 :white_check_mark: ](okapibarcode-0.5.5.buildcompare) | | 938K |

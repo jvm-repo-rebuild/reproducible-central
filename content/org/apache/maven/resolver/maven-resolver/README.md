@@ -54,6 +54,7 @@ rebuilding **71 releases** of org.apache.maven.resolver:maven-resolver:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.0.27](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.27/pom) | | | |
 | [2.0.26](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.26/pom) | [mvn jdk25 linux x86_64](maven-resolver-2.0.26.buildspec) | [result](maven-resolver-2.0.26.buildinfo): [138 :white_check_mark:  2 :warning:](maven-resolver-2.0.26.buildcompare) | 2 :no_entry_sign: | 17M |
 | [2.0.25](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.25/pom) | [mvn jdk25 osx aarch64](maven-resolver-2.0.25.buildspec) | [result](maven-resolver-2.0.25.buildinfo): [138 :white_check_mark:  2 :warning:](maven-resolver-2.0.25.buildcompare) | 2 :no_entry_sign: | 17M |
 | [2.0.24](https://central.sonatype.com/artifact/org.apache.maven.resolver/maven-resolver/2.0.24/pom) | [mvn jdk21 linux x86_64](maven-resolver-2.0.24.buildspec) | [result](maven-resolver-2.0.24.buildinfo): [138 :white_check_mark:  2 :warning:](maven-resolver-2.0.24.buildcompare) | 2 :no_entry_sign: | 16M |

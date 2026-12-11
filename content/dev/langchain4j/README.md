@@ -136,6 +136,7 @@ rebuilding **85 releases** of dev.langchain4j:langchain4j:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.25.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.0/pom) | | | |
 | [1.24.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.1/pom) | [mvn jdk25](langchain4j-1.24.1.buildspec) | [result](langchain4j-aggregator-1.24.1.buildinfo): [329 :white_check_mark:  8 :warning:](langchain4j-aggregator-1.24.1.buildcompare) | 4 :recycle: 2 :rotating_light: 2 :no_entry_sign: | 475M |
 | [1.24.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.0/pom) | [mvn jdk25](langchain4j-1.24.0.buildspec) | :x: | |
 | [1.23.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.23.0/pom) | [mvn jdk25](langchain4j-1.23.0.buildspec) | [result](langchain4j-aggregator-1.23.0.buildinfo): [333 :white_check_mark: ](langchain4j-aggregator-1.23.0.buildcompare) | | 474M |
@@ -144,6 +145,7 @@ rebuilding **85 releases** of dev.langchain4j:langchain4j:
 | [1.20.2](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.20.2/pom) | [mvn jdk25](langchain4j-1.20.2.buildspec) | [result](langchain4j-aggregator-1.20.2.buildinfo): [323 :white_check_mark: ](langchain4j-aggregator-1.20.2.buildcompare) | | 472M |
 | [1.20.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.20.1/pom) | [mvn jdk25](langchain4j-1.20.1.buildspec) | [result](langchain4j-aggregator-1.20.1.buildinfo): [323 :white_check_mark: ](langchain4j-aggregator-1.20.1.buildcompare) | | 472M |
 | [1.20.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.20.0/pom) | [mvn jdk25](langchain4j-1.20.0.buildspec) | [result](langchain4j-aggregator-1.20.0.buildinfo): [323 :white_check_mark: ](langchain4j-aggregator-1.20.0.buildcompare) | | 472M |
+| [1.19.8](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.19.8/pom) | | | |
 | [1.19.7](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.19.7/pom) | [mvn jdk25](langchain4j-1.19.7.buildspec) | [result](langchain4j-aggregator-1.19.7.buildinfo): [316 :white_check_mark: ](langchain4j-aggregator-1.19.7.buildcompare) | | 471M |
 | [1.19.6](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.19.6/pom) | [mvn jdk25](langchain4j-1.19.6.buildspec) | [result](langchain4j-aggregator-1.19.6.buildinfo): [316 :white_check_mark: ](langchain4j-aggregator-1.19.6.buildcompare) | | 471M |
 | [1.19.5](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.19.5/pom) | [mvn jdk25](langchain4j-1.19.5.buildspec) | [result](langchain4j-aggregator-1.19.5.buildinfo): [316 :white_check_mark: ](langchain4j-aggregator-1.19.5.buildcompare) | | 471M |

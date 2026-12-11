@@ -34,6 +34,7 @@ rebuilding **4 releases** of io.yupiik:bundlebee:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.0.0](https://central.sonatype.com/artifact/io.yupiik/bundlebee/2.0.0/pom) | | | |
 | [1.0.32](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.32/pom) | [mvn jdk21](bundlebee-1.0.32.buildspec) | [result](bundlebee-1.0.32.buildinfo): [43 :white_check_mark:  2 :warning:](bundlebee-1.0.32.buildcompare) | 2 :rotating_light: | 4.5M |
 | [1.0.31](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.31/pom) | [mvn jdk21](bundlebee-1.0.31.buildspec) | [result](bundlebee-1.0.31.buildinfo): [43 :white_check_mark:  2 :warning:](bundlebee-1.0.31.buildcompare) | 2 :rotating_light: | 4.4M |
 | [1.0.30](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.30/pom) | [mvn jdk21](bundlebee-1.0.30.buildspec) | [result](bundlebee-1.0.30.buildinfo): [45 :white_check_mark: ](bundlebee-1.0.30.buildcompare) | | 4.4M |
