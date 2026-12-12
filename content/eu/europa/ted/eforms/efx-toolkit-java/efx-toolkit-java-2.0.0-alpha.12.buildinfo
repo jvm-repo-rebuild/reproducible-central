@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=EFX Toolkit for Java
+group-id=eu.europa.ted.eforms
+artifact-id=efx-toolkit-java
+version=2.0.0-alpha.12
+
+# source information
+source.scm.uri=scm:git:git://github.com/OP-TED/efx-toolkit-java.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=eu.europa.ted.eforms
+outputs.0.filename=efx-toolkit-java-2.0.0-alpha.12.pom
+outputs.0.length=16279
+outputs.0.checksums.sha512=742953a2f90be837ddbab28c76e6b9540bc0381f2de66a5fde8330e8d891f45164bc35ab500fd6f548c5370aa52ac37ed7066f617239cb0ea2c9d94bdd273ffc
+
+outputs.1.groupId=eu.europa.ted.eforms
+outputs.1.filename=efx-toolkit-java-2.0.0-alpha.12.jar
+outputs.1.length=1372569
+outputs.1.checksums.sha512=94a5762955e2185ded371c26419ed8862663f7a1be75c905e871301a64368713cd918a7c7a65578e4b8680adf761b58dba29d54b57a3db7e8c273859a89a2b88
+
+outputs.2.groupId=eu.europa.ted.eforms
+outputs.2.filename=efx-toolkit-java-2.0.0-alpha.12-sources.jar
+outputs.2.length=735088
+outputs.2.checksums.sha512=3678bccca90fc6889f6c5aad15b40362fac3c2c5da1c5f717fb14dc5052d2745aaf6badead5f3b85f0aeaccdc8e0b6e1f637b63e1e7abeb2825fa304d15aa838
