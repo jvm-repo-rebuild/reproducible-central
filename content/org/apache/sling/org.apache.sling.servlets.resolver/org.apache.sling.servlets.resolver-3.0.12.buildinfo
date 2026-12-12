@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Sling Servlets Resolver
+group-id=org.apache.sling
+artifact-id=org.apache.sling.servlets.resolver
+version=3.0.12
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/sling-org-apache-sling-servlets-resolver.git
+source.scm.tag=org.apache.sling.servlets.resolver-3.0.12
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.sling
+outputs.0.filename=org.apache.sling.servlets.resolver-3.0.12.pom
+outputs.0.length=17528
+outputs.0.checksums.sha512=46f0bf01cc6ad539aab960abea265341b9e50d2165da2d30889de2964037f16f6f3032ac3ae46e0e0dddb5f206ddc79730c8fd2840199538c60524bff4d24e26
+
+outputs.1.groupId=org.apache.sling
+outputs.1.filename=org.apache.sling.servlets.resolver-3.0.12.jar
+outputs.1.length=170865
+outputs.1.checksums.sha512=da9d8264ec3f1d99dcd7fab14b5b56e0370f21e8af50251f57ce4c2f5011670ee2ef3a620419cbd05d6766ac561b96f89279801282f04d50f25f329ea00a806e
+
+outputs.2.groupId=org.apache.sling
+outputs.2.filename=org.apache.sling.servlets.resolver-3.0.12-source-release.zip
+outputs.2.length=215843
+outputs.2.checksums.sha512=ba44dc22ae03789b3c698bdffbd3e5c800f1278ecc1270cf02fa57c2bebd29c361efd12be0f5f7d8f428b2bd76a2add97697d3b5a17cecd49ed08f9cab3944f7
+
+outputs.3.groupId=org.apache.sling
+outputs.3.filename=org.apache.sling.servlets.resolver-3.0.12-sources.jar
+outputs.3.length=103453
+outputs.3.checksums.sha512=b7f3bfd17ec2ff27ad421661c6035fdc0fadc0e4da0576d139fe0dcb45c16958429be6134ff244c15dc0a52e66cebf01c4fff4c1cfc26caa6e2aa629d8bcd1ed
