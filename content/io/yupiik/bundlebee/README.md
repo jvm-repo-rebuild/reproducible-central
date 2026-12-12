@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/yupiik/bundlebee.git](https://github.com/yupiik/bundlebee.git)
 
-<details><summary>This project defines 16 modules:</summary>
+<details><summary>This project defines 18 modules:</summary>
 
 * [io.yupiik.alveoli:alveolus](https://central.sonatype.com/artifact/io.yupiik.alveoli/alveolus/overview)
 * [io.yupiik.alveoli:elasticsearch-local](https://central.sonatype.com/artifact/io.yupiik.alveoli/elasticsearch-local/overview)
@@ -22,19 +22,21 @@ Source code: [https://github.com/yupiik/bundlebee.git](https://github.com/yupiik
 * [io.yupiik:bundlebee](https://central.sonatype.com/artifact/io.yupiik/bundlebee/overview)
 * [io.yupiik:bundlebee-core](https://central.sonatype.com/artifact/io.yupiik/bundlebee-core/overview)
 * [io.yupiik:bundlebee-documentation](https://central.sonatype.com/artifact/io.yupiik/bundlebee-documentation/overview)
+* [io.yupiik:bundlebee-helm](https://central.sonatype.com/artifact/io.yupiik/bundlebee-helm/overview)
 * [io.yupiik:bundlebee-junit5](https://central.sonatype.com/artifact/io.yupiik/bundlebee-junit5/overview)
+* [io.yupiik:bundlebee-lang](https://central.sonatype.com/artifact/io.yupiik/bundlebee-lang/overview)
 * [io.yupiik:bundlebee-maven-plugin](https://central.sonatype.com/artifact/io.yupiik/bundlebee-maven-plugin/overview)
 * [io.yupiik:bundlebee-operator](https://central.sonatype.com/artifact/io.yupiik/bundlebee-operator/overview)
 </details>
 
-rebuilding **4 releases** of io.yupiik:bundlebee:
+rebuilding **5 releases** of io.yupiik:bundlebee:
 - **1** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 3 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 2, 0 had all their differences removed :recycle:, 2 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 4 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 3, 1 had all their differences removed :recycle:, 2 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.0.0](https://central.sonatype.com/artifact/io.yupiik/bundlebee/2.0.0/pom) | | | |
+| [2.0.0](https://central.sonatype.com/artifact/io.yupiik/bundlebee/2.0.0/pom) | [mvn jdk21](bundlebee-2.0.0.buildspec) | [result](bundlebee-2.0.0.buildinfo): [50 :white_check_mark:  1 :warning:](bundlebee-2.0.0.buildcompare) | 1 :recycle: | 4.8M |
 | [1.0.32](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.32/pom) | [mvn jdk21](bundlebee-1.0.32.buildspec) | [result](bundlebee-1.0.32.buildinfo): [43 :white_check_mark:  2 :warning:](bundlebee-1.0.32.buildcompare) | 2 :rotating_light: | 4.5M |
 | [1.0.31](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.31/pom) | [mvn jdk21](bundlebee-1.0.31.buildspec) | [result](bundlebee-1.0.31.buildinfo): [43 :white_check_mark:  2 :warning:](bundlebee-1.0.31.buildcompare) | 2 :rotating_light: | 4.4M |
 | [1.0.30](https://central.sonatype.com/artifact/io.yupiik/bundlebee/1.0.30/pom) | [mvn jdk21](bundlebee-1.0.30.buildspec) | [result](bundlebee-1.0.30.buildinfo): [45 :white_check_mark: ](bundlebee-1.0.30.buildcompare) | | 4.4M |
