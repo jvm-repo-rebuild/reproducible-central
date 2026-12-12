@@ -129,8 +129,8 @@ Source code: [https://github.com/langchain4j/langchain4j.git](https://github.com
 * [dev.langchain4j:langchain4j-zhipu-ai](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-zhipu-ai/overview)
 </details>
 
-rebuilding **85 releases** of dev.langchain4j:langchain4j:
-- **60** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **86 releases** of dev.langchain4j:langchain4j:
+- **61** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 25 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 16, 3 had all their differences removed :recycle:, 13 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
@@ -171,7 +171,7 @@ rebuilding **85 releases** of dev.langchain4j:langchain4j:
 | [1.13.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.13.0/pom) | [mvn jdk25](langchain4j-1.13.0.buildspec) | [result](langchain4j-aggregator-1.13.0.buildinfo): [305 :white_check_mark:  2 :warning:](langchain4j-aggregator-1.13.0.buildcompare) [:memo:](https://github.com/langchain4j/langchain4j/pull/4912) | 2 :recycle: | 470M |
 | [1.12.2](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.12.2/pom) | [mvn jdk25](langchain4j-1.12.2.buildspec) | [result](langchain4j-aggregator-1.12.2.buildinfo): [298 :white_check_mark: ](langchain4j-aggregator-1.12.2.buildcompare) | | 469M |
 | [1.12.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.12.1/pom) | [mvn jdk25](langchain4j-1.12.1.buildspec) | [result](langchain4j-aggregator-1.12.1.buildinfo): [298 :white_check_mark: ](langchain4j-aggregator-1.12.1.buildcompare) | | 469M |
-| [1.11.15](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.11.15/pom) | | | |
+| [1.11.15](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.11.15/pom) | [mvn jdk25](langchain4j-1.11.15.buildspec) | [result](langchain4j-aggregator-1.11.15.buildinfo): [280 :white_check_mark: ](langchain4j-aggregator-1.11.15.buildcompare) | | 469M |
 | [1.11.14](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.11.14/pom) | [mvn jdk25](langchain4j-1.11.14.buildspec) | [result](langchain4j-aggregator-1.11.14.buildinfo): [280 :white_check_mark: ](langchain4j-aggregator-1.11.14.buildcompare) | | 469M |
 | [1.11.13](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.11.13/pom) | [mvn jdk25](langchain4j-1.11.13.buildspec) | [result](langchain4j-aggregator-1.11.13.buildinfo): [280 :white_check_mark: ](langchain4j-aggregator-1.11.13.buildcompare) | | 469M |
 | [1.11.12](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.11.12/pom) | [mvn jdk25](langchain4j-1.11.12.buildspec) | [result](langchain4j-aggregator-1.11.12.buildinfo): [280 :white_check_mark: ](langchain4j-aggregator-1.11.12.buildcompare) | | 469M |
