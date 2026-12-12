@@ -1,11 +1,12 @@
 # format: <path to existing buildspec>:<new release to rebuild>
 # see bin/create-new-release-PRs.sh
-content/eu/maveniverse/maven/mima/mima-3.0.3.buildspec:3.0.4
-content/io/avaje/jex/avaje-jex-3.7-RC4.buildspec:3.7
+content/dk/mada/jaxrs/openapi-jaxrs-client/openapi-jaxrs-client-0.13.3.buildspec:0.13.4
+content/io/airlift/airbase/airbase-430.buildspec:431
 content/io/github/xfoundries/jfoundry-1.4.0.buildspec:1.7.0
-content/it/mulders/puml/puml-parent-0.5.6.buildspec:0.5.7
+content/io/github/teams4j/teams4j-cards/teams4j-cards-0.5.1.buildspec:0.6.0
+content/io/opentelemetry/java/opentelemetry-sdk-1.68.0.buildspec:1.69.0
 content/org/apache/amoro/amoro-0.8.1-incubating.buildspec:0.9.0-incubating
 content/org/apache/hop/hop-2.19.0.buildspec:2.20.0
 content/org/apache/tika/tika-4.2.0.buildspec:4.3.0
+content/org/apache/jackrabbit/filevault/jackrabbit-filevault-4.3.0.buildspec:4.3.1
 content/org/osgi/test/osgi-test-1.3.0.buildspec:1.4.0
-content/uk/org/okapibarcode/okapibarcode/okapibarcode-0.5.7.buildspec:0.6.0

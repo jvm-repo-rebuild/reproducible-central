@@ -14,6 +14,7 @@ rebuilding **12 releases** of eu.europa.ted.eforms:efx-toolkit-java:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.0.0-alpha.12](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.12/pom) | | | |
 | [2.0.0-alpha.11](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.11/pom) | [mvn jdk21](efx-toolkit-java-2.0.0-alpha.11.buildspec) | [result](efx-toolkit-java-2.0.0-alpha.11.buildinfo): [2 :white_check_mark:  1 :warning:](efx-toolkit-java-2.0.0-alpha.11.buildcompare) | 1 :rotating_light: | 2.1M |
 | [2.0.0-alpha.10](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.10/pom) | [mvn jdk21](efx-toolkit-java-2.0.0-alpha.10.buildspec) | [result](efx-toolkit-java-2.0.0-alpha.10.buildinfo): [2 :white_check_mark:  1 :warning:](efx-toolkit-java-2.0.0-alpha.10.buildcompare) | 1 :rotating_light: | 2.0M |
 | [2.0.0-alpha.9](https://central.sonatype.com/artifact/eu.europa.ted.eforms/efx-toolkit-java/2.0.0-alpha.9/pom) | [mvn jdk11](efx-toolkit-java-2.0.0-alpha.9.buildspec) | [result](efx-toolkit-java-2.0.0-alpha.9.buildinfo): [2 :white_check_mark:  1 :warning:](efx-toolkit-java-2.0.0-alpha.9.buildcompare) | 1 :rotating_light: | 2.1M |
