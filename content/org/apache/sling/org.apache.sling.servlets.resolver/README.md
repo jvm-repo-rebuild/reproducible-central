@@ -7,14 +7,14 @@
 
 Source code: [https://github.com/apache/sling-org-apache-sling-servlets-resolver.git](https://github.com/apache/sling-org-apache-sling-servlets-resolver.git)
 
-rebuilding **24 releases** of org.apache.sling:org.apache.sling.servlets.resolver:
-- **5** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **25 releases** of org.apache.sling:org.apache.sling.servlets.resolver:
+- **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 19 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 19, 0 had all their differences removed :recycle:, 19 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.0.12](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.servlets.resolver/3.0.12/pom) | | | |
+| [3.0.12](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.servlets.resolver/3.0.12/pom) | [mvn jdk21](org.apache.sling.servlets.resolver-3.0.12.buildspec) | [result](org.apache.sling.servlets.resolver-3.0.12.buildinfo): [4 :white_check_mark: ](org.apache.sling.servlets.resolver-3.0.12.buildcompare) | | 496K |
 | [3.0.10](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.servlets.resolver/3.0.10/pom) | [mvn jdk17](org.apache.sling.servlets.resolver-3.0.10.buildspec) | [result](org.apache.sling.servlets.resolver-3.0.10.buildinfo): [3 :white_check_mark:  1 :warning:](org.apache.sling.servlets.resolver-3.0.10.buildcompare) [:mag:](org.apache.sling.servlets.resolver-3.0.10.diffoscope) | 1 :rotating_light: | 496K |
 | [3.0.8](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.servlets.resolver/3.0.8/pom) | [mvn jdk21](org.apache.sling.servlets.resolver-3.0.8.buildspec) | [result](org.apache.sling.servlets.resolver-3.0.8.buildinfo): [4 :white_check_mark: ](org.apache.sling.servlets.resolver-3.0.8.buildcompare) | | 489K |
 | [3.0.6](https://central.sonatype.com/artifact/org.apache.sling/org.apache.sling.servlets.resolver/3.0.6/pom) | [mvn jdk21 w](org.apache.sling.servlets.resolver-3.0.6.buildspec) | [result](org.apache.sling.servlets.resolver-3.0.6.buildinfo): [4 :white_check_mark: ](org.apache.sling.servlets.resolver-3.0.6.buildcompare) | | 469K |
