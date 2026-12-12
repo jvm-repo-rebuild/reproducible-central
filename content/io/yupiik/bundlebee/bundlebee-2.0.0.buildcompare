@@ -1,0 +1,16 @@
+version=2.0.0
+ok=50
+ko=1
+ignored=0
+okFiles="bundlebee-2.0.0.pom bundlebee-lang-2.0.0.pom bundlebee-lang-2.0.0.jar bundlebee-lang-2.0.0-sources.jar bundlebee-helm-2.0.0.pom bundlebee-helm-2.0.0.jar bundlebee-helm-2.0.0-sources.jar bundlebee-core-2.0.0.pom bundlebee-core-2.0.0.jar bundlebee-core-2.0.0-sources.jar bundlebee-operator-2.0.0.pom bundlebee-operator-2.0.0.jar bundlebee-operator-2.0.0-sources.jar bundlebee-junit5-2.0.0.pom bundlebee-junit5-2.0.0.jar bundlebee-junit5-2.0.0-sources.jar bundlebee-maven-plugin-2.0.0.pom bundlebee-maven-plugin-2.0.0.jar bundlebee-maven-plugin-2.0.0-sources.jar alveolus-2.0.0.pom postgres-local-2.0.0.pom postgres-local-2.0.0.jar postgres-local-2.0.0-sources.jar elasticsearch-local-2.0.0.pom elasticsearch-local-2.0.0.jar elasticsearch-local-2.0.0-sources.jar zipkin-simple-2.0.0.pom zipkin-simple-2.0.0.jar zipkin-simple-2.0.0-sources.jar prometheus-simple-2.0.0.pom prometheus-simple-2.0.0.jar prometheus-simple-2.0.0-sources.jar loki-simple-2.0.0.pom loki-simple-2.0.0.jar loki-simple-2.0.0-sources.jar grafana-simple-2.0.0.pom grafana-simple-2.0.0.jar grafana-simple-2.0.0-sources.jar monitoring-alveolus-2.0.0.pom monitoring-alveolus-2.0.0.jar monitoring-alveolus-2.0.0-sources.jar minio-local-2.0.0.pom minio-local-2.0.0.jar minio-local-2.0.0-sources.jar kafka-local-2.0.0.pom kafka-local-2.0.0.jar kafka-local-2.0.0-sources.jar bundlebee-documentation-2.0.0.pom bundlebee-documentation-2.0.0.jar bundlebee-documentation-2.0.0-sources.jar"
+koFiles="bundlebee-core-2.0.0-fat.jar"
+ignoredFiles=""
+reference_java_version="21 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# diffoscope target/reference/io.yupiik/bundlebee-core-2.0.0-fat.jar bundlebee-core/target/bundlebee-core-2.0.0-fat.jar
+stabilize_ok=1
+stabilize_ko=0
+stabilize_ignored=0
+stabilize_okFiles="bundlebee-core-2.0.0-fat.jar.stabilized"
+stabilize_koFiles=""
+stabilize_ignoredFiles=""
