@@ -1,7 +1,5 @@
 # format: <path to existing buildspec>:<new release to rebuild>
 # see bin/create-new-release-PRs.sh
-content/dk/mada/jaxrs/openapi-jaxrs-client/openapi-jaxrs-client-0.13.3.buildspec:0.13.4
-content/io/airlift/airbase/airbase-430.buildspec:431
 content/io/github/xfoundries/jfoundry-1.4.0.buildspec:1.7.0
 content/io/github/teams4j/teams4j-cards/teams4j-cards-0.5.1.buildspec:0.6.0
 content/io/opentelemetry/java/opentelemetry-sdk-1.68.0.buildspec:1.69.0
