@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-core
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-core
+version=2.21.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-core.git
+source.scm.tag=jackson-core-2.21.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-core-2.21.10.pom
+outputs.0.length=9707
+outputs.0.checksums.sha512=7d8ec2e756ea4bfc2e89e23bfc478a4e9eb975a2fa33c3689d64b78b38e315e0abd1071bc146b2fd0acca479e553b2e3c1317a9ddb73006ee91d5243d5c38390
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-core-2.21.10.jar
+outputs.1.length=601310
+outputs.1.checksums.sha512=96f08f84599d612a35b63e9ea9d436c4a86c0d9909d87349184f7b94cca253165b53e5fec1232ef75a31abb0dd25479e4828a8130db3a43b94f23d1bdd55d029
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-core-2.21.10-sbom-cyclonedx.xml
+outputs.2.length=4381
+outputs.2.checksums.sha512=9d30a6529fecb733000b63a18a20f2c5a8d6f91e6a4555089f5103349afe133cdcc07807b8ef29665bff50ee3ee57f3e838a9b325f441d123b44c6e23499f142
+
+outputs.3.groupId=com.fasterxml.jackson.core
+outputs.3.filename=jackson-core-2.21.10-sbom-cyclonedx.json
+outputs.3.length=4741
+outputs.3.checksums.sha512=b85326456c3624b2e51915137904684ebb10cb9b45ec09ec35ecb068f7a8516baa5d5310b3cd3d709f73e32fc538109ce58a8f53b773fbc82edee833a6af20f1
+
+outputs.4.groupId=com.fasterxml.jackson.core
+outputs.4.filename=jackson-core-2.21.10.module
+outputs.4.length=2433
+outputs.4.checksums.sha512=ca672dbe6893774c0f930fef5f76ef6cb87cec217764174f6a00b200b5b9c3103c96acbc4492d3a62a56c9f83864962fc9c913ca1e3401a56cc1db99b14820a5
+
+outputs.5.groupId=com.fasterxml.jackson.core
+outputs.5.filename=jackson-core-2.21.10-sources.jar
+outputs.5.length=513556
+outputs.5.checksums.sha512=713e5ace9332ebf08904f96cd3a825e8c50bd4f443ea7dfc3e170d1c15e203e81f47a0840418f8535d6e4a257f3aebcf41503b42085cc7d477ed9e5668177b0f
