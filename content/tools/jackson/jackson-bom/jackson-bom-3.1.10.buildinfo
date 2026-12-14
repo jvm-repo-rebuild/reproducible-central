@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson BOM
+group-id=tools.jackson
+artifact-id=jackson-bom
+version=3.1.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-bom.git
+source.scm.tag=jackson-bom-3.1.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+mvn.aggregate.artifact-id=jackson-base
+
+# aggregated output
+
+outputs.0.coordinates=tools.jackson:jackson-bom
+
+outputs.0.0.groupId=tools.jackson
+outputs.0.0.filename=jackson-bom-3.1.10.pom
+outputs.0.0.length=19866
+outputs.0.0.checksums.sha512=132c07a291427be62c574f0d32272d05553f0c26c254c33807e4d2c005c8fc1cb0350dafe5cb0620fb7086318d917e864e2ea46bc9d2c8354a59408e0806f627
+
+outputs.1.coordinates=tools.jackson:jackson-base
+
+outputs.1.0.groupId=tools.jackson
+outputs.1.0.filename=jackson-base-3.1.10.pom
+outputs.1.0.length=16095
+outputs.1.0.checksums.sha512=c5720579b75196e7c20de67a712a3852022b33c040ff172061bc82bde930260138d30360c090d51651a7163749f59cdf259a58275af28d831a3536d6634bed34
