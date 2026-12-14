@@ -1,0 +1,125 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson datatypes: misc (parent pom)
+group-id=com.fasterxml.jackson.datatype
+artifact-id=jackson-datatypes-misc-parent
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-datatypes-misc.git
+source.scm.tag=jackson-datatypes-misc-parent-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=jackson-datatype-jakarta-mail
+
+# aggregated output
+
+outputs.0.coordinates=com.fasterxml.jackson.datatype:jackson-datatypes-misc-parent
+
+outputs.0.0.groupId=com.fasterxml.jackson.datatype
+outputs.0.0.filename=jackson-datatypes-misc-parent-2.18.13.pom
+outputs.0.0.length=3741
+outputs.0.0.checksums.sha512=7f27d3d092179287d0156c72c02ec91cec4acd6193c55568af9b3696bab9aaea860eae2a4969e33c137af2197aeb9dd5a58b6edf9a8ff5a35b79e0f20a71e869
+
+outputs.1.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-joda-money
+
+outputs.1.0.groupId=com.fasterxml.jackson.datatype
+outputs.1.0.filename=jackson-datatype-joda-money-2.18.13.pom
+outputs.1.0.length=2325
+outputs.1.0.checksums.sha512=317e9bb4927ee3becf8748022a33cb8e75bc6a645423e131977f1241830d3a4a663e73be1324c468d9f2e38552924cfe007190cba4d04ede91d3e12f6fabcdaa
+
+outputs.1.1.groupId=com.fasterxml.jackson.datatype
+outputs.1.1.filename=jackson-datatype-joda-money-2.18.13.jar
+outputs.1.1.length=19538
+outputs.1.1.checksums.sha512=00e8bd7eac209e2e6f83bd8f9d81fea1e36fe771b7ae6f5eb160b7a145112fd2b322a172d0175b153cd2697011df1cad3eed2650d021954f5244624a038575af
+
+outputs.1.2.groupId=com.fasterxml.jackson.datatype
+outputs.1.2.filename=jackson-datatype-joda-money-2.18.13-sources.jar
+outputs.1.2.length=13735
+outputs.1.2.checksums.sha512=115da4767958ce4d67c8a31fed0e84a057add535f7ad6e2734dcea3841b863230647a889ebc7a1556141fc1741cd3e0388c2735c715d53d424e81345045339f9
+# ignored jackson-datatype-joda-money-2.18.13.module
+
+outputs.2.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-json-org
+
+outputs.2.0.groupId=com.fasterxml.jackson.datatype
+outputs.2.0.filename=jackson-datatype-json-org-2.18.13.pom
+outputs.2.0.length=2403
+outputs.2.0.checksums.sha512=635ccddc8fcefc64501f43a7fbc14848e78451f35a3de7668dafcc7ae5c519a8328e4ee8d9b09915690ae56aa5ce674f16bbd89d5bd0bae292dde8399a34c68d
+
+outputs.2.1.groupId=com.fasterxml.jackson.datatype
+outputs.2.1.filename=jackson-datatype-json-org-2.18.13.jar
+outputs.2.1.length=18234
+outputs.2.1.checksums.sha512=ba678d921e342d7b1a31d9c6fde23a1ee6fb85aba176e6e49e9df9ba31aef993c292b227f05eb50a0309921ad2f99a2baf12ee3817806bec4bdf27e0be4b289b
+
+outputs.2.2.groupId=com.fasterxml.jackson.datatype
+outputs.2.2.filename=jackson-datatype-json-org-2.18.13-sources.jar
+outputs.2.2.length=10756
+outputs.2.2.checksums.sha512=44624003d0ad3ec9d5ccc37702bbeab4dd1ad23713d6f02a8b2eeb54a70dbb72a6d8d417ca025cb2f6d3d8dc213d42f1ae61626d36512eb73c79427f96a2421a
+# ignored jackson-datatype-json-org-2.18.13.module
+
+outputs.3.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-jsr353
+
+outputs.3.0.groupId=com.fasterxml.jackson.datatype
+outputs.3.0.filename=jackson-datatype-jsr353-2.18.13.pom
+outputs.3.0.length=2479
+outputs.3.0.checksums.sha512=353085ce55a260aeb5e5ab5dc987afb889b2e07a51cbf2c64df6b7dafe4e98137da26ffa8704cadb6a7ff6f091f6ca1877987cfbe7f82f5915af655d46ef525a
+
+outputs.3.1.groupId=com.fasterxml.jackson.datatype
+outputs.3.1.filename=jackson-datatype-jsr353-2.18.13.jar
+outputs.3.1.length=22322
+outputs.3.1.checksums.sha512=7450c32600a371fc12fdbf018fc37aa858f779bf92369c4f7206367aa810ea49e9f130f6a21e44063ac1812b06a71bff64e430cf327ce00dc18cefe55be566dd
+
+outputs.3.2.groupId=com.fasterxml.jackson.datatype
+outputs.3.2.filename=jackson-datatype-jsr353-2.18.13-sources.jar
+outputs.3.2.length=11482
+outputs.3.2.checksums.sha512=e0c17963c5c5aed94474fec4d041fa6063d2506ea290f53daa5f43556b7db05c5d2ebfdc35041e84f8c2e61b8f9b22f330b817220694c0c61a853258740ae723
+# ignored jackson-datatype-jsr353-2.18.13.module
+
+outputs.4.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-jakarta-jsonp
+
+outputs.4.0.groupId=com.fasterxml.jackson.datatype
+outputs.4.0.filename=jackson-datatype-jakarta-jsonp-2.18.13.pom
+outputs.4.0.length=2536
+outputs.4.0.checksums.sha512=6cd2074458de21860b6e5262142c382097e9e284fd875dcd97b5588ce84a0eb16875419b8f1f061554e3e497398268cf44818c2f7419be9efec57e194683412a
+
+outputs.4.1.groupId=com.fasterxml.jackson.datatype
+outputs.4.1.filename=jackson-datatype-jakarta-jsonp-2.18.13.jar
+outputs.4.1.length=22045
+outputs.4.1.checksums.sha512=653b421124eb56c104ed137cc2c6d952edbc5a0e72939f5b201dcb618c6de60194c456c3efd5c71b64bab71ec63bdfb0a6e4ff79a3c53101c88657df217eb4cf
+
+outputs.4.2.groupId=com.fasterxml.jackson.datatype
+outputs.4.2.filename=jackson-datatype-jakarta-jsonp-2.18.13-sources.jar
+outputs.4.2.length=11400
+outputs.4.2.checksums.sha512=94334b1c173800f1af3ceba5cb22fc567dc5bfb3d7dda6d3ddf244377b21103a8d3c701c6d74ffa55667ff5e0bd6bc7b3baaf9dda8c8baa2756096794a6d362b
+# ignored jackson-datatype-jakarta-jsonp-2.18.13.module
+
+outputs.5.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-jakarta-mail
+
+outputs.5.0.groupId=com.fasterxml.jackson.datatype
+outputs.5.0.filename=jackson-datatype-jakarta-mail-2.18.13.pom
+outputs.5.0.length=2147
+outputs.5.0.checksums.sha512=c4e52635319f131caea6466da3c6388f641a89f2c6fb1571a5dcf4537299d868d8133055b0bee14434e6f7ef765b4d9392455dbea294680679e2236ffafb6e56
+
+outputs.5.1.groupId=com.fasterxml.jackson.datatype
+outputs.5.1.filename=jackson-datatype-jakarta-mail-2.18.13.jar
+outputs.5.1.length=9034
+outputs.5.1.checksums.sha512=96932c8ac703a8cb5998ee0b758efe7b60a7095a5e55a291565d7dfa52b46306ca8a06b32d224061827cfa0dc9f1874ea36b767d4f8270acd114c0d9665f4526
+
+outputs.5.2.groupId=com.fasterxml.jackson.datatype
+outputs.5.2.filename=jackson-datatype-jakarta-mail-2.18.13-sources.jar
+outputs.5.2.length=8196
+outputs.5.2.checksums.sha512=c2acc5b8f7a4073936b348c6ce03cf8c7224af41cae24f3f7de9ebac235dc40994604911e6ef8d0b7ed63916b5553fa7f1dc1933693c12e028f18ca00e50c1d3
+# ignored jackson-datatype-jakarta-mail-2.18.13.module
