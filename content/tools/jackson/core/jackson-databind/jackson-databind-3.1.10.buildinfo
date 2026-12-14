@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=jackson-databind
+group-id=tools.jackson.core
+artifact-id=jackson-databind
+version=3.1.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-databind.git
+source.scm.tag=jackson-databind-3.1.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=tools.jackson.core
+outputs.0.filename=jackson-databind-3.1.10.pom
+outputs.0.length=18812
+outputs.0.checksums.sha512=92d4a526a79d70658b089f80adbc152b5f3c40420d38975a522125e49780d19d38f43ebd980f3484b3b92a960552394512cab0fafc47a6155a5a374ba27d8610
+
+outputs.1.groupId=tools.jackson.core
+outputs.1.filename=jackson-databind-3.1.10.jar
+outputs.1.length=1970625
+outputs.1.checksums.sha512=91af85266d69ed23ea0f24a8b8e2cf211b9b5be34c93399d59dbd73d172e302a3fdb660c3395889d78fc924b3cfb7481f7e298d8ccff4f977d725f1f1e7a3780
+
+outputs.2.groupId=tools.jackson.core
+outputs.2.filename=jackson-databind-3.1.10-sources.jar
+outputs.2.length=1377529
+outputs.2.checksums.sha512=6eaca92312e1267c5303e68b769fc0580ee60e8b95d93c3cbc25a2936bacb57bfa99a562a6e0adf982920a73c2fcec3e7f6bfaf682f91c14c66cbe52a3d2f7b1
+
+outputs.3.groupId=tools.jackson.core
+outputs.3.filename=jackson-databind-3.1.10-sbom-cyclonedx.xml
+outputs.3.length=7764
+outputs.3.checksums.sha512=6a98d5c892d0d09bb64115dbd418ee5d8aa215f9faff7477e032e3c8bbdeec2244334bac373dc470c54d15cf992d8cfcbf3a78fcd07173a6fb24a05ef895ceb3
+
+outputs.4.groupId=tools.jackson.core
+outputs.4.filename=jackson-databind-3.1.10-sbom-cyclonedx.json
+outputs.4.length=8650
+outputs.4.checksums.sha512=19c324818aed9f74bc976795e87d92d51d2322d10c795d5996ea21c06d4e57d8d2d4562eeeb394d6539edb0c14d60531afc8a6be6bf2fd23b8341f0ba9943957
+# ignored jackson-databind-3.1.10.module
