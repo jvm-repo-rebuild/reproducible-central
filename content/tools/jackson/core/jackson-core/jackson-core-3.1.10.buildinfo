@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-core
+group-id=tools.jackson.core
+artifact-id=jackson-core
+version=3.1.10
+
+# source information
+source.scm.uri=scm:git:https://github.com/FasterXML/jackson-core.git
+source.scm.tag=jackson-core-3.1.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=tools.jackson.core
+outputs.0.filename=jackson-core-3.1.10.pom
+outputs.0.length=12082
+outputs.0.checksums.sha512=81eeb3aa563ff45d739bdd8dce624b53d784274f4ea959299bef9b25b11c0baa6806fe69c7f8da732d8d931db5ca768a476d0f55dc6fb432587f8661c6fccb98
+
+outputs.1.groupId=tools.jackson.core
+outputs.1.filename=jackson-core-3.1.10.jar
+outputs.1.length=610254
+outputs.1.checksums.sha512=42a506e1c9218627425ea49ffe1ee0e2d39e60dca7903aab35dddb290aaf26dff1dfc464be99bd957de6e34cb642217a8964689ed2baef6037aa822c8af81f6a
+
+outputs.2.groupId=tools.jackson.core
+outputs.2.filename=jackson-core-3.1.10-sbom-cyclonedx.xml
+outputs.2.length=5154
+outputs.2.checksums.sha512=eb81ee863312e46452e10b9305cce236574cff59713ee8c89e2967f98bce43bd521ff2a0282755b22d4758829c0b5392d3b8898165b07673c328f85de61c37a8
+
+outputs.3.groupId=tools.jackson.core
+outputs.3.filename=jackson-core-3.1.10-sbom-cyclonedx.json
+outputs.3.length=5784
+outputs.3.checksums.sha512=96d17e5c2b43fabac8dcbeaca85d093b280f85c8c5b41c4b2a541e412f108c4602d12ab7a5ea604e9dccd96defe60a3e5d20c03667a9cb2ebfac834fb1679dc0
+
+outputs.4.groupId=tools.jackson.core
+outputs.4.filename=jackson-core-3.1.10.module
+outputs.4.length=2402
+outputs.4.checksums.sha512=c04ab1882d5e398ae28e8fcca4398c2170ff3bdcc9564847aad4d0f0d3a3275fc94242c3f16a0808094273b1d4b91267474dc34ff2c7f1ff13ef3212085515c1
+
+outputs.5.groupId=tools.jackson.core
+outputs.5.filename=jackson-core-3.1.10-sources.jar
+outputs.5.length=506773
+outputs.5.checksums.sha512=a0728f5c7dca9bdda366c18ede8a92918e24e7f9a386a2549dba4a549becb00411d0fffca999f3395c2dc3db4416d3f15c8ee04c0b068d14387454c7fb7b589f
