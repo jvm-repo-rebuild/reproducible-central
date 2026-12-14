@@ -17,8 +17,8 @@ Source code: [https://github.com/FasterXML/jackson-dataformats-binary.git](https
 * [tools.jackson.dataformat:jackson-dataformats-binary](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/overview)
 </details>
 
-rebuilding **33 releases** of tools.jackson.dataformat:jackson-dataformats-binary:
-- **33** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **34 releases** of tools.jackson.dataformat:jackson-dataformats-binary:
+- **34** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -30,7 +30,7 @@ rebuilding **33 releases** of tools.jackson.dataformat:jackson-dataformats-binar
 | [3.2.2](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.2.2/pom) | [mvn jdk17](jackson-dataformats-binary-3.2.2.buildspec) | [result](jackson-dataformats-binary-3.2.2.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.2.2.buildcompare) | | 1.2M |
 | [3.2.1](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.2.1/pom) | [mvn jdk17](jackson-dataformats-binary-3.2.1.buildspec) | [result](jackson-dataformats-binary-3.2.1.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.2.1.buildcompare) | | 1.2M |
 | [3.2.0](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.2.0/pom) | [mvn jdk17](jackson-dataformats-binary-3.2.0.buildspec) | [result](jackson-dataformats-binary-3.2.0.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.2.0.buildcompare) | | 1.2M |
-| [3.1.10](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.1.10/pom) | | | |
+| [3.1.10](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.1.10/pom) | [mvn jdk17](jackson-dataformats-binary-3.1.10.buildspec) | [result](jackson-dataformats-binary-3.1.10.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.1.10.buildcompare) | | 1.3M |
 | [3.1.9](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.1.9/pom) | [mvn jdk17](jackson-dataformats-binary-3.1.9.buildspec) | [result](jackson-dataformats-binary-3.1.9.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.1.9.buildcompare) | | 1.3M |
 | [3.1.8](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.1.8/pom) | [mvn jdk17](jackson-dataformats-binary-3.1.8.buildspec) | [result](jackson-dataformats-binary-3.1.8.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.1.8.buildcompare) | | 1.3M |
 | [3.1.7](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-binary/3.1.7/pom) | [mvn jdk17](jackson-dataformats-binary-3.1.7.buildspec) | [result](jackson-dataformats-binary-3.1.7.buildinfo): [26 :white_check_mark: ](jackson-dataformats-binary-3.1.7.buildcompare) | | 1.2M |
