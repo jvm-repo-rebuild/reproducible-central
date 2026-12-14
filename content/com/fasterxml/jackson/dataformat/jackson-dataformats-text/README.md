@@ -16,13 +16,13 @@ Source code: [https://github.com/FasterXML/jackson-dataformats-text.git](https:/
 * [com.fasterxml.jackson.dataformat:jackson-dataformats-text](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/overview)
 </details>
 
-rebuilding **57 releases** of com.fasterxml.jackson.dataformat:jackson-dataformats-text:
-- **48** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **58 releases** of com.fasterxml.jackson.dataformat:jackson-dataformats-text:
+- **49** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 9 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.23.1](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/2.23.1/pom) | | | |
+| [2.23.1](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/2.23.1/pom) | [mvn jdk17](jackson-dataformats-text-2.23.1.buildspec) | [result](jackson-dataformats-text-2.23.1.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-2.23.1.buildcompare) | | 615K |
 | [2.23.0](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/2.23.0/pom) | [mvn jdk8](jackson-dataformats-text-2.23.0.buildspec) | [result](jackson-dataformats-text-2.23.0.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-2.23.0.buildcompare) | | 596K |
 | [2.22.4](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/2.22.4/pom) | [mvn jdk17](jackson-dataformats-text-2.22.4.buildspec) | [result](jackson-dataformats-text-2.22.4.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-2.22.4.buildcompare) | | 605K |
 | [2.22.3](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformats-text/2.22.3/pom) | [mvn jdk8](jackson-dataformats-text-2.22.3.buildspec) | [result](jackson-dataformats-text-2.22.3.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-2.22.3.buildcompare) | | 587K |
