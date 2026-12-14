@@ -7,8 +7,8 @@
 
 Source code: [https://github.com/FasterXML/jackson-databind.git](https://github.com/FasterXML/jackson-databind.git)
 
-rebuilding **65 releases** of com.fasterxml.jackson.core:jackson-databind:
-- **49** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **66 releases** of com.fasterxml.jackson.core:jackson-databind:
+- **50** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 16 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -20,7 +20,7 @@ rebuilding **65 releases** of com.fasterxml.jackson.core:jackson-databind:
 | [2.22.2](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.2/pom) | [mvn jdk8](jackson-databind-2.22.2.buildspec) | [result](jackson-databind-2.22.2.buildinfo): [5 :white_check_mark: ](jackson-databind-2.22.2.buildcompare) | | 2.9M |
 | [2.22.1](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.1/pom) | [mvn jdk8](jackson-databind-2.22.1.buildspec) | [result](jackson-databind-2.22.1.buildinfo): [5 :white_check_mark: ](jackson-databind-2.22.1.buildcompare) | | 2.9M |
 | [2.22.0](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.22.0/pom) | [mvn jdk8](jackson-databind-2.22.0.buildspec) | [result](jackson-databind-2.22.0.buildinfo): [5 :white_check_mark: ](jackson-databind-2.22.0.buildcompare) | | 2.9M |
-| [2.21.10](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.10/pom) | | | |
+| [2.21.10](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.10/pom) | [mvn jdk8](jackson-databind-2.21.10.buildspec) | [result](jackson-databind-2.21.10.buildinfo): [5 :white_check_mark: ](jackson-databind-2.21.10.buildcompare) | | 2.9M |
 | [2.21.9](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.9/pom) | [mvn jdk8](jackson-databind-2.21.9.buildspec) | [result](jackson-databind-2.21.9.buildinfo): [5 :white_check_mark: ](jackson-databind-2.21.9.buildcompare) | | 2.9M |
 | [2.21.8](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.8/pom) | [mvn jdk8](jackson-databind-2.21.8.buildspec) | [result](jackson-databind-2.21.8.buildinfo): [5 :white_check_mark: ](jackson-databind-2.21.8.buildcompare) | | 2.9M |
 | [2.21.7](https://central.sonatype.com/artifact/com.fasterxml.jackson.core/jackson-databind/2.21.7/pom) | [mvn jdk8](jackson-databind-2.21.7.buildspec) | [result](jackson-databind-2.21.7.buildinfo): [5 :white_check_mark: ](jackson-databind-2.21.7.buildcompare) | | 2.9M |
