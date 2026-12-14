@@ -16,8 +16,8 @@ Source code: [https://github.com/FasterXML/jackson-dataformats-text.git](https:/
 * [tools.jackson.dataformat:jackson-dataformats-text](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/overview)
 </details>
 
-rebuilding **33 releases** of tools.jackson.dataformat:jackson-dataformats-text:
-- **33** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **34 releases** of tools.jackson.dataformat:jackson-dataformats-text:
+- **34** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -29,7 +29,7 @@ rebuilding **33 releases** of tools.jackson.dataformat:jackson-dataformats-text:
 | [3.2.2](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.2.2/pom) | [mvn jdk17](jackson-dataformats-text-3.2.2.buildspec) | [result](jackson-dataformats-text-3.2.2.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.2.2.buildcompare) | | 608K |
 | [3.2.1](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.2.1/pom) | [mvn jdk17](jackson-dataformats-text-3.2.1.buildspec) | [result](jackson-dataformats-text-3.2.1.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.2.1.buildcompare) | | 606K |
 | [3.2.0](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.2.0/pom) | [mvn jdk17](jackson-dataformats-text-3.2.0.buildspec) | [result](jackson-dataformats-text-3.2.0.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.2.0.buildcompare) | | 606K |
-| [3.1.10](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.1.10/pom) | | | |
+| [3.1.10](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.1.10/pom) | [mvn jdk17](jackson-dataformats-text-3.1.10.buildspec) | [result](jackson-dataformats-text-3.1.10.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.1.10.buildcompare) | | 602K |
 | [3.1.9](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.1.9/pom) | [mvn jdk17](jackson-dataformats-text-3.1.9.buildspec) | [result](jackson-dataformats-text-3.1.9.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.1.9.buildcompare) | | 597K |
 | [3.1.8](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.1.8/pom) | [mvn jdk17](jackson-dataformats-text-3.1.8.buildspec) | [result](jackson-dataformats-text-3.1.8.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.1.8.buildcompare) | | 597K |
 | [3.1.7](https://central.sonatype.com/artifact/tools.jackson.dataformat/jackson-dataformats-text/3.1.7/pom) | [mvn jdk17](jackson-dataformats-text-3.1.7.buildspec) | [result](jackson-dataformats-text-3.1.7.buildinfo): [21 :white_check_mark: ](jackson-dataformats-text-3.1.7.buildcompare) | | 596K |
