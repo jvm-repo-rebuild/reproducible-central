@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson datatype: Joda
+group-id=com.fasterxml.jackson.datatype
+artifact-id=jackson-datatype-joda
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-datatype-joda.git
+source.scm.tag=jackson-datatype-joda-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.datatype
+outputs.0.filename=jackson-datatype-joda-2.18.13.pom
+outputs.0.length=5351
+outputs.0.checksums.sha512=77a07af18789d70cd845f64fbc24ba9201f69b3fb8dc0eb106eabe41edb51c892c06096207ec049c8c47fade8a2842d1d1f71bf5fcc9347b30982aa0ddf14479
+
+outputs.1.groupId=com.fasterxml.jackson.datatype
+outputs.1.filename=jackson-datatype-joda-2.18.13.jar
+outputs.1.length=81426
+outputs.1.checksums.sha512=ab9a492fcd5bd7ca61d6ae6c6e9c372f587585b554a62c16268bf78369f0741e1bab840aebaa71d7c82b26d964759c1ca59cdb610faa4eb787cd97ff5ac0fa10
+
+outputs.2.groupId=com.fasterxml.jackson.datatype
+outputs.2.filename=jackson-datatype-joda-2.18.13-sources.jar
+outputs.2.length=53284
+outputs.2.checksums.sha512=bf50d56420399ec8d7b4e5bd6137c572167ed1ee3eba56ebdf1133037296c87ab08d8de252941dbb256af801ac260fb8e6dcc77ffaaabf05c1959388fe218575
+# ignored jackson-datatype-joda-2.18.13.module
