@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Gherkin
+group-id=io.cucumber
+artifact-id=gherkin
+version=43.1.1
+
+# source information
+source.scm.uri=scm:git:https://github.com/cucumber/gherkin.git
+source.scm.tag=v43.1.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.1
+java.vendor=Oracle Corporation
+os.name=Linux
+os.version=7.0.0-48-generic
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(io.cucumber:messages:(35.0.0,));e(org.jspecify:jspecify:(1.0.1,))
+
+# output
+
+outputs.0.groupId=io.cucumber
+outputs.0.filename=gherkin-43.1.1.pom
+outputs.0.length=12786
+outputs.0.checksums.sha512=87b54b50f3830dddb394d3dc72e572bf47af124fc15c4a2c3a276d1c347965bd5c77e27fff68146ebd96bb19c7ae2e922216a8576de579e37f41c110eaaa24e4
+
+outputs.1.groupId=io.cucumber
+outputs.1.filename=gherkin-43.1.1.jar
+outputs.1.length=243200
+outputs.1.checksums.sha512=06a45d18bfbc9d0d135b38e1bae628f5666e29c04121829b320f535b97a79a25a54afb554117286c2f91e927bd2cbe890e18358d49c9c623410b8da5b5433c6c
+
+outputs.2.groupId=io.cucumber
+outputs.2.filename=gherkin-43.1.1-sources.jar
+outputs.2.length=71739
+outputs.2.checksums.sha512=fd0f3dab8a0b5afd6100a52a461b9caec19783a77d6df559c294e2f4a6739a3b835aaaabd034f04f46128cbbddc6dc82ae60de347ceff25e63a2fe40e895e75b
