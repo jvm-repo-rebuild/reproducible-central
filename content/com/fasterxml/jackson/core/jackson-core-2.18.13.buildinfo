@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-core
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-core
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-core.git
+source.scm.tag=jackson-core-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-core-2.18.13.pom
+outputs.0.length=9577
+outputs.0.checksums.sha512=23a5456673c2d1184c3161ff859f78cd0f8f96e1ab7e9f86960425e2c76c078f2818fc067d8e82a5ec83f64d1b75cde2b581ccd55ed9e1af0d818636083f67da
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-core-2.18.13.jar
+outputs.1.length=590011
+outputs.1.checksums.sha512=92e98175acc08f6788377b3370485bda384677c9bac7a78fc9a46c6a9722a731ba670029719159766a7bc5382ea2d70af64e802a89a313a59a99881b752d3746
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-core-2.18.13.module
+outputs.2.length=2501
+outputs.2.checksums.sha512=27a7afe9ea13498f158de8bc0f0b3e64b8fa74fc1657bb4cefc9bd0dcdf8e981d2b921846e325dda27b7e0077a85bb19d579693db111573f8072593675e417b3
+
+outputs.3.groupId=com.fasterxml.jackson.core
+outputs.3.filename=jackson-core-2.18.13-sources.jar
+outputs.3.length=501573
+outputs.3.checksums.sha512=72e3d1c49622a5fd525d2efa862bb8a054fff29e805510ee44279978e250ea226752e9de3aa83948815d128bc0aa320cdecfb8cfdd90545f0fa82323855c8c96
