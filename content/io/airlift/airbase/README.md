@@ -15,13 +15,13 @@ Source code: [https://github.com/airlift/airbase.git](https://github.com/airlift
 * [io.airlift:airbase-root](https://central.sonatype.com/artifact/io.airlift/airbase-root/overview)
 </details>
 
-rebuilding **277 releases** of io.airlift:airbase:
-- **270** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **278 releases** of io.airlift:airbase:
+- **271** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 7 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [432](https://central.sonatype.com/artifact/io.airlift/airbase/432/pom) | | | |
+| [432](https://central.sonatype.com/artifact/io.airlift/airbase/432/pom) | [mvn jdk25](airbase-432.buildspec) | [result](airbase-432.buildinfo): [6 :white_check_mark: ](airbase-432.buildcompare) | | 112K |
 | [431](https://central.sonatype.com/artifact/io.airlift/airbase/431/pom) | [mvn jdk25](airbase-431.buildspec) | [result](airbase-431.buildinfo): [6 :white_check_mark: ](airbase-431.buildcompare) | | 112K |
 | [430](https://central.sonatype.com/artifact/io.airlift/airbase/430/pom) | [mvn jdk25](airbase-430.buildspec) | [result](airbase-430.buildinfo): [6 :white_check_mark: ](airbase-430.buildcompare) | | 112K |
 | [429](https://central.sonatype.com/artifact/io.airlift/airbase/429/pom) | [mvn jdk25](airbase-429.buildspec) | [result](airbase-429.buildinfo): [6 :white_check_mark: ](airbase-429.buildcompare) | | 112K |
