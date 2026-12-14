@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=jackson-databind
+group-id=tools.jackson.core
+artifact-id=jackson-databind
+version=3.3.1
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-databind.git
+source.scm.tag=jackson-databind-3.3.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=tools.jackson.core
+outputs.0.filename=jackson-databind-3.3.1.pom
+outputs.0.length=20125
+outputs.0.checksums.sha512=25b747bf1587bba04b0b0a064f689748245f5c61accf1d4ff1998fbff9ecab7c580436681a0a69ac7046d19b3055d6fb6a90c927d1d8511e54dc641e1bd9c5ca
+
+outputs.1.groupId=tools.jackson.core
+outputs.1.filename=jackson-databind-3.3.1.jar
+outputs.1.length=2034576
+outputs.1.checksums.sha512=145b9e419c5e7a6607580b2c507763c67a109b65b46538ccd10d846070d8f4ebf9bea2ef1b1814211d4e9b88669a65fd5820d6f421675bff37acc72d3e7963fe
+
+outputs.2.groupId=tools.jackson.core
+outputs.2.filename=jackson-databind-3.3.1-sources.jar
+outputs.2.length=1454091
+outputs.2.checksums.sha512=1e26d378e7bb0e79b1d0a1a18514ae6c0180e18133c28fd1e7ddabbc992426c5633473563f9f084b081852d70b0d8f7e71905f5d6eb31950bfa09eccbee71f67
+
+outputs.3.groupId=tools.jackson.core
+outputs.3.filename=jackson-databind-3.3.1-sbom-cyclonedx.xml
+outputs.3.length=7755
+outputs.3.checksums.sha512=1386edbb2872a14b0459401b1719ad96353eb8e7a6bc961c95390fdfa20e75a6ee4d805ebe89c111cf118f4a1c886b3e6129cb11690352c8244fe9083b063a2f
+
+outputs.4.groupId=tools.jackson.core
+outputs.4.filename=jackson-databind-3.3.1-sbom-cyclonedx.json
+outputs.4.length=8641
+outputs.4.checksums.sha512=f6cb50dbd9cadaa27cdc46403c02a7be276ce2292d2df0656c369688051753e66cb63ea41ec13ca8fe089996e63f8d932dcfa88410fad8ca3761bd20bdc64836
+# ignored jackson-databind-3.3.1.module
