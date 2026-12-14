@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-core
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-core
+version=2.23.1
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-core.git
+source.scm.tag=jackson-core-2.23.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-core-2.23.1.pom
+outputs.0.length=9704
+outputs.0.checksums.sha512=063b0301b394e4afde3a7c7c7036c95a6d743ca04078d11282d0f2dcb97adcac1b2360032ae454008f6b059ccb5ff16595b47d9ea720fae11a6eb66a3b443aea
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-core-2.23.1.jar
+outputs.1.length=603591
+outputs.1.checksums.sha512=3a5e8d260e427cd10f3742a7c895aa7597d0dcffbed796b81a1e8f0638e537cfc93cf9d904793bee094c85180b6724b58f02566af664719ea5965f6cff9cc0b1
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-core-2.23.1-sbom-cyclonedx.xml
+outputs.2.length=4377
+outputs.2.checksums.sha512=f568e15cafebc5712a9db9c30a419956935cf3e24c6a35037024b13a4dede2cd18508ae339837e418410ee33cb323dd2d1bbe05b1121bb6bdfc15664bd5df8f8
+
+outputs.3.groupId=com.fasterxml.jackson.core
+outputs.3.filename=jackson-core-2.23.1-sbom-cyclonedx.json
+outputs.3.length=4737
+outputs.3.checksums.sha512=e6072b41d67e5678c35ac88d5be4cbf30f814079358bb3f1809905f3fac91a964fdd1a307c4905f615bdebfc14b4939ab402e63f40b6e424aa8884e584dc1b1c
+
+outputs.4.groupId=com.fasterxml.jackson.core
+outputs.4.filename=jackson-core-2.23.1.module
+outputs.4.length=2426
+outputs.4.checksums.sha512=ccd027d7b39ecd543778dba283bf20c3be2af8246fc2f08bc164dee215ccc049782ef00bd77579826448de7507ee9f9dfd17ba847d9b4f1b48cc45d39ed42945
+
+outputs.5.groupId=com.fasterxml.jackson.core
+outputs.5.filename=jackson-core-2.23.1-sources.jar
+outputs.5.length=516526
+outputs.5.checksums.sha512=d57e292bad25aaec050419be29da0052e0803f4a6cbd6cb356a0b694330953e7b5745837d97294b4dc1c7687885e1fd3b3e7a83a4e2e2b354887dafbd1b09678
