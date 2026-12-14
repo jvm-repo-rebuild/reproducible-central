@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-dataformat-XML
+group-id=com.fasterxml.jackson.dataformat
+artifact-id=jackson-dataformat-xml
+version=2.21.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-dataformat-xml.git
+source.scm.tag=jackson-dataformat-xml-2.21.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.dataformat
+outputs.0.filename=jackson-dataformat-xml-2.21.10.pom
+outputs.0.length=10834
+outputs.0.checksums.sha512=7df78320a0d5fe9a82647471c6c8b2a3f74308c23178b3e68a55ce7876d45bb6b0b01b351aa29a90eecca5a94781525fe362bef85dbdd9eb8e11c81f8b833c4e
+
+outputs.1.groupId=com.fasterxml.jackson.dataformat
+outputs.1.filename=jackson-dataformat-xml-2.21.10.jar
+outputs.1.length=136121
+outputs.1.checksums.sha512=0d089c0ce2a3c94fa64628de7cfe6455a08b76a3d4ff7fd41de498c2bab172ef5a03fd3433115f452f424a3acf1dfe5c1f71d0e8c280ff216e89bd8e734a9b2a
+
+outputs.2.groupId=com.fasterxml.jackson.dataformat
+outputs.2.filename=jackson-dataformat-xml-2.21.10-sources.jar
+outputs.2.length=104762
+outputs.2.checksums.sha512=fefa60307b69d2229bbc1188c38570628b170f54b4456796a9a0b266a2e238ccbfafc37c3c019706e951a2a6febf1989eccb112040be15a42d8ba88cd306b871
+
+outputs.3.groupId=com.fasterxml.jackson.dataformat
+outputs.3.filename=jackson-dataformat-xml-2.21.10-sbom-cyclonedx.xml
+outputs.3.length=12869
+outputs.3.checksums.sha512=9f4e4662e458a43d00c76bf560d5bf3696fff23b1646f98399383abbd99b3dd0cc4dfb76bf69f7da902be9b8b15a75e4d4a77b036344410f74acf3ebc7a5b15b
+
+outputs.4.groupId=com.fasterxml.jackson.dataformat
+outputs.4.filename=jackson-dataformat-xml-2.21.10-sbom-cyclonedx.json
+outputs.4.length=13776
+outputs.4.checksums.sha512=8fc8236d029c06e836ddc44cacb39089ecd1b33a08e1829f0158e4df70a8b30ec187f84921c6ab1bb123a90d4b7808ed1abf0de8ab21a438e981ef9427dea539
+# ignored jackson-dataformat-xml-2.21.10.module
