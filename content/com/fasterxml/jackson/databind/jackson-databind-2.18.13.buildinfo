@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=jackson-databind
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-databind
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-databind.git
+source.scm.tag=jackson-databind-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-databind-2.18.13.pom
+outputs.0.length=21455
+outputs.0.checksums.sha512=bb1a6f17f29f26240ca91945026b38c39b8ad7cc5ee29827e833eeaf4b423692b96789c5bbcf54a9e2600f9f3b639d002b4687e67bd3d5dab81b7476fe4e8156
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-databind-2.18.13.jar
+outputs.1.length=1672922
+outputs.1.checksums.sha512=186d0cecb524fec2b2dec114ac0d27b41ded82a2ae162c7e3137c2acf5226f1830c73b831eb934bd81dc9d4b582c3f8664abdee6288677d8a8c6627108da011e
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-databind-2.18.13-sources.jar
+outputs.2.length=1249968
+outputs.2.checksums.sha512=2103ef814c8521a9efa1e426d5f55b0a038292e4838f649ad95ab03298d047625925f951a5d25c2989f6075e533d85852faaf80c8f054c83c0a0c39bccf627c1
+# ignored jackson-databind-2.18.13.module
