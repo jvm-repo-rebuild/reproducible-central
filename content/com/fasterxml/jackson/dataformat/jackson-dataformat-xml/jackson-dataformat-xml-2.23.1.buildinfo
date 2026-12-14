@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-dataformat-XML
+group-id=com.fasterxml.jackson.dataformat
+artifact-id=jackson-dataformat-xml
+version=2.23.1
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-dataformat-xml.git
+source.scm.tag=jackson-dataformat-xml-2.23.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.dataformat
+outputs.0.filename=jackson-dataformat-xml-2.23.1.pom
+outputs.0.length=10831
+outputs.0.checksums.sha512=c98b84c76f5584c442d14c93de31440ba119b0c2c4581083bd720d4c6b2fe422b45c9c355232f1b1d22bd04f93900d1c0192741c99bf523cab2ce0a5c0b9e725
+
+outputs.1.groupId=com.fasterxml.jackson.dataformat
+outputs.1.filename=jackson-dataformat-xml-2.23.1.jar
+outputs.1.length=137963
+outputs.1.checksums.sha512=f0bf7973a037242eb16bb1a880e334adb1a4de12d0674de5953c18cb041bd9c9a8e22f0766d21b9dbffc0b6a19606d39a2abda260191cdd3894d4e2dea6480fc
+
+outputs.2.groupId=com.fasterxml.jackson.dataformat
+outputs.2.filename=jackson-dataformat-xml-2.23.1-sbom-cyclonedx.xml
+outputs.2.length=15244
+outputs.2.checksums.sha512=e6b3410ac952795e407fdfc6d0a4b2ec4b16262e92620f043ddf8c43143e4204cc9d66a6d6a02c84f07d6dc058fbcac7caa5afe065f7f8b644ee2547798082dd
+
+outputs.3.groupId=com.fasterxml.jackson.dataformat
+outputs.3.filename=jackson-dataformat-xml-2.23.1-sbom-cyclonedx.json
+outputs.3.length=16889
+outputs.3.checksums.sha512=874186b9cb27c1bb76a71307df372ecb081e7037624b013dba1a3b584f74e595f8c066e0daf7369944328e369e4e0f2546907a56cb8561733ea601f2b6d5fd74
+# ignored jackson-dataformat-xml-2.23.1.module
+
+outputs.4.groupId=com.fasterxml.jackson.dataformat
+outputs.4.filename=jackson-dataformat-xml-2.23.1-sources.jar
+outputs.4.length=106215
+outputs.4.checksums.sha512=c6a7e359d9cb5cb5a89a89eda89815a1ee3f3f3f718e23e9a0c77e46c04024dc28f2836832c5f4c1f6169d137963608480e7b0e1469a5ec7a6b5118543e5a8bc
