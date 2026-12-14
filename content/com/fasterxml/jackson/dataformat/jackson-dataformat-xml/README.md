@@ -7,8 +7,8 @@
 
 Source code: [https://github.com/FasterXML/jackson-dataformat-xml.git](https://github.com/FasterXML/jackson-dataformat-xml.git)
 
-rebuilding **59 releases** of com.fasterxml.jackson.dataformat:jackson-dataformat-xml:
-- **50** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **60 releases** of com.fasterxml.jackson.dataformat:jackson-dataformat-xml:
+- **51** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 9 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -41,7 +41,7 @@ rebuilding **59 releases** of com.fasterxml.jackson.dataformat:jackson-dataforma
 | [2.19.1](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.19.1/pom) | [mvn jdk8](jackson-dataformat-xml-2.19.1.buildspec) | [result](jackson-dataformat-xml-2.19.1.buildinfo): [4 :white_check_mark: ](jackson-dataformat-xml-2.19.1.buildcompare) | | 242K |
 | [2.19.0](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.19.0/pom) | [mvn jdk8](jackson-dataformat-xml-2.19.0.buildspec) | [result](jackson-dataformat-xml-2.19.0.buildinfo): [4 :white_check_mark: ](jackson-dataformat-xml-2.19.0.buildcompare) | | 242K |
 | [2.19.0-rc2](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.19.0-rc2/pom) | [mvn jdk8](jackson-dataformat-xml-2.19.0-rc2.buildspec) | [result](jackson-dataformat-xml-2.19.0-rc2.buildinfo): [4 :white_check_mark: ](jackson-dataformat-xml-2.19.0-rc2.buildcompare) | | 241K |
-| [2.18.13](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.18.13/pom) | | | |
+| [2.18.13](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.18.13/pom) | [mvn jdk8](jackson-dataformat-xml-2.18.13.buildspec) | [result](jackson-dataformat-xml-2.18.13.buildinfo): [3 :white_check_mark: ](jackson-dataformat-xml-2.18.13.buildcompare) | | 240K |
 | [2.18.12](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.18.12/pom) | [mvn jdk8](jackson-dataformat-xml-2.18.12.buildspec) | [result](jackson-dataformat-xml-2.18.12.buildinfo): [3 :white_check_mark: ](jackson-dataformat-xml-2.18.12.buildcompare) | | 240K |
 | [2.18.11](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.18.11/pom) | [mvn jdk8](jackson-dataformat-xml-2.18.11.buildspec) | [result](jackson-dataformat-xml-2.18.11.buildinfo): [3 :white_check_mark: ](jackson-dataformat-xml-2.18.11.buildcompare) | | 240K |
 | [2.18.10](https://central.sonatype.com/artifact/com.fasterxml.jackson.dataformat/jackson-dataformat-xml/2.18.10/pom) | [mvn jdk17](jackson-dataformat-xml-2.18.10.buildspec) | [result](jackson-dataformat-xml-2.18.10.buildinfo): [3 :white_check_mark: ](jackson-dataformat-xml-2.18.10.buildcompare) | | 243K |
