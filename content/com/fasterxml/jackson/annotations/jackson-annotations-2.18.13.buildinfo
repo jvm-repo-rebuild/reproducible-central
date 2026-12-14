@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-annotations
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-annotations
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-annotations.git
+source.scm.tag=jackson-annotations-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-annotations-2.18.13.pom
+outputs.0.length=6806
+outputs.0.checksums.sha512=cbcc0e503260f568d23ac461a102a6a48199bbf6c916a216c5e48233cbffc2b97c8ea1af71c1f8097189f0a16ffc52d2df228bcdef71eacadd24c36949bf2181
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-annotations-2.18.13.jar
+outputs.1.length=78413
+outputs.1.checksums.sha512=fafc7d4ff16610ce1089fee245139ea04de1616e40a088a7c03ad835fc1911c2b93d6b221e5856a22f7ccaeef73e1e773c3dc36466738b988680187ca0f6755b
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-annotations-2.18.13.module
+outputs.2.length=2530
+outputs.2.checksums.sha512=bcdd8a4879fdcd528214b1dcebd5878fdf65360257d603625786726e3e1d902a9f48dedf8ac1bdf3755665c435781536b67849db85820b89dfc8d1b5368d4aaa
+
+outputs.3.groupId=com.fasterxml.jackson.core
+outputs.3.filename=jackson-annotations-2.18.13-sources.jar
+outputs.3.length=84120
+outputs.3.checksums.sha512=24cea6160c05bad5ba4475c1e14fd00f8425f8d6337730c1811a3b14b8961a9e849111e82638bfa1b0c30660f58af3cebd95dcfdce8dfdb5332adac9918384d0
