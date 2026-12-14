@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson datatype: Joda
+group-id=tools.jackson.datatype
+artifact-id=jackson-datatype-joda
+version=3.1.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-datatype-joda.git
+source.scm.tag=jackson-datatype-joda-3.1.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=tools.jackson.datatype
+outputs.0.filename=jackson-datatype-joda-3.1.10.pom
+outputs.0.length=5114
+outputs.0.checksums.sha512=751c3dde96102ae856eeeb301e588e134c976c02137be235c7d2558d622779f5b04f6a9bf70f436fd9d02fc362f562f274c398a3e22d98e76706aed225188fe6
+
+outputs.1.groupId=tools.jackson.datatype
+outputs.1.filename=jackson-datatype-joda-3.1.10.jar
+outputs.1.length=79832
+outputs.1.checksums.sha512=c6e6530d4b0e55534a307c009898cf447f9961f8852885f5695067dc7e737b1f8282431bf5dc5663c470dc562856cd03597bd76f15c13f478791c3863ff3c986
+
+outputs.2.groupId=tools.jackson.datatype
+outputs.2.filename=jackson-datatype-joda-3.1.10-sources.jar
+outputs.2.length=49320
+outputs.2.checksums.sha512=a90dc6f8fa0195f9e5eaee8b5846b1ad9b199e8928e777fc55bb9dff595a47502b57337c144532c8068bc71ecce1e6318c12126a0407060a8d7f5825652005d7
+
+outputs.3.groupId=tools.jackson.datatype
+outputs.3.filename=jackson-datatype-joda-3.1.10-sbom-cyclonedx.xml
+outputs.3.length=12671
+outputs.3.checksums.sha512=d3124b18d7a161598ae015f9a76c85e082af056a7f5c76fe3cb4242492e2b435953b72e0bb7368cc1791d42499aa6354246b8473eca55b0e6f9b8757849699b0
+
+outputs.4.groupId=tools.jackson.datatype
+outputs.4.filename=jackson-datatype-joda-3.1.10-sbom-cyclonedx.json
+outputs.4.length=14061
+outputs.4.checksums.sha512=ff30b099a466edb4959678312764f6910024d6f9beb5943dbcf497ca0278f911cbf610e5d2264baad57baaf498b559f4a2a33fb72ff16e426a680f15f4192243
+# ignored jackson-datatype-joda-3.1.10.module
