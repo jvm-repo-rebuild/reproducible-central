@@ -1,0 +1,107 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson datatypes: collections
+group-id=com.fasterxml.jackson.datatype
+artifact-id=jackson-datatypes-collections
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-datatypes-collections.git
+source.scm.tag=jackson-datatypes-collections-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=jackson-datatype-eclipse-collections
+
+# aggregated output
+
+outputs.0.coordinates=com.fasterxml.jackson.datatype:jackson-datatypes-collections
+
+outputs.0.0.groupId=com.fasterxml.jackson.datatype
+outputs.0.0.filename=jackson-datatypes-collections-2.18.13.pom
+outputs.0.0.length=3712
+outputs.0.0.checksums.sha512=e2bb8bedcbbcca0a74f76a18a43ce4f03fe7d256c0004eb66f70048c4c1ab0dda2956cec224e4b769a7961fcfd99819684e7920f25e8994387d4a677298b5884
+
+outputs.1.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-guava
+
+outputs.1.0.groupId=com.fasterxml.jackson.datatype
+outputs.1.0.filename=jackson-datatype-guava-2.18.13.pom
+outputs.1.0.length=3394
+outputs.1.0.checksums.sha512=8da4dd5399db8e6643a6badbc27a2bd2a56b2dd242a4828fe38d8eb592f541fe8efde16f7a7cbc1151ba5affdc72622d55e96cf39a69e5627e3a27298a149e0c
+
+outputs.1.1.groupId=com.fasterxml.jackson.datatype
+outputs.1.1.filename=jackson-datatype-guava-2.18.13.jar
+outputs.1.1.length=104217
+outputs.1.1.checksums.sha512=02871b601e4ae5092c87d171e939c69832e6f5c7b314f550a1cf7550d5af67f681024d67256744a03407e70b2cdac9a5701d366bca39154a504b13acc8066aff
+
+outputs.1.2.groupId=com.fasterxml.jackson.datatype
+outputs.1.2.filename=jackson-datatype-guava-2.18.13-sources.jar
+outputs.1.2.length=65586
+outputs.1.2.checksums.sha512=5e6718e162bf53024ef8bf1860ac0768a7fa4b6e1ba25deea1e3516a28ab72bf8ad046d70c277fac749afd6dc9c5e84bd07f82ce273e08915e8e9c0673ca3e82
+# ignored jackson-datatype-guava-2.18.13.module
+
+outputs.2.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-hppc
+
+outputs.2.0.groupId=com.fasterxml.jackson.datatype
+outputs.2.0.filename=jackson-datatype-hppc-2.18.13.pom
+outputs.2.0.length=2336
+outputs.2.0.checksums.sha512=0fa6d53dec232e12ce3b20c11979f4ea1f110b1d51f872abddc2a972451246592a5d82d3b67a0f9c6825bb4ca58600b20241bc36ef9b3554fbcccb4bbfc6776f
+
+outputs.2.1.groupId=com.fasterxml.jackson.datatype
+outputs.2.1.filename=jackson-datatype-hppc-2.18.13.jar
+outputs.2.1.length=44970
+outputs.2.1.checksums.sha512=fb4e53fbdb3d257a625936f1788e11033e8e173794012e59adac74fcb1cfd9761ac3525ef82e7facb7c736c89d7f0034db898fb40a202a6e0444c241b79de3ba
+
+outputs.2.2.groupId=com.fasterxml.jackson.datatype
+outputs.2.2.filename=jackson-datatype-hppc-2.18.13-sources.jar
+outputs.2.2.length=17428
+outputs.2.2.checksums.sha512=16817d3610483abb34294d94ebf7f2e8ab3ba67652dd53941a844615d4dc89895dc500d548b1677f6f6742c310b9971750e0bfef90b472cc60ad6f7b3fbb3487
+# ignored jackson-datatype-hppc-2.18.13.module
+
+outputs.3.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-pcollections
+
+outputs.3.0.groupId=com.fasterxml.jackson.datatype
+outputs.3.0.filename=jackson-datatype-pcollections-2.18.13.pom
+outputs.3.0.length=2365
+outputs.3.0.checksums.sha512=1a77121e68cfa0ccb761884e131a061b9075329232131dbc792403e7a4552ac643738acef2e9619933891db0e53fb7d1366b6322937c03b3522ddfac4239155a
+
+outputs.3.1.groupId=com.fasterxml.jackson.datatype
+outputs.3.1.filename=jackson-datatype-pcollections-2.18.13.jar
+outputs.3.1.length=19215
+outputs.3.1.checksums.sha512=1a39fef11d4e4e4a74852fd73dc6d6680d6e12124ecb4d7187f12a4edbcafe5430dc11feb1c6f8c7db585e27ecbfab212a19f524066656c120a81a57f01a7434
+
+outputs.3.2.groupId=com.fasterxml.jackson.datatype
+outputs.3.2.filename=jackson-datatype-pcollections-2.18.13-sources.jar
+outputs.3.2.length=14079
+outputs.3.2.checksums.sha512=dccd3ec2ab62bd0b71d415d218fa4adc370ab377375b1841c58ea8d7a54d5671646a57657c2c8352a530f4213ec5487f81c1d8f876dca4a2b7f886773c204b2e
+# ignored jackson-datatype-pcollections-2.18.13.module
+
+outputs.4.coordinates=com.fasterxml.jackson.datatype:jackson-datatype-eclipse-collections
+
+outputs.4.0.groupId=com.fasterxml.jackson.datatype
+outputs.4.0.filename=jackson-datatype-eclipse-collections-2.18.13.pom
+outputs.4.0.length=2819
+outputs.4.0.checksums.sha512=5b66753ee48d395407ad08e080af32569b12c758ea78490a6b5eb2f56aad5aa4603ede9f7fdea6425807d42a9724e76c93203ad710fe3736d97284a7e589c34b
+
+outputs.4.1.groupId=com.fasterxml.jackson.datatype
+outputs.4.1.filename=jackson-datatype-eclipse-collections-2.18.13.jar
+outputs.4.1.length=419693
+outputs.4.1.checksums.sha512=4dc3014c80305bf98f638570510e085e011c8e50e4c7f756b5493013e2ed0c968327a3fa35b2722a08df4a9a30fdaec41c2dbc1fb2cf7a30f98ab936fa74d04d
+
+outputs.4.2.groupId=com.fasterxml.jackson.datatype
+outputs.4.2.filename=jackson-datatype-eclipse-collections-2.18.13-sources.jar
+outputs.4.2.length=61061
+outputs.4.2.checksums.sha512=0b0ae2600ccc89bf054466029ab1d982e3d3fd237ebbfcdb2efd21b26e9aa4225bb3d9a6304358d578825f693081663295824ba65a4870fc356d22b5655c04d2
+# ignored jackson-datatype-eclipse-collections-2.18.13.module
