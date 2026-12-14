@@ -1,0 +1,107 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson dataformats: Text
+group-id=com.fasterxml.jackson.dataformat
+artifact-id=jackson-dataformats-text
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-dataformats-text.git
+source.scm.tag=jackson-dataformats-text-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=jackson-dataformat-toml
+
+# aggregated output
+
+outputs.0.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformats-text
+
+outputs.0.0.groupId=com.fasterxml.jackson.dataformat
+outputs.0.0.filename=jackson-dataformats-text-2.18.13.pom
+outputs.0.0.length=3720
+outputs.0.0.checksums.sha512=6fced58383f356437f7f822f382cfebb162ba3f7aff5e195c4d0d5a83cc228502c2e5034a9f9fb4810881ea599e6696005b7664efa5fdc5a7f5317c2c7909bec
+
+outputs.1.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-csv
+
+outputs.1.0.groupId=com.fasterxml.jackson.dataformat
+outputs.1.0.filename=jackson-dataformat-csv-2.18.13.pom
+outputs.1.0.length=2956
+outputs.1.0.checksums.sha512=8da90a06576b56619a5bff6f46f6ee4160df6e4c13c3d9ad04cb9fdf3c54848a75a672f06f3f7b7b5112dee2db8ae0a65f6b315b52d0b1553b3632535170eebb
+
+outputs.1.1.groupId=com.fasterxml.jackson.dataformat
+outputs.1.1.filename=jackson-dataformat-csv-2.18.13.jar
+outputs.1.1.length=106898
+outputs.1.1.checksums.sha512=353105fc0a2f4a19901698f21a3d8e52540e84d65839f795b64858081cfddbc7d331dfda136ff6b36df31483bad8727a22ec7f503f5e82138be72868e98c8385
+
+outputs.1.2.groupId=com.fasterxml.jackson.dataformat
+outputs.1.2.filename=jackson-dataformat-csv-2.18.13-sources.jar
+outputs.1.2.length=86218
+outputs.1.2.checksums.sha512=bd5c2e893e218fc00a4095d4132161a0174b520b77178b6da68a8cc1fc6cc58e85f377916ed258397b5b89897dad04b7bd665e3609eca1f1416af109812541be
+# ignored jackson-dataformat-csv-2.18.13.module
+
+outputs.2.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-properties
+
+outputs.2.0.groupId=com.fasterxml.jackson.dataformat
+outputs.2.0.filename=jackson-dataformat-properties-2.18.13.pom
+outputs.2.0.length=2722
+outputs.2.0.checksums.sha512=9d4e2a06bc0c31365bd78df068b24daf74c90910b5400b12f72a89007c6e85df1957e1a37ce8c4958447e97fa2ba312e1f0f67980d0d2d6d9f79386954120c73
+
+outputs.2.1.groupId=com.fasterxml.jackson.dataformat
+outputs.2.1.filename=jackson-dataformat-properties-2.18.13.jar
+outputs.2.1.length=57101
+outputs.2.1.checksums.sha512=90c97a60896b2445378b7ff4380f5089c900c7a90c36b5d529e5f1cda38bd7dcca35ba754863683a8eaf8e8cd5c628a9481371742b0298a1853bcf7b470969e5
+
+outputs.2.2.groupId=com.fasterxml.jackson.dataformat
+outputs.2.2.filename=jackson-dataformat-properties-2.18.13-sources.jar
+outputs.2.2.length=41337
+outputs.2.2.checksums.sha512=d306ae087e29b7131dcd3fba6751eabed34a2fbb47d4af921c2a26c09262deb193261c335316e7fd30f4cff6b3da83e19e154d9ac3a977a2b28e0ed3567ead10
+# ignored jackson-dataformat-properties-2.18.13.module
+
+outputs.3.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-yaml
+
+outputs.3.0.groupId=com.fasterxml.jackson.dataformat
+outputs.3.0.filename=jackson-dataformat-yaml-2.18.13.pom
+outputs.3.0.length=2632
+outputs.3.0.checksums.sha512=991d02dc426865ab77e2f81bad42a03e503bbb6399b5070c92b636a58b76d285d706a492742289cad874af37628b5217f1c225ebef0857c78a906f8b64163c95
+
+outputs.3.1.groupId=com.fasterxml.jackson.dataformat
+outputs.3.1.filename=jackson-dataformat-yaml-2.18.13.jar
+outputs.3.1.length=57151
+outputs.3.1.checksums.sha512=44760978ec5426a798e596cc3ccb97a3addf539660375d07c04c5ca2d749636136293396c348a5af4e7bd113ee9075ff15bbb14ff6501e608ff0170b064b1013
+
+outputs.3.2.groupId=com.fasterxml.jackson.dataformat
+outputs.3.2.filename=jackson-dataformat-yaml-2.18.13-sources.jar
+outputs.3.2.length=47455
+outputs.3.2.checksums.sha512=57acdb3fce126d7c671d447b812f3b8f6c4b84a10e5eacf288231464c583cb296f3fed6ba69610eca3fa3add5f19601295bdfb904303adb99d922579aac97bc0
+# ignored jackson-dataformat-yaml-2.18.13.module
+
+outputs.4.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-toml
+
+outputs.4.0.groupId=com.fasterxml.jackson.dataformat
+outputs.4.0.filename=jackson-dataformat-toml-2.18.13.pom
+outputs.4.0.length=3484
+outputs.4.0.checksums.sha512=8c69f548a1f9b09755daca44b26d89957053185d4a7340e03b084ac71ef5bf5bc365c47fd9c0e5180defa7a684a06613b3276aced2bbc0d0b6b556f5d05882b5
+
+outputs.4.1.groupId=com.fasterxml.jackson.dataformat
+outputs.4.1.filename=jackson-dataformat-toml-2.18.13.jar
+outputs.4.1.length=56368
+outputs.4.1.checksums.sha512=0693283e08c8bdafef405d0c75aac1b2b11bb8a7f96656ff4ae2088f7a92a2ac46bf9deaab571b299e0e4c8a5b8a7b0dd3761b6947d8f939ccf74f1da9076257
+
+outputs.4.2.groupId=com.fasterxml.jackson.dataformat
+outputs.4.2.filename=jackson-dataformat-toml-2.18.13-sources.jar
+outputs.4.2.length=39920
+outputs.4.2.checksums.sha512=0532618cf974fae5b1f7309644f32569af3ca7c0303153509a9dff28e434dc14aaba4d1043f6c65b0f05c14e7457ab1b03d4bd7940f40642397e6f9c521cf8ae
+# ignored jackson-dataformat-toml-2.18.13.module
