@@ -23,6 +23,7 @@ rebuilding **4 releases** of com.ongres.scram:scram-aggregator:
 | -- | --------- | ------ | ------ | -- |
 | [3.4](https://central.sonatype.com/artifact/com.ongres.scram/scram-aggregator/3.4/pom) | [mvn jdk25](scram-aggregator-3.4.buildspec) | [result](scram-aggregator-3.4.buildinfo): [8 :white_check_mark: ](scram-aggregator-3.4.buildcompare) | | 163K |
 | [3.3](https://central.sonatype.com/artifact/com.ongres.scram/scram-aggregator/3.3/pom) | [mvn jdk25](scram-aggregator-3.3.buildspec) | [result](scram-aggregator-3.3.buildinfo): [8 :white_check_mark: ](scram-aggregator-3.3.buildcompare) | | 160K |
+| [3.2.1](https://central.sonatype.com/artifact/com.ongres.scram/scram-aggregator/3.2.1/pom) | | | |
 | [3.2](https://central.sonatype.com/artifact/com.ongres.scram/scram-aggregator/3.2/pom) | [mvn jdk21](scram-aggregator-3.2.buildspec) | [result](scram-aggregator-3.2.buildinfo): [8 :white_check_mark: ](scram-aggregator-3.2.buildcompare) | | 149K |
 | [3.1](https://central.sonatype.com/artifact/com.ongres.scram/scram-aggregator/3.1/pom) | [mvn jdk21](scram-aggregator-3.1.buildspec) | [result](scram-aggregator-3.1.buildinfo): [16 :white_check_mark: ](scram-aggregator-3.1.buildcompare) | | 212K |
 

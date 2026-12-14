@@ -42,6 +42,7 @@ rebuilding **25 releases** of org.apache.maven.surefire:surefire:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.7.0](https://central.sonatype.com/artifact/org.apache.maven.surefire/surefire/3.7.0/pom) | | | |
 | [3.6.1](https://central.sonatype.com/artifact/org.apache.maven.surefire/surefire/3.6.1/pom) | [mvn jdk25](surefire-3.6.1.buildspec) | [result](surefire-3.6.1.buildinfo): [78 :white_check_mark: ](surefire-3.6.1.buildcompare) | | 14M |
 | [3.6.0](https://central.sonatype.com/artifact/org.apache.maven.surefire/surefire/3.6.0/pom) | [mvn jdk21](surefire-3.6.0.buildspec) | [result](surefire-3.6.0.buildinfo): [78 :white_check_mark: ](surefire-3.6.0.buildcompare) | | 14M |
 | [3.6.0-M1](https://central.sonatype.com/artifact/org.apache.maven.surefire/surefire/3.6.0-M1/pom) | [mvn jdk21](surefire-3.6.0-M1.buildspec) | [result](surefire-3.6.0-M1.buildinfo): [78 :white_check_mark: ](surefire-3.6.0-M1.buildcompare) | | 13M |

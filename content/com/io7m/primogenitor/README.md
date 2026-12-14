@@ -23,6 +23,7 @@ rebuilding **50 releases** of com.io7m.primogenitor:com.io7m.primogenitor:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [10.4.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.4.0/pom) | | | |
 | [10.3.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.3.0/pom) | [mvn jdk25](com.io7m.primogenitor-10.3.0.buildspec) | [result](com.io7m.primogenitor-10.3.0.buildinfo): [16 :white_check_mark: ](com.io7m.primogenitor-10.3.0.buildcompare) | | 2.8M |
 | [10.2.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.2.0/pom) | [mvn jdk25](com.io7m.primogenitor-10.2.0.buildspec) | [result](com.io7m.primogenitor-10.2.0.buildinfo): [16 :white_check_mark: ](com.io7m.primogenitor-10.2.0.buildcompare) | | 2.8M |
 | [10.1.0](https://central.sonatype.com/artifact/com.io7m.primogenitor/com.io7m.primogenitor/10.1.0/pom) | [mvn jdk25](com.io7m.primogenitor-10.1.0.buildspec) | [result](com.io7m.primogenitor-10.1.0.buildinfo): [16 :white_check_mark: ](com.io7m.primogenitor-10.1.0.buildcompare) | | 2.8M |

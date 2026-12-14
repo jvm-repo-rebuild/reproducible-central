@@ -3,8 +3,8 @@
   <groupId>tools.jackson.datatype</groupId>
   <artifactId>jackson-datatypes-collections</artifactId>
   <versioning>
-    <latest>3.3.0</latest>
-    <release>3.3.0</release>
+    <latest>3.3.1</latest>
+    <release>3.3.1</release>
     <versions>
       <version>3.0.0-rc1</version>
       <version>3.0.0-rc2</version>
@@ -32,13 +32,15 @@
       <version>3.1.7</version>
       <version>3.1.8</version>
       <version>3.1.9</version>
+      <version>3.1.10</version>
       <version>3.2.0</version>
       <version>3.2.1</version>
       <version>3.2.2</version>
       <version>3.2.3</version>
       <version>3.2.4</version>
       <version>3.3.0</version>
+      <version>3.3.1</version>
     </versions>
-    <lastUpdated>20261124223259</lastUpdated>
+    <lastUpdated>20261214001330</lastUpdated>
   </versioning>
 </metadata>

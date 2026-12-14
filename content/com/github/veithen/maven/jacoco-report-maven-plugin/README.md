@@ -13,6 +13,7 @@ rebuilding **2 releases** of com.github.veithen.maven:jacoco-report-maven-plugin
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.5.1](https://central.sonatype.com/artifact/com.github.veithen.maven/jacoco-report-maven-plugin/0.5.1/pom) | | | |
 | [0.5.0](https://central.sonatype.com/artifact/com.github.veithen.maven/jacoco-report-maven-plugin/0.5.0/pom) | [mvn jdk17](jacoco-report-maven-plugin-0.5.0.buildspec) | [result](jacoco-report-maven-plugin-0.5.0.buildinfo): [4 :white_check_mark: ](jacoco-report-maven-plugin-0.5.0.buildcompare) | | 67K |
 | [0.4.0](https://central.sonatype.com/artifact/com.github.veithen.maven/jacoco-report-maven-plugin/0.4.0/pom) | [mvn jdk11](jacoco-report-maven-plugin-0.4.0.buildspec) | [result](jacoco-report-maven-plugin-0.4.0.buildinfo): [4 :white_check_mark: ](jacoco-report-maven-plugin-0.4.0.buildcompare) | | 179K |
 
