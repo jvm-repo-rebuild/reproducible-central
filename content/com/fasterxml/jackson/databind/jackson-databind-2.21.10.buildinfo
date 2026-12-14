@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=jackson-databind
+group-id=com.fasterxml.jackson.core
+artifact-id=jackson-databind
+version=2.21.10
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-databind.git
+source.scm.tag=jackson-databind-2.21.10
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.core
+outputs.0.filename=jackson-databind-2.21.10.pom
+outputs.0.length=23309
+outputs.0.checksums.sha512=83c00f3b0b58816f3568b75531d1116eee3edafad50ffc934816f7e2ada9b7aeef6acca4f9276dd89e1ee0a17f18064944d92c812e32ea9e3eddf47ec595fd39
+
+outputs.1.groupId=com.fasterxml.jackson.core
+outputs.1.filename=jackson-databind-2.21.10.jar
+outputs.1.length=1721722
+outputs.1.checksums.sha512=c2c3c9ce0427fbf5096dc9bb8f9bea7c78152463fa8d2b132444f1253d986226dd46fe0fbd29747b4044b5016d90b131cc836a1c66c9eeae1981a9de903030cd
+
+outputs.2.groupId=com.fasterxml.jackson.core
+outputs.2.filename=jackson-databind-2.21.10-sbom-cyclonedx.xml
+outputs.2.length=6637
+outputs.2.checksums.sha512=df1caa6f3cb851d1b2ad932f1d10a41ccd229f28cba548428f63a99ac6b0a1f47492d0034a99027d1940c6a98dee812cdc7ac38b8e4d89324e3c231589bca98c
+
+outputs.3.groupId=com.fasterxml.jackson.core
+outputs.3.filename=jackson-databind-2.21.10-sbom-cyclonedx.json
+outputs.3.length=7136
+outputs.3.checksums.sha512=e0865825adfeccbfa30494ea29f922485f73c0fa3ebf5108a24287bc73f616cb18092ea3d5859e2c8e536bbb84a1896d9f7dbfdd4929912b2389e6a72ae46b46
+
+outputs.4.groupId=com.fasterxml.jackson.core
+outputs.4.filename=jackson-databind-2.21.10-sources.jar
+outputs.4.length=1279784
+outputs.4.checksums.sha512=493ebec7ce8a17f67feb072db1afdba1d6ca06495306f335da3f1d23b84437825badb9acc654b4b2fbfe329847db0f380e14ac384924ab0631a0cb7d6d6ddc24
+# ignored jackson-databind-2.21.10.module
