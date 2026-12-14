@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson-dataformat-XML
+group-id=com.fasterxml.jackson.dataformat
+artifact-id=jackson-dataformat-xml
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-dataformat-xml.git
+source.scm.tag=jackson-dataformat-xml-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.fasterxml.jackson.dataformat
+outputs.0.filename=jackson-dataformat-xml-2.18.13.pom
+outputs.0.length=11013
+outputs.0.checksums.sha512=6f276ef10e05225c56bb35ef860d684f4a82cb18948708a2c0e68ca96acc2fb959cf97c4abb684cd6f5080dffaca8f838d4077c86dd3b666a030f8dc526fcd05
+
+outputs.1.groupId=com.fasterxml.jackson.dataformat
+outputs.1.filename=jackson-dataformat-xml-2.18.13.jar
+outputs.1.length=130538
+outputs.1.checksums.sha512=7424e5d36456217a1bdf1470c661bd2aa64239415cb92a48441bdc1d039a311824d274269aaefd499a82521a7bc28a1adc4f7660dbeca8f9db38225c4e636d41
+
+outputs.2.groupId=com.fasterxml.jackson.dataformat
+outputs.2.filename=jackson-dataformat-xml-2.18.13-sources.jar
+outputs.2.length=103682
+outputs.2.checksums.sha512=3256dcef9f2f565dfca6bd7618ec8bfed2b7542f02e6bfa1bcecac094034da6083a9c79a42e0767fa40518b02177e0edea43f5c90d846be5e11b91ebd292332a
+# ignored jackson-dataformat-xml-2.18.13.module
