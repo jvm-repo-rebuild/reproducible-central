@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=eForms SDK
+group-id=eu.europa.ted.eforms
+artifact-id=eforms-sdk
+version=1.16.1
+
+# source information
+source.scm.uri=scm:git:git://github.com/OP-TED/eForms-SDK.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.33.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=eu.europa.ted.eforms
+outputs.0.filename=eforms-sdk-1.16.1.pom
+outputs.0.length=8074
+outputs.0.checksums.sha512=b7a565aea41d1ab1f3adc31c1af17e765b5c4031d65b1944fe697037ceda03dd0cba1d6f31735ad5b05da1c350d0ba0f555d0cdcec249a6777a26e73d8bcca1b
+
+outputs.1.groupId=eu.europa.ted.eforms
+outputs.1.filename=eforms-sdk-1.16.1.jar
+outputs.1.length=23470693
+outputs.1.checksums.sha512=eb51b58f211e8c980edc2b16bd4f8d8c7c43f60b34d68223df1b2a998a76637c6e94f905ea09611f5052dba3ae3bb39a855cd08cb99fa5577ad17bf44966d4f1
+
+outputs.2.groupId=eu.europa.ted.eforms
+outputs.2.filename=eforms-sdk-1.16.1-sources.jar
+outputs.2.length=23470691
+outputs.2.checksums.sha512=dd23c65c264b75c5bf7f1605b4102f01b2efbef155a1affcc5f42ab79546dacf9b7815b2615ec69f49419c7a0c078337a8fec806f2c6bb85a629d4d33fae77bc
