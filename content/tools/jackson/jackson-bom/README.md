@@ -15,8 +15,8 @@ Source code: [https://github.com/FasterXML/jackson-bom.git](https://github.com/F
 * [tools.jackson:jackson-bom](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/overview)
 </details>
 
-rebuilding **32 releases** of tools.jackson:jackson-bom:
-- **32** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **33 releases** of tools.jackson:jackson-bom:
+- **33** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -28,7 +28,7 @@ rebuilding **32 releases** of tools.jackson:jackson-bom:
 | [3.2.2](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.2.2/pom) | [mvn jdk17](jackson-bom-3.2.2.buildspec) | [result](jackson-bom-3.2.2.buildinfo): [2 :white_check_mark: ](jackson-bom-3.2.2.buildcompare) | | 36K |
 | [3.2.1](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.2.1/pom) | [mvn jdk17](jackson-bom-3.2.1.buildspec) | [result](jackson-bom-3.2.1.buildinfo): [2 :white_check_mark: ](jackson-bom-3.2.1.buildcompare) | | 36K |
 | [3.2.0](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.2.0/pom) | [mvn jdk17](jackson-bom-3.2.0.buildspec) | [result](jackson-bom-3.2.0.buildinfo): [2 :white_check_mark: ](jackson-bom-3.2.0.buildcompare) | | 36K |
-| [3.1.10](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.1.10/pom) | | | |
+| [3.1.10](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.1.10/pom) | [mvn jdk17](jackson-bom-3.1.10.buildspec) | [result](jackson-bom-3.1.10.buildinfo): [2 :white_check_mark: ](jackson-bom-3.1.10.buildcompare) | | 36K |
 | [3.1.9](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.1.9/pom) | [mvn jdk17](jackson-bom-3.1.9.buildspec) | [result](jackson-bom-3.1.9.buildinfo): [2 :white_check_mark: ](jackson-bom-3.1.9.buildcompare) | | 36K |
 | [3.1.8](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.1.8/pom) | [mvn jdk17](jackson-bom-3.1.8.buildspec) | [result](jackson-bom-3.1.8.buildinfo): [2 :white_check_mark: ](jackson-bom-3.1.8.buildcompare) | | 36K |
 | [3.1.7](https://central.sonatype.com/artifact/tools.jackson/jackson-bom/3.1.7/pom) | [mvn jdk17](jackson-bom-3.1.7.buildspec) | [result](jackson-bom-3.1.7.buildinfo): [2 :white_check_mark: ](jackson-bom-3.1.7.buildcompare) | | 36K |
