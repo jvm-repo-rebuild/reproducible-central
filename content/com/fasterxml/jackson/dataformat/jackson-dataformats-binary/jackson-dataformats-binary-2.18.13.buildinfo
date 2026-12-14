@@ -1,0 +1,125 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jackson dataformats: Binary
+group-id=com.fasterxml.jackson.dataformat
+artifact-id=jackson-dataformats-binary
+version=2.18.13
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/jackson-dataformats-binary.git
+source.scm.tag=jackson-dataformats-binary-2.18.13
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=jackson-dataformat-ion
+
+# aggregated output
+
+outputs.0.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformats-binary
+
+outputs.0.0.groupId=com.fasterxml.jackson.dataformat
+outputs.0.0.filename=jackson-dataformats-binary-2.18.13.pom
+outputs.0.0.length=4067
+outputs.0.0.checksums.sha512=55c2af0325a555bc1896bb953de39c759895c4a0f106c0da83985845e88645e20f2ca90618c8337d816ac34e36d3ccf3df520355316d1fbbd53b80d18a447203
+
+outputs.1.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-cbor
+
+outputs.1.0.groupId=com.fasterxml.jackson.dataformat
+outputs.1.0.filename=jackson-dataformat-cbor-2.18.13.pom
+outputs.1.0.length=3656
+outputs.1.0.checksums.sha512=96263bb46ada53a7d302e07f4cd4ca65b010facabf3a30e3902068f7c5e346f418893fc89c3f6afbe2104d3b93a2f6f24abebc3d43b1590e8ea7883a482a91b5
+
+outputs.1.1.groupId=com.fasterxml.jackson.dataformat
+outputs.1.1.filename=jackson-dataformat-cbor-2.18.13.jar
+outputs.1.1.length=71361
+outputs.1.1.checksums.sha512=c725c8574f00965ca5c5d1cb03e3661a79ab850f9a70cb5920b13f14414d2b550b87d1298bbf74338b261a85e2367b22a9e05d0a54b78e87f242c3884d12382a
+
+outputs.1.2.groupId=com.fasterxml.jackson.dataformat
+outputs.1.2.filename=jackson-dataformat-cbor-2.18.13-sources.jar
+outputs.1.2.length=61132
+outputs.1.2.checksums.sha512=043f4418d69709e61319baf3a51d951af51e2c1f06954506c8d558f39f92dfe2aefb167968d4bddd0d9ea17c222525c05a4da374195c5410edb84b81f7dfd307
+# ignored jackson-dataformat-cbor-2.18.13.module
+
+outputs.2.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-smile
+
+outputs.2.0.groupId=com.fasterxml.jackson.dataformat
+outputs.2.0.filename=jackson-dataformat-smile-2.18.13.pom
+outputs.2.0.length=3608
+outputs.2.0.checksums.sha512=74a219f62645dfca3400959fb543e995dbb3cf1be83c61b015c20070e0ab2401a5ea40c9e97258536f74854dc80397c1d7310dc900fa4648fdc8d4e59c010f17
+
+outputs.2.1.groupId=com.fasterxml.jackson.dataformat
+outputs.2.1.filename=jackson-dataformat-smile-2.18.13.jar
+outputs.2.1.length=99696
+outputs.2.1.checksums.sha512=1f8b44857a79b260ed41dbda21f6a2a97e456c8a74487a90d0866142c862add0b58f6541ce752d604027def3885574a9dd7c602c0454bac8c6c8e6da8e92340b
+
+outputs.2.2.groupId=com.fasterxml.jackson.dataformat
+outputs.2.2.filename=jackson-dataformat-smile-2.18.13-sources.jar
+outputs.2.2.length=88741
+outputs.2.2.checksums.sha512=f25da9a4c4711573dc910e8ef14dc55e1d8892e6b5c2e3bf6037163b1e6872f4b6bb47f8343664c66965de004672dcad1770f4e48cd68344ba4780ebb66ad252
+# ignored jackson-dataformat-smile-2.18.13.module
+
+outputs.3.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-avro
+
+outputs.3.0.groupId=com.fasterxml.jackson.dataformat
+outputs.3.0.filename=jackson-dataformat-avro-2.18.13.pom
+outputs.3.0.length=3539
+outputs.3.0.checksums.sha512=742ed6bb016469e13d7f6b456b6069ae849ba4791331fa874cfd22ee3d68ee2f9499e06aee1333059f9edabd66f5f44f18f0acfa76b5e8f6ddece9bc0271fff8
+
+outputs.3.1.groupId=com.fasterxml.jackson.dataformat
+outputs.3.1.filename=jackson-dataformat-avro-2.18.13.jar
+outputs.3.1.length=219433
+outputs.3.1.checksums.sha512=d6d61bbd77897d4b4bbd2f556c7141cc8e47eacdeced06e0d54a2c56adc6b7d873815a31022bcf71cfad9a336715fc6c903274db5c4e912dc348cc57bf2c6da8
+
+outputs.3.2.groupId=com.fasterxml.jackson.dataformat
+outputs.3.2.filename=jackson-dataformat-avro-2.18.13-sources.jar
+outputs.3.2.length=121975
+outputs.3.2.checksums.sha512=0073f91c444c446340178c4309ae8b60c848ba825e3d437601dc9671ff4dcdda73c39879ae90199f5d5b391f72d3244d31ba06ebfd2b7d98ca319714421dafdc
+# ignored jackson-dataformat-avro-2.18.13.module
+
+outputs.4.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-protobuf
+
+outputs.4.0.groupId=com.fasterxml.jackson.dataformat
+outputs.4.0.filename=jackson-dataformat-protobuf-2.18.13.pom
+outputs.4.0.length=4768
+outputs.4.0.checksums.sha512=e887fcc22968e574a75f51a9e3e0bfe5688b02f13c878c525f712ca37ed9d986ea17734704b5d70543c64f1097d23673a1d34c94816c913e47d91b6d4ce5852d
+
+outputs.4.1.groupId=com.fasterxml.jackson.dataformat
+outputs.4.1.filename=jackson-dataformat-protobuf-2.18.13.jar
+outputs.4.1.length=235810
+outputs.4.1.checksums.sha512=5fed5c4bbff5c23a403334172d64dffac15e1ac793ebfef07c7d5c9dd7d08434767fa273e60ad102c0ca4816a80a5b1dd206b3a4bd3fb90ddacccca8e8de8b70
+
+outputs.4.2.groupId=com.fasterxml.jackson.dataformat
+outputs.4.2.filename=jackson-dataformat-protobuf-2.18.13-sources.jar
+outputs.4.2.length=87445
+outputs.4.2.checksums.sha512=cbaac5ba07bf785f9bb009d896868b535684a5e3674e50f0ce539bccaaa811e5d220ace74ab83af90a94ead715dfd34a9c92d8223fecb6717e0e7dd910c2d4a4
+# ignored jackson-dataformat-protobuf-2.18.13.module
+
+outputs.5.coordinates=com.fasterxml.jackson.dataformat:jackson-dataformat-ion
+
+outputs.5.0.groupId=com.fasterxml.jackson.dataformat
+outputs.5.0.filename=jackson-dataformat-ion-2.18.13.pom
+outputs.5.0.length=3508
+outputs.5.0.checksums.sha512=22863aba17e67187e7d732dac348798653c262eee5d195906f5d488e39085407e58f4611fc20d72123854eceb10950307ead18af8f396cf97471aff0be04648b
+
+outputs.5.1.groupId=com.fasterxml.jackson.dataformat
+outputs.5.1.filename=jackson-dataformat-ion-2.18.13.jar
+outputs.5.1.length=75132
+outputs.5.1.checksums.sha512=eca925cd88f860d0148cf2abde7b8b8f0ae3a51595236efa8195b149957b829b43ec92f39821f437c52ce2fbe6718eccf7be768f0c90c513139f437a6bd07d95
+
+outputs.5.2.groupId=com.fasterxml.jackson.dataformat
+outputs.5.2.filename=jackson-dataformat-ion-2.18.13-sources.jar
+outputs.5.2.length=57277
+outputs.5.2.checksums.sha512=1c04ecec99fe67b1a8fa35d5118c28472f1702c13bbd07e1d6326887b673d99a59e80dd82decad9427e28ed0dae38ee2dbb7a6b5a6340b607e6fb9a03d64849c
+# ignored jackson-dataformat-ion-2.18.13.module
