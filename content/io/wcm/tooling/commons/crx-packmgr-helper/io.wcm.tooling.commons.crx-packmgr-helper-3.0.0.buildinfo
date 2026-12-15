@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=CRX Package Manager Helper
+group-id=io.wcm.tooling.commons
+artifact-id=io.wcm.tooling.commons.crx-packmgr-helper
+version=3.0.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/wcm-io/io.wcm.tooling.commons.crx-packmgr-helper.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\r\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+
+# output
+
+outputs.0.groupId=io.wcm.tooling.commons
+outputs.0.filename=io.wcm.tooling.commons.crx-packmgr-helper-3.0.0.pom
+outputs.0.length=6958
+outputs.0.checksums.sha512=dfe67571fab07d697e11be8e6f5ec18166f3c765411227a7b2b93a2c725a2402bd88a2dac99d38a738efbccf867dd69b6152bc7bb02b41e54fd0d2b907f9a006
+
+outputs.1.groupId=io.wcm.tooling.commons
+outputs.1.filename=io.wcm.tooling.commons.crx-packmgr-helper-3.0.0.jar
+outputs.1.length=98877
+outputs.1.checksums.sha512=138e5d248a1b4027b9f4c7318c2e8f82c9d4de1b44e362496a95e97dff8b31ec107bd7e1aab85f43dffc23252659f751439f6ec7c5b4d4d4313975d222e61968
+
+outputs.2.groupId=io.wcm.tooling.commons
+outputs.2.filename=io.wcm.tooling.commons.crx-packmgr-helper-3.0.0-sources.jar
+outputs.2.length=73982
+outputs.2.checksums.sha512=0cfe711cc703132a85dfe7cf1efbee425171a73d5b767ecf607d743cb54595ecaf3bdb00f210b8256e3a0da6de8961c32a65647dd640f53b4527fb2376771607
