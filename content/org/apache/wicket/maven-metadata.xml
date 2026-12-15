@@ -3,8 +3,8 @@
   <groupId>org.apache.wicket</groupId>
   <artifactId>wicket-parent</artifactId>
   <versioning>
-    <latest>11.0.0</latest>
-    <release>11.0.0</release>
+    <latest>11.1.0</latest>
+    <release>11.1.0</release>
     <versions>
       <version>1.3.0-beta2</version>
       <version>1.3.0-beta3</version>
@@ -220,8 +220,10 @@
       <version>10.10.0</version>
       <version>10.11.0</version>
       <version>10.12.0</version>
+      <version>10.13.0</version>
       <version>11.0.0</version>
+      <version>11.1.0</version>
     </versions>
-    <lastUpdated>20261101202831</lastUpdated>
+    <lastUpdated>20261214204858</lastUpdated>
   </versioning>
 </metadata>

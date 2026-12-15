@@ -19,6 +19,7 @@ rebuilding **6 releases** of com.github.seregamorph:spring-test-smart-context-pa
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.4](https://central.sonatype.com/artifact/com.github.seregamorph/spring-test-smart-context-parent/1.4/pom) | | | |
 | [1.3](https://central.sonatype.com/artifact/com.github.seregamorph/spring-test-smart-context-parent/1.3/pom) | [mvn jdk21](spring-test-smart-context-1.3.buildspec) | [result](spring-test-smart-context-parent-1.3.buildinfo): [4 :white_check_mark: ](spring-test-smart-context-parent-1.3.buildcompare) | | 113K |
 | [1.2](https://central.sonatype.com/artifact/com.github.seregamorph/spring-test-smart-context-parent/1.2/pom) | [mvn jdk21](spring-test-smart-context-1.2.buildspec) | [result](spring-test-smart-context-parent-1.2.buildinfo): [4 :white_check_mark: ](spring-test-smart-context-parent-1.2.buildcompare) | | 112K |
 | [1.1](https://central.sonatype.com/artifact/com.github.seregamorph/spring-test-smart-context-parent/1.1/pom) | [mvn jdk17](spring-test-smart-context-1.1.buildspec) | [result](spring-test-smart-context-parent-1.1.buildinfo): [4 :white_check_mark: ](spring-test-smart-context-parent-1.1.buildcompare) | | 98K |

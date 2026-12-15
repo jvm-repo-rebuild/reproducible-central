@@ -14,6 +14,7 @@ rebuilding **9 releases** of org.codehaus.plexus:plexus-classworlds:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.12.3](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-classworlds/2.12.3/pom) | | | |
 | [2.12.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-classworlds/2.12.2/pom) | [mvn jdk21](plexus-classworlds-2.12.2.buildspec) | [result](plexus-classworlds-2.12.2.buildinfo): [4 :white_check_mark: ](plexus-classworlds-2.12.2.buildcompare) | | 267K |
 | [2.12.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-classworlds/2.12.1/pom) | [mvn jdk25](plexus-classworlds-2.12.1.buildspec) | [result](plexus-classworlds-2.12.1.buildinfo): [4 :white_check_mark: ](plexus-classworlds-2.12.1.buildcompare) | | 252K |
 | [2.12.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-classworlds/2.12.0/pom) | [mvn jdk25](plexus-classworlds-2.12.0.buildspec) | [result](plexus-classworlds-2.12.0.buildinfo): [3 :white_check_mark:  1 :warning:](plexus-classworlds-2.12.0.buildcompare) [:mag:](plexus-classworlds-2.12.0.diffoscope) | 1 :rotating_light: | 252K |

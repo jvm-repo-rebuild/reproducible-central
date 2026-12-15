@@ -13,6 +13,7 @@ rebuilding **6 releases** of org.metricshub:ipmi-java:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [2.3.00](https://central.sonatype.com/artifact/org.metricshub/ipmi-java/2.3.00/pom) | | | |
 | [2.2.01](https://central.sonatype.com/artifact/org.metricshub/ipmi-java/2.2.01/pom) | [mvn jdk17](ipmi-java-2.2.01.buildspec) | [result](ipmi-java-2.2.01.buildinfo): [4 :white_check_mark: ](ipmi-java-2.2.01.buildcompare) | | 1.8M |
 | [2.2.00](https://central.sonatype.com/artifact/org.metricshub/ipmi-java/2.2.00/pom) | [mvn jdk17](ipmi-java-2.2.00.buildspec) | [result](ipmi-java-2.2.00.buildinfo): [4 :white_check_mark: ](ipmi-java-2.2.00.buildcompare) | | 1.8M |
 | [2.1.00](https://central.sonatype.com/artifact/org.metricshub/ipmi-java/2.1.00/pom) | [mvn jdk17](ipmi-java-2.1.00.buildspec) | [result](ipmi-java-2.1.00.buildinfo): [4 :white_check_mark: ](ipmi-java-2.1.00.buildcompare) | | 1.8M |

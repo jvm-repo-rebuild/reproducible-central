@@ -13,6 +13,7 @@ rebuilding **14 releases** of io.wcm.tooling.commons:io.wcm.tooling.commons.crx-
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.0.0](https://central.sonatype.com/artifact/io.wcm.tooling.commons/io.wcm.tooling.commons.crx-packmgr-helper/3.0.0/pom) | | | |
 | [2.6.0](https://central.sonatype.com/artifact/io.wcm.tooling.commons/io.wcm.tooling.commons.crx-packmgr-helper/2.6.0/pom) | [mvn jdk25 w](wcm-crx-packmgr-helper-2.6.0.buildspec) | [result](io.wcm.tooling.commons.crx-packmgr-helper-2.6.0.buildinfo): [3 :white_check_mark: ](io.wcm.tooling.commons.crx-packmgr-helper-2.6.0.buildcompare) | | 174K |
 | [2.5.0](https://central.sonatype.com/artifact/io.wcm.tooling.commons/io.wcm.tooling.commons.crx-packmgr-helper/2.5.0/pom) | [mvn jdk21 w](wcm-crx-packmgr-helper-2.5.0.buildspec) | [result](io.wcm.tooling.commons.crx-packmgr-helper-2.5.0.buildinfo): [3 :white_check_mark: ](io.wcm.tooling.commons.crx-packmgr-helper-2.5.0.buildcompare) | | 173K |
 | [2.4.0](https://central.sonatype.com/artifact/io.wcm.tooling.commons/io.wcm.tooling.commons.crx-packmgr-helper/2.4.0/pom) | [mvn jdk21 w](wcm-crx-packmgr-helper-2.4.0.buildspec) | [result](io.wcm.tooling.commons.crx-packmgr-helper-2.4.0.buildinfo): [3 :white_check_mark: ](io.wcm.tooling.commons.crx-packmgr-helper-2.4.0.buildcompare) | | 169K |

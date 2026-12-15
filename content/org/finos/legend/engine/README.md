@@ -579,6 +579,7 @@ rebuilding **11 releases** of org.finos.legend.engine:legend-engine:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [5.6.1](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.6.1/pom) | | | |
 | [5.6.0](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.6.0/pom) | | | |
 | [5.5.3](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.5.3/pom) | | | |
 | [5.5.2](https://central.sonatype.com/artifact/org.finos.legend.engine/legend-engine/5.5.2/pom) | | | |

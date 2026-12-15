@@ -24,6 +24,7 @@ rebuilding **12 releases** of org.codehaus.mojo:animal-sniffer-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.30.0](https://central.sonatype.com/artifact/org.codehaus.mojo/animal-sniffer-parent/1.30.0/pom) | | | |
 | [1.29.2](https://central.sonatype.com/artifact/org.codehaus.mojo/animal-sniffer-parent/1.29.2/pom) | [mvn jdk17](animal-sniffer-1.29.2.buildspec) | [result](animal-sniffer-parent-1.29.2.buildinfo): [20 :white_check_mark: ](animal-sniffer-parent-1.29.2.buildcompare) | | 1.3M |
 | [1.29.1](https://central.sonatype.com/artifact/org.codehaus.mojo/animal-sniffer-parent/1.29.1/pom) | [mvn jdk25](animal-sniffer-1.29.1.buildspec) | [result](animal-sniffer-parent-1.29.1.buildinfo): [20 :white_check_mark: ](animal-sniffer-parent-1.29.1.buildcompare) | | 1.3M |
 | [1.29](https://central.sonatype.com/artifact/org.codehaus.mojo/animal-sniffer-parent/1.29/pom) | [mvn jdk25](animal-sniffer-1.29.buildspec) | [result](animal-sniffer-parent-1.29.buildinfo): [20 :white_check_mark: ](animal-sniffer-parent-1.29.buildcompare) | | 1.3M |

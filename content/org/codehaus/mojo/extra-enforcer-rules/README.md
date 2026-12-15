@@ -13,6 +13,7 @@ rebuilding **14 releases** of org.codehaus.mojo:extra-enforcer-rules:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.14.0](https://central.sonatype.com/artifact/org.codehaus.mojo/extra-enforcer-rules/1.14.0/pom) | | | |
 | [1.13.0](https://central.sonatype.com/artifact/org.codehaus.mojo/extra-enforcer-rules/1.13.0/pom) | [mvn jdk17](extra-enforcer-rules-1.13.0.buildspec) | [result](extra-enforcer-rules-1.13.0.buildinfo): [4 :white_check_mark: ](extra-enforcer-rules-1.13.0.buildcompare) | | 332K |
 | [1.12.1](https://central.sonatype.com/artifact/org.codehaus.mojo/extra-enforcer-rules/1.12.1/pom) | [mvn jdk11](extra-enforcer-rules-1.12.1.buildspec) | [result](extra-enforcer-rules-1.12.1.buildinfo): [4 :white_check_mark: ](extra-enforcer-rules-1.12.1.buildcompare) | | 301K |
 | [1.12.0](https://central.sonatype.com/artifact/org.codehaus.mojo/extra-enforcer-rules/1.12.0/pom) | [mvn jdk25](extra-enforcer-rules-1.12.0.buildspec) | [result](extra-enforcer-rules-1.12.0.buildinfo): [4 :white_check_mark: ](extra-enforcer-rules-1.12.0.buildcompare) | | 301K |
