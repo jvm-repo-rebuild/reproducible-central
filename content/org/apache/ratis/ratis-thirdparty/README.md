@@ -13,14 +13,14 @@ Source code: [https://github.com/apache/ratis-thirdparty.git](https://github.com
 * [org.apache.ratis:ratis-thirdparty-misc](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty-misc/overview)
 </details>
 
-rebuilding **7 releases** of org.apache.ratis:ratis-thirdparty:
-- **5** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **8 releases** of org.apache.ratis:ratis-thirdparty:
+- **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 2 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 1, 0 had all their differences removed :recycle:, 1 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.1.2](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty/1.1.2/pom) | | | |
+| [1.1.2](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty/1.1.2/pom) | [mvn jdk8](ratis-thirdparty-1.1.2.buildspec) | [result](ratis-thirdparty-1.1.2.buildinfo): [9 :white_check_mark: ](ratis-thirdparty-1.1.2.buildcompare) | | 26M |
 | [1.1.1](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty/1.1.1/pom) | [mvn jdk25](ratis-thirdparty-1.1.1.buildspec) | [result](ratis-thirdparty-1.1.1.buildinfo): [9 :white_check_mark: ](ratis-thirdparty-1.1.1.buildcompare) | | 25M |
 | [1.1.0](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty/1.1.0/pom) | [mvn jdk21](ratis-thirdparty-1.1.0.buildspec) | [result](ratis-thirdparty-1.1.0.buildinfo): [9 :white_check_mark: ](ratis-thirdparty-1.1.0.buildcompare) | | 25M |
 | [1.0.11](https://central.sonatype.com/artifact/org.apache.ratis/ratis-thirdparty/1.0.11/pom) | [mvn jdk8](ratis-thirdparty-1.0.11.buildspec) | [result](ratis-thirdparty-1.0.11.buildinfo): [9 :white_check_mark: ](ratis-thirdparty-1.0.11.buildcompare) | | 26M |
