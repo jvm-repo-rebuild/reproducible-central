@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Interpolation API
+group-id=org.codehaus.plexus
+artifact-id=plexus-interpolation
+version=1.30.2
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-interpolation.git
+source.scm.tag=plexus-interpolation-1.30.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-interpolation-1.30.2.pom
+outputs.0.length=4528
+outputs.0.checksums.sha512=26b89985f8d61b4a4f7899ec04eea5b95b9b834caf176c110c4bbd498d407e47d90e3a362dee26cd04cb418a7f6775fd9186f9f00d056ba3554ab126f53245a8
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-interpolation-1.30.2.jar
+outputs.1.length=87911
+outputs.1.checksums.sha512=bcd61eb9741afccea2ca4bf05fe47b8ced0b4ca2bc95201210785ff136c9084d3f54d8cc1d13bb08c61c2f4a68d5b422d5e78a384df6af827fa4eb5c77a27d23
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-interpolation-1.30.2-source-release.zip
+outputs.2.length=124179
+outputs.2.checksums.sha512=d4b392bff8b218d2294fdd2fd25e36b4021d39ccf005c9f46364944cfe5c87b83919da556be1110459e58015caf8257329429427e93a9a52b3bcab46cc6485bc
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-interpolation-1.30.2-sources.jar
+outputs.3.length=90160
+outputs.3.checksums.sha512=4739caa64c343db67838a8b9e0066963b2b32dfb77378f17df663b8547f1f0bd7455d2f04978d3aacee2325e7d6aaaf09172017743ffd6ded10e0ad5bd116aac
