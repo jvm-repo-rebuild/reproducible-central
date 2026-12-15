@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=jacoco-report-maven-plugin
+group-id=com.github.veithen.maven
+artifact-id=jacoco-report-maven-plugin
+version=0.5.1
+
+# source information
+source.scm.uri=scm:git:http://github.com/veithen/jacoco-report-maven-plugin.git
+source.scm.tag=0.5.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=com.github.veithen.maven
+outputs.0.filename=jacoco-report-maven-plugin-0.5.1.pom
+outputs.0.length=6690
+outputs.0.checksums.sha512=3f18b9d70d5766875d43bb54bd69b443773909133803bd17fe753a309c800d7dfc76f3eb17ba5a21e464db61136685203354f4c2ca00eec3a0c2b122933983bb
+
+outputs.1.groupId=com.github.veithen.maven
+outputs.1.filename=jacoco-report-maven-plugin-0.5.1.jar
+outputs.1.length=19220
+outputs.1.checksums.sha512=12ad5d9afb80764a4405fd4a5c3653c1d2c09177d5d1b861cc7f0812fde92efd49a07998d418622bc64ab76d71fae3850c7d1f0895375b6b09073e716c48d5d4
+
+outputs.2.groupId=com.github.veithen.maven
+outputs.2.filename=jacoco-report-maven-plugin-0.5.1-sources.jar
+outputs.2.length=11835
+outputs.2.checksums.sha512=31a27187a16b3a503c9d42dca25e55b45854d1fb769650729704020216009698253a0172d6a402b82257c044288165ff60a2f1a82c8417430625a510207fbe97
+
+outputs.3.groupId=com.github.veithen.maven
+outputs.3.filename=jacoco-report-maven-plugin-0.5.1-source-release.zip
+outputs.3.length=34558
+outputs.3.checksums.sha512=10a7304048c34ec8ae5e46ef4efb54cd2db77ce5da3de5a533063d01f40dfc1a06ca0de3b1040fa32f249649a28c067f05bf8cb0f361c574e710917d6c1d81e4
