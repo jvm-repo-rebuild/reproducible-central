@@ -1,0 +1,9 @@
+version=1.1.2
+ok=9
+ko=0
+ignored=0
+okFiles="ratis-thirdparty-1.1.2.pom ratis-thirdparty-1.1.2-cyclonedx.xml ratis-thirdparty-1.1.2-cyclonedx.json ratis-thirdparty-misc-1.1.2.pom ratis-thirdparty-misc-1.1.2.jar ratis-thirdparty-misc-1.1.2-sources.jar ratis-thirdparty-misc-1.1.2-test-sources.jar ratis-thirdparty-misc-1.1.2-cyclonedx.xml ratis-thirdparty-misc-1.1.2-cyclonedx.json"
+koFiles=""
+ignoredFiles=""
+reference_java_version="1.8 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"

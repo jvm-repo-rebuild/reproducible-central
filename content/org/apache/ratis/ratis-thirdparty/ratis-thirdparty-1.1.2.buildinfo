@@ -1,0 +1,77 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Ratis Thirdparty
+group-id=org.apache.ratis
+artifact-id=ratis-thirdparty
+version=1.1.2
+
+# source information
+source.scm.uri=scm:git:git://github.com/apache/ratis-thirdparty.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_345
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-48-generic
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=ratis-thirdparty-misc
+
+# aggregated output
+
+outputs.0.coordinates=org.apache.ratis:ratis-thirdparty
+
+outputs.0.0.groupId=org.apache.ratis
+outputs.0.0.filename=ratis-thirdparty-1.1.2.pom
+outputs.0.0.length=12582
+outputs.0.0.checksums.sha512=285a7de8e72eff1b63ef351f9db20a9a20a05b427e9caf177a19e80181d03bba198f9a5f084f785c762f67f248b622169238acf00d7fd46f7bd444c83e195e74
+
+outputs.0.1.groupId=org.apache.ratis
+outputs.0.1.filename=ratis-thirdparty-1.1.2-cyclonedx.xml
+outputs.0.1.length=3218
+outputs.0.1.checksums.sha512=1d036855f3459bb191ba2c08bdab84a0cf381a2a115d4b6e95a2df7dedc5937d0d486fadccde086c9bca8fedc41cc813de06b0ce6da81e45ff5a8f391227bfcd
+
+outputs.0.2.groupId=org.apache.ratis
+outputs.0.2.filename=ratis-thirdparty-1.1.2-cyclonedx.json
+outputs.0.2.length=3566
+outputs.0.2.checksums.sha512=adf4dd657429ef67be31e157031ffcf02db00d2e5539991a911c703f7d15e6ee955c0ee00a0d0afd177c0af1925f24646b98c6f98fe9840736f2e890493a0532
+
+outputs.1.coordinates=org.apache.ratis:ratis-thirdparty-misc
+
+outputs.1.0.groupId=org.apache.ratis
+outputs.1.0.filename=ratis-thirdparty-misc-1.1.2.pom
+outputs.1.0.length=13289
+outputs.1.0.checksums.sha512=e7dde091904d530a58bdddee26cede842d051eca05479ce13ca1d73b1568287ee16972e0593c80260f1df515475f4118b55d69e1e60df27c697fce9165bd5ded
+
+outputs.1.1.groupId=org.apache.ratis
+outputs.1.1.filename=ratis-thirdparty-misc-1.1.2.jar
+outputs.1.1.length=18407219
+outputs.1.1.checksums.sha512=2b0f9e9fff9459a2236bf707bf8bc4c93b5015dc5fb3c8f503ac6734c5bcbe288aca559a18d42ee3a4aa21636848496f0d2c269aa406e407af2218eeba8dc491
+
+outputs.1.2.groupId=org.apache.ratis
+outputs.1.2.filename=ratis-thirdparty-misc-1.1.2-sources.jar
+outputs.1.2.length=7504620
+outputs.1.2.checksums.sha512=9dd527f9ed62843105f7891b14ffc413b3a2d7acf666b42dbd25bac33b8a19e80c879740c450d8674f5326a9c19add5256f68de8fa17c60ddfa16f8e033eaee0
+
+outputs.1.3.groupId=org.apache.ratis
+outputs.1.3.filename=ratis-thirdparty-misc-1.1.2-test-sources.jar
+outputs.1.3.length=11119
+outputs.1.3.checksums.sha512=962b0d3e51edf24d7460f883b44cfaf690811aadb99b6fbd095882cb7a90714d71fba2024b4fb1b1e0b996678b7812f99402419a55c104d7e98fea2d0f7acd38
+
+outputs.1.4.groupId=org.apache.ratis
+outputs.1.4.filename=ratis-thirdparty-misc-1.1.2-cyclonedx.xml
+outputs.1.4.length=135090
+outputs.1.4.checksums.sha512=f6899d8a9ce8842e8eef2802714f9c69ef0b352379ccc101b4896acad4091d0d2fe00464182d6d354d24584365969c77fd252ff2efd8463b7264c5ba07a0d588
+
+outputs.1.5.groupId=org.apache.ratis
+outputs.1.5.filename=ratis-thirdparty-misc-1.1.2-cyclonedx.json
+outputs.1.5.length=148608
+outputs.1.5.checksums.sha512=f7ef26d1ea472c03d971b9db7b3cc77386941ec629780ee588f28c6da14773ae33d8e3637ff565560d7367ef73c891c5acd8dd3a6b4aca7c622b549be2bd762e
