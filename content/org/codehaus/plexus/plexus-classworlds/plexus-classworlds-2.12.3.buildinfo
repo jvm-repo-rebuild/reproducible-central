@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Plexus Classworlds
+group-id=org.codehaus.plexus
+artifact-id=plexus-classworlds
+version=2.12.3
+
+# source information
+source.scm.uri=scm:git:https://github.com/codehaus-plexus/plexus-classworlds.git
+source.scm.tag=plexus-classworlds-2.12.3
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.codehaus.plexus
+outputs.0.filename=plexus-classworlds-2.12.3.pom
+outputs.0.length=7412
+outputs.0.checksums.sha512=31f52c279934016750a05c213036749b51a836efa002c6df6a08d99345e58f38e324edf27f20af06c77590a0bc39d6d6efd9c7167d56dd6695b562156ebc6694
+
+outputs.1.groupId=org.codehaus.plexus
+outputs.1.filename=plexus-classworlds-2.12.3.jar
+outputs.1.length=57550
+outputs.1.checksums.sha512=ac4dee50211e057d2c2d60d496f21e06ea72c26da77173c120ee3706ad64c00ed9bc366090d20b5dcc0d733b0b2494f3c368a389091c51d0e4e38ba65c267c0a
+
+outputs.2.groupId=org.codehaus.plexus
+outputs.2.filename=plexus-classworlds-2.12.3-source-release.zip
+outputs.2.length=151609
+outputs.2.checksums.sha512=63ef184a10af32ce5a338bfd1044d61799ce5c3a2be461a2924744061f96e5f2cd986599744b85cbd412365baadf1f31607b13b3db7beb906c96bf941f2df3d8
+
+outputs.3.groupId=org.codehaus.plexus
+outputs.3.filename=plexus-classworlds-2.12.3-sources.jar
+outputs.3.length=58649
+outputs.3.checksums.sha512=07b78395bac1fd837ad11749251463a19f5fa71241a7c86b08659cfc647f7e217a71bf40218c4dbb02cb370cfb1df42eb3ed75f553b09174d9bb7f132ce7f8bf
