@@ -25,6 +25,7 @@ rebuilding **10 releases** of net.jsign:jsign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [7.7](https://central.sonatype.com/artifact/net.jsign/jsign/7.7/pom) | | | |
 | [7.6](https://central.sonatype.com/artifact/net.jsign/jsign/7.6/pom) | [mvn jdk8 w](jsign-7.6.buildspec) | [result](jsign-parent-7.6.buildinfo): [24 :white_check_mark: ](jsign-parent-7.6.buildcompare) | | 3.7M |
 | [7.5](https://central.sonatype.com/artifact/net.jsign/jsign/7.5/pom) | [mvn jdk8 w](jsign-7.5.buildspec) | [result](jsign-parent-7.5.buildinfo): [24 :white_check_mark: ](jsign-parent-7.5.buildcompare) | | 3.4M |
 | [7.4](https://central.sonatype.com/artifact/net.jsign/jsign/7.4/pom) | [mvn jdk8 w](jsign-7.4.buildspec) | [result](jsign-parent-7.4.buildinfo): [24 :white_check_mark: ](jsign-parent-7.4.buildcompare) | | 3.4M |
