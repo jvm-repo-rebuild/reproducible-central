@@ -53,14 +53,14 @@ Source code: [https://github.com/eclipse-ee4j/glassfish-grizzly.git](https://git
 * [org.glassfish.grizzly:tls-sni](https://central.sonatype.com/artifact/org.glassfish.grizzly/tls-sni/overview)
 </details>
 
-rebuilding **9 releases** of org.glassfish.grizzly:grizzly-project:
-- **7** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **10 releases** of org.glassfish.grizzly:grizzly-project:
+- **8** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 2 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 2, 0 had all their differences removed :recycle:, 2 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [5.0.4](https://central.sonatype.com/artifact/org.glassfish.grizzly/grizzly-project/5.0.4/pom) | | | |
+| [5.0.4](https://central.sonatype.com/artifact/org.glassfish.grizzly/grizzly-project/5.0.4/pom) | [mvn jdk21](grizzly-5.0.4.buildspec) | [result](grizzly-project-5.0.4.buildinfo): [181 :white_check_mark: ](grizzly-project-5.0.4.buildcompare) | | 26M |
 | [5.0.3](https://central.sonatype.com/artifact/org.glassfish.grizzly/grizzly-project/5.0.3/pom) | [mvn jdk21](grizzly-5.0.3.buildspec) | [result](grizzly-project-5.0.3.buildinfo): [181 :white_check_mark: ](grizzly-project-5.0.3.buildcompare) | | 26M |
 | [5.0.2](https://central.sonatype.com/artifact/org.glassfish.grizzly/grizzly-project/5.0.2/pom) | [mvn jdk21](grizzly-5.0.2.buildspec) | [result](grizzly-project-5.0.2.buildinfo): [181 :white_check_mark: ](grizzly-project-5.0.2.buildcompare) | | 26M |
 | [5.0.1](https://central.sonatype.com/artifact/org.glassfish.grizzly/grizzly-project/5.0.1/pom) | [mvn jdk21](grizzly-5.0.1.buildspec) | [result](grizzly-project-5.0.1.buildinfo): [181 :white_check_mark: ](grizzly-project-5.0.1.buildcompare) | | 26M |
