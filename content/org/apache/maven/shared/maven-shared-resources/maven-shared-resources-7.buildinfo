@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Shared Resources
+group-id=org.apache.maven.shared
+artifact-id=maven-shared-resources
+version=7
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-shared-resources.git
+source.scm.tag=maven-shared-resources-7
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1018-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.maven.shared
+outputs.0.filename=maven-shared-resources-7.pom
+outputs.0.length=2971
+outputs.0.checksums.sha512=0e69d695dad173b6d4f6a17114dc6358ae59894526176c4885aa8ced0ed33d97e9883256406edfc8acb44843ea67800df24dd6ee551cb845628f2408d7ae4f8c
+
+outputs.1.groupId=org.apache.maven.shared
+outputs.1.filename=maven-shared-resources-7.jar
+outputs.1.length=19402
+outputs.1.checksums.sha512=4accfc8b000ad938b8adfeffd783043dac6020a0bfd295c1a874fcae1c3de958c6c7880f92f43a6c851e90117be4b440ae833218c338bb9003a4122efbe1fd19
+
+outputs.2.groupId=org.apache.maven.shared
+outputs.2.filename=maven-shared-resources-7-source-release.zip
+outputs.2.length=29099
+outputs.2.checksums.sha512=8bb4cde6fdcbffb8039499748b84386aacd7bd3bbc4f8704b6e88f58c2aef4117e93b07fd515cfab139abb93de15ad06b9605737b4f5acb0d3cfff6eb1351e28
+
+outputs.3.groupId=org.apache.maven.shared
+outputs.3.filename=maven-shared-resources-7-sources.jar
+outputs.3.length=19387
+outputs.3.checksums.sha512=e3bd3155c890c13921f7995f883116af3d5097c6a91aa5e51ed5282921bd861c1dac05855da3f41c46d96bda50f0ead3ea08943d0771621e5e3b218affd1b65c
+
+outputs.4.groupId=org.apache.maven.shared
+outputs.4.filename=maven-shared-resources-7-cyclonedx.xml
+outputs.4.length=3573
+outputs.4.checksums.sha512=bc176bb79a184e96772add8795cded6e2c179702d4b0aa38394c3a86b68f1c21118230ecef138f5ef39f7c1f884c69189a0326afffe4071c8471a3775cbbffaf
+
+outputs.5.groupId=org.apache.maven.shared
+outputs.5.filename=maven-shared-resources-7-cyclonedx.json
+outputs.5.length=3917
+outputs.5.checksums.sha512=4d80c0e31c41874f7459e0abab991f2d9053ad87a76094344b7b0f869c57209065a668a6156dad5cf82c32cd1f0993c0e10f126b98d9a2b630520a329aa4d486
