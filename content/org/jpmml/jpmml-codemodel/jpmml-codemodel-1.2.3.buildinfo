@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=JPMML-CodeModel
+group-id=org.jpmml
+artifact-id=jpmml-codemodel
+version=1.2.3
+
+# source information
+source.scm.uri=scm:git:git@github.com:jpmml/jpmml-codemodel.git
+source.scm.tag=1.2.3
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.33.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(com.google.guava:guava:(33.8.0-jre,))
+
+# output
+
+outputs.0.groupId=org.jpmml
+outputs.0.filename=jpmml-codemodel-1.2.3.pom
+outputs.0.length=2637
+outputs.0.checksums.sha512=1944480c2fa74736ccc324cba4fe9a195f52c84bbb5655a7066a15abc6373e1fa08e6084165fec4f20024df2e05c6375fa1b1939c95c238dd118caee4397b7b6
+
+outputs.1.groupId=org.jpmml
+outputs.1.filename=jpmml-codemodel-1.2.3.jar
+outputs.1.length=38511
+outputs.1.checksums.sha512=2d8848c4a3f190fd3a25e081f8e36b0055b8ba1c6bab4f8b8e0615ac39cfcdda453d4dacaa1d4569098ad26b96bd645a841072ace98b5923d53dfe70b51066f5
+
+outputs.2.groupId=org.jpmml
+outputs.2.filename=jpmml-codemodel-1.2.3-sources.jar
+outputs.2.length=18575
+outputs.2.checksums.sha512=3c12293e42f224bc9c34c3818978875ca135c0a42ed1fa7c4c72c1147f1fc458d1eb1c9af6597fef5153f75cc896d979d56a7e1283dfa872596e2f96f58aa58d
