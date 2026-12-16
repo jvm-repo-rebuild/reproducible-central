@@ -3,8 +3,8 @@
   <groupId>org.jpmml</groupId>
   <artifactId>jpmml-codemodel</artifactId>
   <versioning>
-    <latest>1.2.2</latest>
-    <release>1.2.2</release>
+    <latest>1.2.3</latest>
+    <release>1.2.3</release>
     <versions>
       <version>1.0.0</version>
       <version>1.0.1</version>
@@ -20,7 +20,8 @@
       <version>1.2.0</version>
       <version>1.2.1</version>
       <version>1.2.2</version>
+      <version>1.2.3</version>
     </versions>
-    <lastUpdated>20260205185517</lastUpdated>
+    <lastUpdated>20261215191128</lastUpdated>
   </versioning>
 </metadata>
