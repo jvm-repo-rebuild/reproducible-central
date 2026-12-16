@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Micrometer JFR
+group-id=com.github.marschall
+artifact-id=micrometer-jfr
+version=1.18.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:marschall/micrometer-jfr.git
+source.scm.tag=1.18.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=com.github.marschall
+outputs.0.filename=micrometer-jfr-1.18.0.pom
+outputs.0.length=2227
+outputs.0.checksums.sha512=98da61d093ed32cffbc260cd7a0f757d33544618f6f11cabf95da8b097942b7abdc1db23a7755be63ec52d628e88a3746db23a396058aa0ce9b4b4e444785b9e
+
+outputs.1.groupId=com.github.marschall
+outputs.1.filename=micrometer-jfr-1.18.0.jar
+outputs.1.length=72650
+outputs.1.checksums.sha512=6c357fe9a6f5dd61fc027eaa8d65a3e15bb23a837de728878860b066dd101d3b9810a30954cd568fe7d57da1d36daeb1489ddc15b3c9d141900d59467c7e0160
+
+outputs.2.groupId=com.github.marschall
+outputs.2.filename=micrometer-jfr-1.18.0-sources.jar
+outputs.2.length=32949
+outputs.2.checksums.sha512=fb2da6a764ce135c320bf2492016a57a20c430f91999bb2817ef848035b8c12e2fd0cd5abc2e5d3ad2ab42643322ee057e9a2f962c5e18c41f7e893b6f4de26f
