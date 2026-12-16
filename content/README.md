@@ -78,7 +78,7 @@ Reproducible Builds for Maven Central Repository
 | | [jfr-servlet](../content/com/github/marschall/jfr-servlet/README.md) | 2 | 2 :white_check_mark: |
 | | [locking-datasource](../content/com/github/marschall/locking-datasource/README.md) | 1 | 1 :white_check_mark: |
 | | [memoryfilesystem-junit-provider](../content/com/github/marschall/memoryfilesystem-junit-provider/README.md) | 2 | 2 :white_check_mark: |
-| | [micrometer-jfr](../content/com/github/marschall/micrometer-jfr/README.md) | 4 | 4 :white_check_mark: |
+| | [micrometer-jfr](../content/com/github/marschall/micrometer-jfr/README.md) | 5 | 5 :white_check_mark: |
 | | [object-size](../content/com/github/marschall/object-size/README.md) | 1 | 1 :warning: |
 | com.github.nbbrd.* | [beanzooka](../content/com/github/nbbrd/beanzooka/README.md) | 3 | 3 :white_check_mark: |
 | | [heylogs](../content/com/github/nbbrd/heylogs/README.md) | 20 | 20 :white_check_mark: |
@@ -640,7 +640,7 @@ Reproducible Builds for Maven Central Repository
 | | [maven-jarsigner](../content/org/apache/maven/shared/maven-jarsigner/README.md) | 1 | 1 :white_check_mark: |
 | | [maven-script-interpreter](../content/org/apache/maven/shared/maven-script-interpreter/README.md) | 8 | 8 :white_check_mark: |
 | | [maven-shared-jar](../content/org/apache/maven/shared/maven-shared-jar/README.md) | 5 | 5 :white_check_mark: |
-| | [maven-shared-resources](../content/org/apache/maven/shared/maven-shared-resources/README.md) | 4 | 4 :white_check_mark: |
+| | [maven-shared-resources](../content/org/apache/maven/shared/maven-shared-resources/README.md) | 5 | 5 :white_check_mark: |
 | | [maven-shared-utils](../content/org/apache/maven/shared/maven-shared-utils/README.md) | 4 | 3 :white_check_mark: / 1 :warning: |
 | | [maven-verifier](../content/org/apache/maven/shared/maven-verifier/README.md) | 5 | 5 :white_check_mark: |
 | org.apache.maven.skins | [maven-fluido-skin](../content/org/apache/maven/skins/fluido/README.md) | 18 | 15 :white_check_mark: / 3 :warning: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 14 | 14 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13353** | **9972** :white_check_mark:<br>**3381** :warning: |
+| **Count:** | **982** | **13355** | **9974** :white_check_mark:<br>**3381** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1103,7 +1103,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     535 mvn-3.9.12  21
      11 mvn-3.9.12  22
      24 mvn-3.9.12  24
-    297 mvn-3.9.12  25
+    299 mvn-3.9.12  25
       9 mvn-3.9.12  26
      19 mvn-3.9.12  27
       1 mvn-3.9.13  17
