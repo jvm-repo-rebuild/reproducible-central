@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=dbUnit Extension
+group-id=org.dbunit
+artifact-id=dbunit
+version=3.5.4
+
+# source information
+source.scm.uri=scm:git:https://github.com/dbunit/dbunit-extension.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1020-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.dbunit
+outputs.0.filename=dbunit-3.5.4.pom
+outputs.0.length=89316
+outputs.0.checksums.sha512=cb441f3fff3f8c061c875e855619ba355e4f30390ed071e67d8bf1f49ea1d19b8e154cb28423e24ae3fa4e2ad0c67d50c588856800a0f5e02900d8ae06e44665
+
+outputs.1.groupId=org.dbunit
+outputs.1.filename=dbunit-3.5.4.jar
+outputs.1.length=744029
+outputs.1.checksums.sha512=3b741a946c2e066bc2409f8e645938082dd9af41332f836488603a71bbed0515e50cdf0764209cb94f38e954c10f39058045df3f78e31398966c794d0a4b2ffe
+
+outputs.2.groupId=org.dbunit
+outputs.2.filename=dbunit-3.5.4-sources.jar
+outputs.2.length=744338
+outputs.2.checksums.sha512=e895c70534bb4a8cc9fc8952bf1d69ed68ee38c53c3c684e0fc4edfc13ae3281e75d5be4526493ea6ee7e02ca440668a89120286d54f33628c5eaf3c42c07d58
