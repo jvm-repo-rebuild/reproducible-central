@@ -866,7 +866,7 @@ Reproducible Builds for Maven Central Repository
 | org.itsallcode | [junit5-system-extensions](../content/org/itsallcode/junit5-system-extensions/README.md) | 2 | 2 :white_check_mark: |
 | org.itsallcode.openfasttrace | [openfasttrace](../content/org/itsallcode/openfasttrace/README.md) | 18 | 18 :warning: |
 | org.itsallcode | [openfasttrace-maven-plugin](../content/org/itsallcode/openfasttrace-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
-| org.jpmml | [jpmml-codemodel](../content/org/jpmml/jpmml-codemodel/README.md) | 4 | 1 :white_check_mark: / 3 :warning: |
+| org.jpmml | [jpmml-codemodel](../content/org/jpmml/jpmml-codemodel/README.md) | 5 | 1 :white_check_mark: / 4 :warning: |
 | | [jpmml-converter](../content/org/jpmml/jpmml-converter/README.md) | 18 | 5 :white_check_mark: / 13 :warning: |
 | | [jpmml-evaluator](../content/org/jpmml/jpmml-evaluator/README.md) | 17 | 7 :white_check_mark: / 10 :warning: |
 | | [jpmml-h2o](../content/org/jpmml/jpmml-h2o/README.md) | 12 | 2 :white_check_mark: / 10 :warning: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 14 | 14 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13355** | **9974** :white_check_mark:<br>**3381** :warning: |
+| **Count:** | **982** | **13356** | **9974** :white_check_mark:<br>**3382** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1098,7 +1098,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     132 mvn-3.9.11  25
       3 mvn-3.9.11  26
      50 mvn-3.9.12   8
-     61 mvn-3.9.12  11
+     62 mvn-3.9.12  11
     191 mvn-3.9.12  17
     535 mvn-3.9.12  21
      11 mvn-3.9.12  22
