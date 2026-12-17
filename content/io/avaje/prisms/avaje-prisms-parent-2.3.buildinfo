@@ -1,0 +1,69 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=avaje-prisms-parent
+group-id=io.avaje
+artifact-id=avaje-prisms-parent
+version=2.3
+
+# source information
+source.scm.uri=null
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=avaje-prisms
+
+# aggregated output
+
+outputs.0.coordinates=io.avaje:avaje-prisms-parent
+
+outputs.0.0.groupId=io.avaje
+outputs.0.0.filename=avaje-prisms-parent-2.3.pom
+outputs.0.0.length=1446
+outputs.0.0.checksums.sha512=e2bfc7a63e11a0765a226e57c4c841e157a1d919249d22e1e686fe639b867faaec06a9697116718b3743c8fd4bc2183978c5e518ef4e65ce492cbcc7a349a498
+
+outputs.1.coordinates=io.avaje:avaje-prism-core
+
+outputs.1.0.groupId=io.avaje
+outputs.1.0.filename=avaje-prism-core-2.3.pom
+outputs.1.0.length=840
+outputs.1.0.checksums.sha512=c5fe746d336b3555f0a8b332ff736a7f2cd0839117d1ab51f71f5c8052cc2655ba0499edb02e38c0d66727266b816faebd6f2ad2fb971e8db481f513f1a7d1b1
+
+outputs.1.1.groupId=io.avaje
+outputs.1.1.filename=avaje-prism-core-2.3.jar
+outputs.1.1.length=58581
+outputs.1.1.checksums.sha512=abad36fccf522e6a79c1db2b704eb830688d6d1d4ea982a9f847c12cc9e2d668d58618507a19f999e80477a824238372ca8fa2dd920ae52b3a9d889a3528864e
+
+outputs.1.2.groupId=io.avaje
+outputs.1.2.filename=avaje-prism-core-2.3-sources.jar
+outputs.1.2.length=39875
+outputs.1.2.checksums.sha512=a764d33ffe88afaee352324a9edb0a86ce1f49ed0ccb71df62295baea88c58ad5d114c91c40dd4456c01b2bcc79a5889cd072ba7fb0ffe44b87e3dbe3a5defdd
+
+outputs.2.coordinates=io.avaje:avaje-prisms
+
+outputs.2.0.groupId=io.avaje
+outputs.2.0.filename=avaje-prisms-2.3.pom
+outputs.2.0.length=815
+outputs.2.0.checksums.sha512=b83b30413547f05f475dd918f26415b2dbef9ad0df068d775ba29b8a55d1a23547c90f2d91ff43d25c31368aee8c1c7a28ca4112563f6e1142b09d3ee2de7f7f
+
+outputs.2.1.groupId=io.avaje
+outputs.2.1.filename=avaje-prisms-2.3.jar
+outputs.2.1.length=10442
+outputs.2.1.checksums.sha512=e9a6ce575b156b35fd3b0b0fc83ad7aa5c5608b95b86a4b1c287d122d4f1228d8551fad0a42f33635c339667974597d526cdb5118825b7a612c8956e5b1dfc44
+
+outputs.2.2.groupId=io.avaje
+outputs.2.2.filename=avaje-prisms-2.3-sources.jar
+outputs.2.2.length=11831
+outputs.2.2.checksums.sha512=c07c5e5cc54753ed410811e6706814631e17387988962b3b9db2a0086c8eebb1f99206a3adf1ed48aae97d0d4467f04350b26115026b9c69c9941a37b0b61d6c
