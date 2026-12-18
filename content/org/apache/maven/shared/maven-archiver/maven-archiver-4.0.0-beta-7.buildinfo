@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Archiver
+group-id=org.apache.maven.shared
+artifact-id=maven-archiver
+version=4.0.0-beta-7
+
+# source information
+source.scm.uri=scm:git:https://github.com/apache/maven-archiver.git
+source.scm.tag=maven-archiver-4.0.0-beta-7
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.maven.shared
+outputs.0.filename=maven-archiver-4.0.0-beta-7.pom
+outputs.0.length=5960
+outputs.0.checksums.sha512=da0dc226de82335348022fd02dbdec648ce801687d83730fd7ff16cb59d3efe50774166bdc62ceba76e46732e4791b448d12f37f71a4771727fadc05dea6da5e
+
+outputs.1.groupId=org.apache.maven.shared
+outputs.1.filename=maven-archiver-4.0.0-beta-7.jar
+outputs.1.length=30464
+outputs.1.checksums.sha512=c95de6e8fe88fee136b11750ce095906deacef334a8f6fdc21b7d86518a2311e620a57e3073a2de0ae937a1c794c4a57dd53a8582d3990bcda2c94ba5866983f
+
+outputs.2.groupId=org.apache.maven.shared
+outputs.2.filename=maven-archiver-4.0.0-beta-7-source-release.zip
+outputs.2.length=136936
+outputs.2.checksums.sha512=78b78721327875e74ca98ca5824c63b0219baeccee75dc32e65f32d69d9cbf88c13d72bfc77dd10210d9c485eb413fe9bad320ce1c727c40a8252a38bca0586f
+
+outputs.3.groupId=org.apache.maven.shared
+outputs.3.filename=maven-archiver-4.0.0-beta-7-sources.jar
+outputs.3.length=28967
+outputs.3.checksums.sha512=b9f665908630b589a58f61d72fe0800d4c2762379f747c8a73e09742fbecc6fb1403a7a8b5144af44fb5fcdb0c9cc06c3640972aeb60e0ecb91573507f52d2d0
+
+outputs.4.groupId=org.apache.maven.shared
+outputs.4.filename=maven-archiver-4.0.0-beta-7-cyclonedx.xml
+outputs.4.length=57568
+outputs.4.checksums.sha512=53ba84c147184966839a020adf77fbd6427382d1473d6e3bfee0a709194502c89e3332059d69734c757bcb15aaa851ab701fb881cdb9bb8c7d24c295333193d7
+
+outputs.5.groupId=org.apache.maven.shared
+outputs.5.filename=maven-archiver-4.0.0-beta-7-cyclonedx.json
+outputs.5.length=62873
+outputs.5.checksums.sha512=d034c35210db12f00b02ed945be5343648dc0e19daeca32288593bcf421aa569b899863121ab59ec0938fef705e31b6629c02004e60452ebb30d5b7408f51b9b
