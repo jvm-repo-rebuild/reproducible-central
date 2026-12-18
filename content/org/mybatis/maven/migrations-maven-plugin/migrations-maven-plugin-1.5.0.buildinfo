@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=MyBatis Migrations Maven plugin
+group-id=org.mybatis.maven
+artifact-id=migrations-maven-plugin
+version=1.5.0
+
+# source information
+source.scm.uri=scm:git:ssh://git@github.com/mybatis/migrations-maven-plugin.git
+source.scm.tag=migrations-maven-plugin-1.5.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=27.0.1.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\r\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.3
+
+# output
+
+outputs.0.groupId=org.mybatis.maven
+outputs.0.filename=migrations-maven-plugin-1.5.0.pom
+outputs.0.length=12266
+outputs.0.checksums.sha512=b02e8f4598a10cd29a01def09d96045fbe78a38c08a95c5bd373b31aa4025f7bec387a5e0ddbc1f318ac3bc9b95be1a856263b789e6151d0047930bc1a28bdef
+
+outputs.1.groupId=org.mybatis.maven
+outputs.1.filename=migrations-maven-plugin-1.5.0.jar
+outputs.1.length=49265
+outputs.1.checksums.sha512=88e09e7924086613ef7003a1508cf48da5a6a1937bbf3d8066548f786e5b228ebd7e9d1d613fad5209d7ca4c60f9c9de04c1a9d3cd571d288730c8897a0bd421
+
+outputs.2.groupId=org.mybatis.maven
+outputs.2.filename=migrations-maven-plugin-1.5.0-sources.jar
+outputs.2.length=35301
+outputs.2.checksums.sha512=858575ced1e3ec78b34b7c10fff7d88020576fcf96671e3be56c3b84c4140637ab69212279ea6e5be5e2cad6452cde7c377585d8c218dabfde6986d38c18b581
