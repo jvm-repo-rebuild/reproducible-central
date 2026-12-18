@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/open-telemetry/opentelemetry-java.git](https://github.com/open-telemetry/opentelemetry-java.git)
 
-<details><summary>This project defines 35 modules:</summary>
+<details><summary>This project defines 38 modules:</summary>
 
 * [io.opentelemetry:opentelemetry-api](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-api/overview)
 * [io.opentelemetry:opentelemetry-api-events](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-api-events/overview)
@@ -37,22 +37,25 @@ Source code: [https://github.com/open-telemetry/opentelemetry-java.git](https://
 * [io.opentelemetry:opentelemetry-sdk-extension-autoconfigure](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure/overview)
 * [io.opentelemetry:opentelemetry-sdk-extension-autoconfigure-spi](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/overview)
 * [io.opentelemetry:opentelemetry-sdk-extension-declarative-config](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-declarative-config/overview)
+* [io.opentelemetry:opentelemetry-sdk-extension-declarative-config-jackson2](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-declarative-config-jackson2/overview)
+* [io.opentelemetry:opentelemetry-sdk-extension-declarative-config-snakeyaml-engine2](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-declarative-config-snakeyaml-engine2/overview)
 * [io.opentelemetry:opentelemetry-sdk-extension-incubator](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-incubator/overview)
 * [io.opentelemetry:opentelemetry-sdk-extension-jaeger-remote-sampler](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-extension-jaeger-remote-sampler/overview)
 * [io.opentelemetry:opentelemetry-sdk-logs](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-logs/overview)
 * [io.opentelemetry:opentelemetry-sdk-metrics](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-metrics/overview)
+* [io.opentelemetry:opentelemetry-sdk-processcontext](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-processcontext/overview)
 * [io.opentelemetry:opentelemetry-sdk-profiles](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-profiles/overview)
 * [io.opentelemetry:opentelemetry-sdk-testing](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-testing/overview)
 * [io.opentelemetry:opentelemetry-sdk-trace](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk-trace/overview)
 </details>
 
-rebuilding **37 releases** of io.opentelemetry:opentelemetry-sdk:
-- **34** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **38 releases** of io.opentelemetry:opentelemetry-sdk:
+- **35** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 3 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.69.1](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk/1.69.1/pom) | | | |
+| [1.69.1](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk/1.69.1/pom) | [gradle jdk25](opentelemetry-sdk-1.69.1.buildspec) | [result](opentelemetry-sdk-1.69.1.buildinfo): [101 :white_check_mark: ](opentelemetry-sdk-1.69.1.buildcompare) | | 4.1M |
 | [1.69.0](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk/1.69.0/pom) | | | |
 | [1.68.0](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk/1.68.0/pom) | [gradle jdk25](opentelemetry-sdk-1.68.0.buildspec) | [result](opentelemetry-sdk-1.68.0.buildinfo): [92 :white_check_mark: ](opentelemetry-sdk-1.68.0.buildcompare) | | 4.0M |
 | [1.67.0](https://central.sonatype.com/artifact/io.opentelemetry/opentelemetry-sdk/1.67.0/pom) | [gradle jdk25](opentelemetry-sdk-1.67.0.buildspec) | [result](opentelemetry-sdk-1.67.0.buildinfo): [92 :white_check_mark: ](opentelemetry-sdk-1.67.0.buildcompare) | | 4.0M |
