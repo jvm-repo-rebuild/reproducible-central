@@ -1,0 +1,66 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=airbase-root
+group-id=io.airlift
+artifact-id=airbase-root
+version=433
+
+# source information
+source.scm.uri=scm:git:git@github.com/airlift/airbase.git
+source.scm.tag=433
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.1
+mvn.aggregate.artifact-id=airbase
+
+# aggregated output
+
+outputs.0.coordinates=io.airlift:airbase-root
+
+outputs.0.0.groupId=io.airlift
+outputs.0.0.filename=airbase-root-433.pom
+outputs.0.0.length=7077
+outputs.0.0.checksums.sha512=c8e1bd06ed3a478d376c3e6ff64dd5826f492fe88bd833e969906d23288cc2667aac6ad73372865d78ca865bbc515e01cb3a05db02ff04ad10180088575ef98c
+
+outputs.1.coordinates=io.airlift:airbase-enforcer
+
+outputs.1.0.groupId=io.airlift
+outputs.1.0.filename=airbase-enforcer-433.pom
+outputs.1.0.length=3004
+outputs.1.0.checksums.sha512=aedde41ee212a9f1a35b0e67618c4895766a37d63afe5573e44bac530527d9dfd144cf8e6c254cb5e0425010e344a27080d141789d12ca709288d3478eacb015
+
+outputs.1.1.groupId=io.airlift
+outputs.1.1.filename=airbase-enforcer-433.jar
+outputs.1.1.length=4431
+outputs.1.1.checksums.sha512=03281335ab4d1842bd830369d7c317157d87be1fc2584b8836f1d596cb5a8d71300cd4093ea052dd1f3dd3c47982a5c9e665d4dc6cfbecea02d15a75fefc3cd1
+
+outputs.2.coordinates=io.airlift:airbase-policy
+
+outputs.2.0.groupId=io.airlift
+outputs.2.0.filename=airbase-policy-433.pom
+outputs.2.0.length=774
+outputs.2.0.checksums.sha512=365d61d6390c4441a801444a7411792c92618f2fe356445e11741a8dcff79824b5fc7c0ae4f864a6a4039fc04674d4fb5d5ea678ca3ee71dbef39030fa7f3d6e
+
+outputs.2.1.groupId=io.airlift
+outputs.2.1.filename=airbase-policy-433.jar
+outputs.2.1.length=3617
+outputs.2.1.checksums.sha512=bb42c4b24ab9291e00bfb942d725c1ed5bf527a661dc4ae52a5c76c3289db3911e3ba556a8f15d09bbe077d1fcd9e5afe47a71a32f2bc7a6783ccd1dd36c1086
+
+outputs.3.coordinates=io.airlift:airbase
+
+outputs.3.0.groupId=io.airlift
+outputs.3.0.filename=airbase-433.pom
+outputs.3.0.length=95615
+outputs.3.0.checksums.sha512=acf7135aa9d9d7b2a7bc89c096c39b10cbcd7d6b1b672da7ade6151125213ba62d19e8d35368ef8ad24626e5e54ffce10585c788967d54abf96eb7abf0e30cc2
