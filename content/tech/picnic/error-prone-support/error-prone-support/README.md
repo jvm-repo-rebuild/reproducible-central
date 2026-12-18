@@ -27,6 +27,7 @@ rebuilding **31 releases** of tech.picnic.error-prone-support:error-prone-suppor
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.32.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.32.0/pom) | | | |
 | [0.31.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.31.0/pom) | [mvn jdk25](error-prone-support-0.31.0.buildspec) | [result](error-prone-support-0.31.0.buildinfo): [29 :white_check_mark: ](error-prone-support-0.31.0.buildcompare) | | 8.3M |
 | [0.30.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.30.0/pom) | [mvn jdk25](error-prone-support-0.30.0.buildspec) | [result](error-prone-support-0.30.0.buildinfo): [28 :white_check_mark: ](error-prone-support-0.30.0.buildcompare) | | 8.2M |
 | [0.29.0](https://central.sonatype.com/artifact/tech.picnic.error-prone-support/error-prone-support/0.29.0/pom) | [mvn jdk25](error-prone-support-0.29.0.buildspec) | [result](error-prone-support-0.29.0.buildinfo): [28 :white_check_mark: ](error-prone-support-0.29.0.buildcompare) | | 8.3M |

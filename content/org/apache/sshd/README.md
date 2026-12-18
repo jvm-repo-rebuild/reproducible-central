@@ -33,6 +33,7 @@ rebuilding **29 releases** of org.apache.sshd:sshd:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.0.0-M8](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M8/pom) | | | |
 | [3.0.0-M7](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M7/pom) | [mvn jdk25](sshd-3.0.0-M7.buildspec) | [result](sshd-3.0.0-M7.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M7.buildcompare) | | 70M |
 | [3.0.0-M6](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M6/pom) | [mvn jdk25](sshd-3.0.0-M6.buildspec) | [result](sshd-3.0.0-M6.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M6.buildcompare) | | 70M |
 | [3.0.0-M5](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M5/pom) | [mvn jdk25](sshd-3.0.0-M5.buildspec) | [result](sshd-3.0.0-M5.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M5.buildcompare) | | 73M |
@@ -40,6 +41,7 @@ rebuilding **29 releases** of org.apache.sshd:sshd:
 | [3.0.0-M3](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M3/pom) | [mvn jdk25](sshd-3.0.0-M3.buildspec) | [result](sshd-3.0.0-M3.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M3.buildcompare) | | 72M |
 | [3.0.0-M2](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M2/pom) | [mvn jdk25](sshd-3.0.0-M2.buildspec) | [result](sshd-3.0.0-M2.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M2.buildcompare) | | 72M |
 | [3.0.0-M1](https://central.sonatype.com/artifact/org.apache.sshd/sshd/3.0.0-M1/pom) | [mvn jdk21](sshd-3.0.0-M1.buildspec) | [result](sshd-3.0.0-M1.buildinfo): [51 :white_check_mark: ](sshd-3.0.0-M1.buildcompare) | | 73M |
+| [2.21.0](https://central.sonatype.com/artifact/org.apache.sshd/sshd/2.21.0/pom) | | | |
 | [2.20.1](https://central.sonatype.com/artifact/org.apache.sshd/sshd/2.20.1/pom) | [mvn jdk21](sshd-2.20.1.buildspec) | [result](sshd-2.20.1.buildinfo): [51 :white_check_mark: ](sshd-2.20.1.buildcompare) | | 67M |
 | [2.20.0](https://central.sonatype.com/artifact/org.apache.sshd/sshd/2.20.0/pom) | [mvn jdk21](sshd-2.20.0.buildspec) | [result](sshd-2.20.0.buildinfo): [51 :white_check_mark: ](sshd-2.20.0.buildcompare) | | 67M |
 | [2.19.0](https://central.sonatype.com/artifact/org.apache.sshd/sshd/2.19.0/pom) | [mvn jdk21](sshd-2.19.0.buildspec) | [result](sshd-2.19.0.buildinfo): [51 :white_check_mark: ](sshd-2.19.0.buildcompare) | | 69M |

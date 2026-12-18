@@ -13,6 +13,7 @@ rebuilding **4 releases** of org.apache.maven.shared:maven-archiver:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.0.0-beta-7](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-archiver/4.0.0-beta-7/pom) | | | |
 | [4.0.0-beta-6](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-archiver/4.0.0-beta-6/pom) | [mvn jdk21](maven-archiver-4.0.0-beta-6.buildspec) | [result](maven-archiver-4.0.0-beta-6.buildinfo): [7 :white_check_mark: ](maven-archiver-4.0.0-beta-6.buildcompare) | | 328K |
 | [4.0.0-beta-5](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-archiver/4.0.0-beta-5/pom) | [mvn jdk21](maven-archiver-4.0.0-beta-5.buildspec) | [result](maven-archiver-4.0.0-beta-5.buildinfo): [6 :white_check_mark: ](maven-archiver-4.0.0-beta-5.buildcompare) | | 314K |
 | [4.0.0-beta-4](https://central.sonatype.com/artifact/org.apache.maven.shared/maven-archiver/4.0.0-beta-4/pom) | [mvn jdk21](maven-archiver-4.0.0-beta-4.buildspec) | [result](maven-archiver-4.0.0-beta-4.buildinfo): [6 :white_check_mark: ](maven-archiver-4.0.0-beta-4.buildcompare) | | 309K |

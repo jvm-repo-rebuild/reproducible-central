@@ -44,8 +44,9 @@
       <version>3.6.4</version>
       <version>3.6.5</version>
       <version>3.6.6</version>
+      <version>3.7.0</version>
       <version>4.0.0-beta-1</version>
     </versions>
-    <lastUpdated>20251224093142</lastUpdated>
+    <lastUpdated>20261217182741</lastUpdated>
   </versioning>
 </metadata>
