@@ -1,0 +1,70 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Logback-Parent
+group-id=ch.qos.logback
+artifact-id=logback-parent
+version=1.6.9
+
+# source information
+source.scm.uri=scm:git@github.com:qos-ch/logback.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.3
+java.vendor=Azul Systems, Inc.
+os.name=Mac OS X
+os.version=27.3
+os.arch=aarch64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=logback-access
+
+# aggregated output
+
+outputs.0.coordinates=ch.qos.logback:logback-parent
+
+outputs.0.0.groupId=ch.qos.logback
+outputs.0.0.filename=logback-parent-1.6.9.pom
+outputs.0.0.length=19493
+outputs.0.0.checksums.sha512=4731cea21b0bdd8a085be8194285379995873ff2db511fefd95e1acdaace18abd627d0779c1a14573d18efa3b508cebd78a4fbfb9ebdd532facac4332d02c53b
+
+outputs.1.coordinates=ch.qos.logback:logback-core
+
+outputs.1.0.groupId=ch.qos.logback
+outputs.1.0.filename=logback-core-1.6.9.pom
+outputs.1.0.length=8924
+outputs.1.0.checksums.sha512=89a9401d1d973ad96c8e29ac0a2b2706d1813564b180dedeac67cdbbfcae1cf78854ce84dcb545fbb4f7828a79246df2cffd3243a6267cc3b0a9ee5d1971656d
+
+outputs.2.coordinates=ch.qos.logback:logback-core-kryo
+
+outputs.2.0.groupId=ch.qos.logback
+outputs.2.0.filename=logback-core-kryo-1.6.9.pom
+outputs.2.0.length=2095
+outputs.2.0.checksums.sha512=37c49786ff5f2cfdda30c2ab5a3963ddc896c2d8317b855ab41701b40709677d21cd2b7e51ff9160e7514e72973b96490b0eac1b610c2a6a2d9d75d3047687b3
+
+outputs.3.coordinates=ch.qos.logback:logback-classic
+
+outputs.3.0.groupId=ch.qos.logback
+outputs.3.0.filename=logback-classic-1.6.9.pom
+outputs.3.0.length=15383
+outputs.3.0.checksums.sha512=7a5141c90d69290cb358533d119fa6c58c97a0b122515d6823713bfe4e3191b9622d3fdee75cae37312c09856cd09cf1e7a03e759fc7ebe8ac71c7ebcdb87efd
+
+outputs.4.coordinates=ch.qos.logback:logback-classic-kryo
+
+outputs.4.0.groupId=ch.qos.logback
+outputs.4.0.filename=logback-classic-kryo-1.6.9.pom
+outputs.4.0.length=2321
+outputs.4.0.checksums.sha512=fd597687f1fc8f03c4314794e3221a27a6bdbf04a2ac9bea5ad1b1dcb00b1b3f8ed36283c142bc8751e5b93e24e78444a82c9e6ba397f64ea6d78ffb1645463d
+
+outputs.5.coordinates=ch.qos.logback:logback-access
+
+outputs.5.0.groupId=ch.qos.logback
+outputs.5.0.filename=logback-access-1.6.9.pom
+outputs.5.0.length=991
+outputs.5.0.checksums.sha512=6289d3bafdd9409a535e198088bc62cfcd628d7406d57b576d74fc9e840d95903fbc6ec0a18b5ca715486b92fde1db708ce711e6e7a9b04d32f7926c6ed2b15a
