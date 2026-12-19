@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Maven Central Search
+group-id=it.mulders
+artifact-id=mcs
+version=0.11.5
+
+# source information
+source.scm.uri=scm:git:https://github.com/mthmulders/mcs.git
+source.scm.tag=v0.11.5
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.3
+
+# output
+
+outputs.0.groupId=it.mulders
+outputs.0.filename=mcs-0.11.5.pom
+outputs.0.length=24861
+outputs.0.checksums.sha512=27f763118a37ed8b6448bc025e0be13657eb2a3350a74bd9990707ff407f2bd09f198bf166a4743f998f18a32d80ef46a056ab4f0a980cf1e27f59fb0fc264e1
+
+outputs.1.groupId=it.mulders
+outputs.1.filename=mcs-0.11.5.jar
+outputs.1.length=1316839
+outputs.1.checksums.sha512=4dcaa8a8cee1707655fe80302f30e77c6163b085cb655fed7e8e19da1254060f6f97b8024fab6361bf077abbb73a06c927ddaf9c1368556f6bc459db58045f7c
+
+outputs.2.groupId=it.mulders
+outputs.2.filename=mcs-0.11.5-sources.jar
+outputs.2.length=49910
+outputs.2.checksums.sha512=5479c57b727a11051adb4ad93f0db21343abdb286f275aaf09b632df858c1d2789081fae46cab1c347baab21f69d32310e407df1382c8cf550d4429768548ff5
