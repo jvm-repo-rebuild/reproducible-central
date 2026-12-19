@@ -7,13 +7,13 @@
 
 Source code: [https://github.com/MetricsHub/wbem-java.git](https://github.com/MetricsHub/wbem-java.git)
 
-rebuilding **1 releases** of org.metricshub:wbem-java:
-- **1** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **2 releases** of org.metricshub:wbem-java:
+- **2** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.0.03](https://central.sonatype.com/artifact/org.metricshub/wbem-java/1.0.03/pom) | | | |
+| [1.0.03](https://central.sonatype.com/artifact/org.metricshub/wbem-java/1.0.03/pom) | [mvn jdk17](wbem-java-1.0.03.buildspec) | [result](wbem-java-1.0.03.buildinfo): [3 :white_check_mark: ](wbem-java-1.0.03.buildcompare) | | 1.8M |
 | [1.0.02](https://central.sonatype.com/artifact/org.metricshub/wbem-java/1.0.02/pom) | [mvn jdk17](wbem-java-1.0.02.buildspec) | [result](wbem-java-1.0.02.buildinfo): [3 :white_check_mark: ](wbem-java-1.0.02.buildcompare) | | 1.8M |
 
 <i>(size is calculated without javadoc, that has been excluded from reproducibility checks)</i>
