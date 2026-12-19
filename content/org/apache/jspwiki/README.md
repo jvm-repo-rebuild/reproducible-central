@@ -59,6 +59,7 @@ rebuilding **15 releases** of org.apache.jspwiki:jspwiki-builder:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.0.2](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.2/pom) | | | |
 | [3.0.1](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.1/pom) | [mvn jdk17 w](jspwiki-3.0.1.buildspec) | [result](jspwiki-builder-3.0.1.buildinfo): [172 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.1.buildcompare) | 2 :rotating_light: | 446M |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.0/pom) | [mvn jdk17 w](jspwiki-3.0.0.buildspec) | :x: | |
 | [2.12.6](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.6/pom) | [mvn jdk17 w](jspwiki-2.12.6.buildspec) | [result](jspwiki-builder-2.12.6.buildinfo): [154 :white_check_mark:  2 :warning:](jspwiki-builder-2.12.6.buildcompare) | 2 :recycle: | 326M |

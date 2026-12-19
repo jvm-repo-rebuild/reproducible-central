@@ -31,6 +31,7 @@ rebuilding **45 releases** of io.avaje:avaje-metrics-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [10.6](https://central.sonatype.com/artifact/io.avaje/avaje-metrics-parent/10.6/pom) | | | |
 | [10.5](https://central.sonatype.com/artifact/io.avaje/avaje-metrics-parent/10.5/pom) | [mvn jdk25](avaje-metrics-10.5.buildspec) | [result](avaje-metrics-parent-10.5.buildinfo): [36 :white_check_mark:  1 :warning:](avaje-metrics-parent-10.5.buildcompare) | 1 :rotating_light: | 442K |
 | [10.5-RC2](https://central.sonatype.com/artifact/io.avaje/avaje-metrics-parent/10.5-RC2/pom) | [mvn jdk25](avaje-metrics-10.5-RC2.buildspec) | [result](avaje-metrics-parent-10.5-RC2.buildinfo): [36 :white_check_mark:  1 :warning:](avaje-metrics-parent-10.5-RC2.buildcompare) | 1 :rotating_light: | 442K |
 | [10.5-RC1](https://central.sonatype.com/artifact/io.avaje/avaje-metrics-parent/10.5-RC1/pom) | [mvn jdk25](avaje-metrics-10.5-RC1.buildspec) | [result](avaje-metrics-parent-10.5-RC1.buildinfo): [30 :white_check_mark:  1 :warning:](avaje-metrics-parent-10.5-RC1.buildcompare) | 1 :rotating_light: | 420K |
