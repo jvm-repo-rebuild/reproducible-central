@@ -1,0 +1,57 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Archiver
+group-id=org.apache.maven
+artifact-id=maven-archiver
+version=3.7.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/apache/maven-archiver.git
+source.scm.tag=maven-archiver-3.7.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=org.apache.maven
+outputs.0.filename=maven-archiver-3.7.0.pom
+outputs.0.length=5247
+outputs.0.checksums.sha512=bee316bd26b8bbfbfd1459c2349a15285cf2349609bdc91e94eee23f6ec705e7358c5ab4f185616f698b70459449a79bb1b94ef2589dcc435303d6dffb6fba0c
+
+outputs.1.groupId=org.apache.maven
+outputs.1.filename=maven-archiver-3.7.0.jar
+outputs.1.length=29301
+outputs.1.checksums.sha512=ed4e4bf5956e573c62d468f8d53693abd39d422bf9f29fdfccd1832ac8a65314e020d5b1816c9ace3c641e07ad27677c9777ac23aebc11146d6d89819a89b901
+
+outputs.2.groupId=org.apache.maven
+outputs.2.filename=maven-archiver-3.7.0-source-release.zip
+outputs.2.length=132857
+outputs.2.checksums.sha512=f6000fdf0779bd951667d46b5d8773f81bbcb101eb9c92a0155569a374044460d93b596360317170893b81451093abe6b7cfa520d7b93cb34ed113c4972315cd
+
+outputs.3.groupId=org.apache.maven
+outputs.3.filename=maven-archiver-3.7.0-sources.jar
+outputs.3.length=26976
+outputs.3.checksums.sha512=aa6c98bc04f18bc7cb383d11028b602fb5b53896fd1c75575fdc6c9372c7017ef6cafe5bb85ffdabca7cbda7293e77dd26d4f1599eaf32862392a9f21ca2341f
+
+outputs.4.groupId=org.apache.maven
+outputs.4.filename=maven-archiver-3.7.0-cyclonedx.xml
+outputs.4.length=112555
+outputs.4.checksums.sha512=8b4c6eaad3ffdb35636e8265b2801b47a33c9313f18ba9271359a863b3b602fa13fe81e500843ef2f2f98d3c134550e92cf0c7b9127c26d84763a55c17074837
+
+outputs.5.groupId=org.apache.maven
+outputs.5.filename=maven-archiver-3.7.0-cyclonedx.json
+outputs.5.length=122428
+outputs.5.checksums.sha512=ac4ee88dc38e06f5e05d7e45d39acc2c96a013dd3703e3ba8713a89a35df1503bfacd1e447b4170b1c1306f025c3e4b622b36d2cd833f37041a3a783087abc23
