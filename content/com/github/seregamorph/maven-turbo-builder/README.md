@@ -22,6 +22,7 @@ rebuilding **19 releases** of com.github.seregamorph:maven-turbo-builder:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.8](https://central.sonatype.com/artifact/com.github.seregamorph/maven-turbo-builder/1.8/pom) | | | |
 | [1.7](https://central.sonatype.com/artifact/com.github.seregamorph/maven-turbo-builder/1.7/pom) | [mvn jdk21](maven-turbo-builder-1.7.buildspec) | [result](maven-turbo-builder-1.7.buildinfo): [3 :white_check_mark: ](maven-turbo-builder-1.7.buildcompare) | | 67K |
 | [1.6](https://central.sonatype.com/artifact/com.github.seregamorph/maven-turbo-builder/1.6/pom) | [mvn jdk21](maven-turbo-builder-1.6.buildspec) | [result](maven-turbo-builder-1.6.buildinfo): [3 :white_check_mark: ](maven-turbo-builder-1.6.buildcompare) | | 66K |
 | [1.5](https://central.sonatype.com/artifact/com.github.seregamorph/maven-turbo-builder/1.5/pom) | [mvn jdk21](maven-turbo-builder-1.5.buildspec) | [result](maven-turbo-builder-1.5.buildinfo): [3 :white_check_mark: ](maven-turbo-builder-1.5.buildcompare) | | 65K |

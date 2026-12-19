@@ -14,6 +14,7 @@ rebuilding **41 releases** of io.cucumber:gherkin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [43.1.2](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.2/pom) | | | |
 | [43.1.1](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.1/pom) | [mvn jdk21](gherkin-43.1.1.buildspec) | [result](gherkin-43.1.1.buildinfo): [3 :white_check_mark: ](gherkin-43.1.1.buildcompare) | | 321K |
 | [43.1.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.0/pom) | [mvn jdk21](gherkin-43.1.0.buildspec) | [result](gherkin-43.1.0.buildinfo): [3 :white_check_mark: ](gherkin-43.1.0.buildcompare) | | 321K |
 | [43.0.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.0.0/pom) | [mvn jdk21](gherkin-43.0.0.buildspec) | [result](gherkin-43.0.0.buildinfo): [3 :white_check_mark: ](gherkin-43.0.0.buildcompare) | | 314K |
