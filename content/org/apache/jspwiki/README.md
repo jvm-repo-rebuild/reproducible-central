@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/apache/jspwiki.git](https://github.com/apache/jspwiki.git)
 
-<details><summary>This project defines 41 modules:</summary>
+<details><summary>This project defines 42 modules:</summary>
 
 * [org.apache.jspwiki.it:jspwiki-it-builder](https://central.sonatype.com/artifact/org.apache.jspwiki.it/jspwiki-it-builder/overview)
 * [org.apache.jspwiki.it:jspwiki-it-test-cma](https://central.sonatype.com/artifact/org.apache.jspwiki.it/jspwiki-it-test-cma/overview)
@@ -39,6 +39,7 @@ Source code: [https://github.com/apache/jspwiki.git](https://github.com/apache/j
 * [org.apache.jspwiki:jspwiki-event](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-event/overview)
 * [org.apache.jspwiki:jspwiki-http](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-http/overview)
 * [org.apache.jspwiki:jspwiki-https-enabler](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-https-enabler/overview)
+* [org.apache.jspwiki:jspwiki-installers](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-installers/overview)
 * [org.apache.jspwiki:jspwiki-kendra-searchprovider](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-kendra-searchprovider/overview)
 * [org.apache.jspwiki:jspwiki-main](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-main/overview)
 * [org.apache.jspwiki:jspwiki-markdown](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-markdown/overview)
@@ -52,14 +53,14 @@ Source code: [https://github.com/apache/jspwiki.git](https://github.com/apache/j
 * [org.apache.jspwiki:jspwiki-wysiwyg](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-wysiwyg/overview)
 </details>
 
-rebuilding **15 releases** of org.apache.jspwiki:jspwiki-builder:
+rebuilding **16 releases** of org.apache.jspwiki:jspwiki-builder:
 - **1** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 14 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 5, 3 had all their differences removed :recycle:, 2 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 15 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 6, 3 had all their differences removed :recycle:, 3 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.0.2](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.2/pom) | | | |
+| [3.0.2](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.2/pom) | [mvn jdk17](jspwiki-3.0.2.buildspec) | [result](jspwiki-builder-3.0.2.buildinfo): [175 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.2.buildcompare) | 1 :rotating_light: 1 :no_entry_sign: | 554M |
 | [3.0.1](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.1/pom) | [mvn jdk17 w](jspwiki-3.0.1.buildspec) | [result](jspwiki-builder-3.0.1.buildinfo): [172 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.1.buildcompare) | 2 :rotating_light: | 446M |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.0/pom) | [mvn jdk17 w](jspwiki-3.0.0.buildspec) | :x: | |
 | [2.12.6](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.6/pom) | [mvn jdk17 w](jspwiki-2.12.6.buildspec) | [result](jspwiki-builder-2.12.6.buildinfo): [154 :white_check_mark:  2 :warning:](jspwiki-builder-2.12.6.buildcompare) | 2 :recycle: | 326M |
