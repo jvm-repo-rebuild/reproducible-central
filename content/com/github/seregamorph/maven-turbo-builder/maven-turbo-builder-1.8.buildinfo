@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=maven-turbo-builder
+group-id=com.github.seregamorph
+artifact-id=maven-turbo-builder
+version=1.8
+
+# source information
+source.scm.uri=scm:git:git@github.com:maven-turbo-reactor/maven-turbo-builder.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=com.github.seregamorph
+outputs.0.filename=maven-turbo-builder-1.8.pom
+outputs.0.length=2477
+outputs.0.checksums.sha512=107aabdd1fba3cfa48d3c2299eb68ae6cd593cc197646ccaa27c6ad4697889f7ad677b30d96e13c5d4fca23456bcc5a45d92ff83f6d57e66895376d612110097
+
+outputs.1.groupId=com.github.seregamorph
+outputs.1.filename=maven-turbo-builder-1.8.jar
+outputs.1.length=44663
+outputs.1.checksums.sha512=f55235878828ac45c40cc95bc587eeeade8a09241b5ab942c55e598bd129b0468b0594b7c2b788a079052f2d338d727198b9bae51b385fa4e57190f88a7fb6ba
+
+outputs.2.groupId=com.github.seregamorph
+outputs.2.filename=maven-turbo-builder-1.8-sources.jar
+outputs.2.length=25566
+outputs.2.checksums.sha512=85ea79b45aafa9e68510423e354a4123550ed7a0c1adc9f0e1ab70a3b905911edd0eb78a4254eb04a430dd8b16139d9b621dc461c11a6c5b33f8adc80c4d56b0
