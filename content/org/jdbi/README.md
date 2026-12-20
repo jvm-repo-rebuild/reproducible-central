@@ -56,13 +56,13 @@ Source code: [https://github.com/jdbi/jdbi.git](https://github.com/jdbi/jdbi.git
 * [org.jdbi:jdbi3-vavr](https://central.sonatype.com/artifact/org.jdbi/jdbi3-vavr/overview)
 </details>
 
-rebuilding **22 releases** of org.jdbi.internal:jdbi3-root:
-- **12** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **23 releases** of org.jdbi.internal:jdbi3-root:
+- **13** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 10 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.56.0](https://central.sonatype.com/artifact/org.jdbi.internal/jdbi3-root/3.56.0/pom) | | | |
+| [3.56.0](https://central.sonatype.com/artifact/org.jdbi.internal/jdbi3-root/3.56.0/pom) | [mvn jdk27](jdbi3-root-3.56.0.buildspec) | [result](jdbi3-parent-3.56.0.buildinfo): [185 :white_check_mark: ](jdbi3-parent-3.56.0.buildcompare) | | 30M |
 | [3.55.0](https://central.sonatype.com/artifact/org.jdbi.internal/jdbi3-root/3.55.0/pom) | [mvn jdk25](jdbi3-root-3.55.0.buildspec) | [result](jdbi3-parent-3.55.0.buildinfo): [185 :white_check_mark: ](jdbi3-parent-3.55.0.buildcompare) | | 30M |
 | [3.54.0](https://central.sonatype.com/artifact/org.jdbi.internal/jdbi3-root/3.54.0/pom) | [mvn jdk26](jdbi3-root-3.54.0.buildspec) | [result](jdbi3-parent-3.54.0.buildinfo): [162 :white_check_mark: ](jdbi3-parent-3.54.0.buildcompare) | | 6.2M |
 | [3.53.0](https://central.sonatype.com/artifact/org.jdbi.internal/jdbi3-root/3.53.0/pom) | [mvn jdk26](jdbi3-root-3.53.0.buildspec) | [result](jdbi3-parent-3.53.0.buildinfo): [162 :white_check_mark: ](jdbi3-parent-3.53.0.buildcompare) | | 6.1M |
