@@ -1,0 +1,52 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Jakarta Activation API
+group-id=jakarta.activation
+artifact-id=jakarta.activation-api
+version=2.2.0-M3
+
+# source information
+source.scm.uri=scm:git:ssh://git@github.com/jakartaee/jaf-api.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=jakarta.activation
+outputs.0.filename=jakarta.activation-api-2.2.0-M3.pom
+outputs.0.length=18568
+outputs.0.checksums.sha512=383bba0def2c97458c0165bacdfb619c25416d69e76a809bce52e0f52e51b252c3ea458d46b6c6c1909f4fba28b8cd4ec490b65a5377073e3ffc0e8599724e7c
+
+outputs.1.groupId=jakarta.activation
+outputs.1.filename=jakarta.activation-api-2.2.0-M3.jar
+outputs.1.length=59982
+outputs.1.checksums.sha512=52f77d71563d2bff00b06fec8d2de1d1422b819bec7b574c8c6849b579ab293727685828bb512ceee3ad756d86e1699d1526c1ee703b682c752c145eac2149a2
+
+outputs.2.groupId=jakarta.activation
+outputs.2.filename=jakarta.activation-api-2.2.0-M3-sources.jar
+outputs.2.length=58978
+outputs.2.checksums.sha512=87622008d44ac683f97c36f502eb35b0743bd525f8ef870b83410c61223cd8dd5b8a97a4deee1676bca2408d9291352e9e2e4e77b184b3913f452468cc55f2a0
+
+outputs.3.groupId=jakarta.activation
+outputs.3.filename=jakarta.activation-api-2.2.0-M3-cyclonedx.xml
+outputs.3.length=2811
+outputs.3.checksums.sha512=14be69816e693c9feb45878ecd626a6db0815f2148e678608af57237c71ea92c3216dfed24ab8d3cda95c44586cfe5b6d0044125890d498ab140f9d01ab20589
+
+outputs.4.groupId=jakarta.activation
+outputs.4.filename=jakarta.activation-api-2.2.0-M3-cyclonedx.json
+outputs.4.length=3161
+outputs.4.checksums.sha512=9e9a3fc0058ac3c52dd08a0e5cbdb51b4efb231d2df55478dcb51d32a8cc1e34b95aa0df9b0493e7764d31a1dc190480a4b45a16f511fd651bba5ad742479034
