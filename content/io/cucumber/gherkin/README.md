@@ -7,14 +7,14 @@
 
 Source code: [https://github.com/cucumber/gherkin.git](https://github.com/cucumber/gherkin.git)
 
-rebuilding **41 releases** of io.cucumber:gherkin:
-- **37** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **42 releases** of io.cucumber:gherkin:
+- **38** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 4 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 4, 0 had all their differences removed :recycle:, 4 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [43.1.2](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.2/pom) | | | |
+| [43.1.2](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.2/pom) | [mvn jdk21](gherkin-43.1.2.buildspec) | [result](gherkin-43.1.2.buildinfo): [3 :white_check_mark: ](gherkin-43.1.2.buildcompare) | | 321K |
 | [43.1.1](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.1/pom) | [mvn jdk21](gherkin-43.1.1.buildspec) | [result](gherkin-43.1.1.buildinfo): [3 :white_check_mark: ](gherkin-43.1.1.buildcompare) | | 321K |
 | [43.1.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.1.0/pom) | [mvn jdk21](gherkin-43.1.0.buildspec) | [result](gherkin-43.1.0.buildinfo): [3 :white_check_mark: ](gherkin-43.1.0.buildcompare) | | 321K |
 | [43.0.0](https://central.sonatype.com/artifact/io.cucumber/gherkin/43.0.0/pom) | [mvn jdk21](gherkin-43.0.0.buildspec) | [result](gherkin-43.0.0.buildinfo): [3 :white_check_mark: ](gherkin-43.0.0.buildcompare) | | 314K |
