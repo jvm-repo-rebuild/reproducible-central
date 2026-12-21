@@ -1,0 +1,52 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Sling Discovery Standalone Implementation
+group-id=org.apache.sling
+artifact-id=org.apache.sling.discovery.standalone
+version=1.0.6
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/sling-org-apache-sling-discovery-standalone.git
+source.scm.tag=org.apache.sling.discovery.standalone-1.0.6
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=org.apache.sling
+outputs.0.filename=org.apache.sling.discovery.standalone-1.0.6.pom
+outputs.0.length=3710
+outputs.0.checksums.sha512=26ec498e5fae1af951b8e91113638c88dc3976b97f0315b32993919d22dfa299dd57426e8df8195a994e84eab1ed6063d54b818d7b8adf4c798e273f569a62dc
+
+outputs.1.groupId=org.apache.sling
+outputs.1.filename=org.apache.sling.discovery.standalone-1.0.6.jar
+outputs.1.length=18904
+outputs.1.checksums.sha512=f624fe99cb5ea7ad7d8891f708b9882913eaec5ee5c47c4ca39c1d253fc9df04cae3bec291d55e3bb995e4fe61a9789f5239d9358f698e860efe2df8de9d4e19
+
+outputs.2.groupId=org.apache.sling
+outputs.2.filename=org.apache.sling.discovery.standalone-1.0.6-source-release.zip
+outputs.2.length=29022
+outputs.2.checksums.sha512=da07b3c9afa2fe0d83a2f7ace2ce96232b27fb69e2cdc74cb9f9d13b369416c6c9b0ff7240a4eb6909841b55eb17deed0bead8d0dd56c5aa8dda5398b38736be
+
+outputs.3.groupId=org.apache.sling
+outputs.3.filename=org.apache.sling.discovery.standalone-1.0.6-sources.jar
+outputs.3.length=15864
+outputs.3.checksums.sha512=654b43922e59ae975e0d7d923af5be15e500b17fcfe324f50f963820849d46a0d801c0619b04163da9903e132519bc3fb5fadd9461e7eb7608565a9bbe339755
+
+outputs.4.groupId=org.apache.sling
+outputs.4.filename=org.apache.sling.discovery.standalone-1.0.6-sources.jar
+outputs.4.length=15864
+outputs.4.checksums.sha512=654b43922e59ae975e0d7d923af5be15e500b17fcfe324f50f963820849d46a0d801c0619b04163da9903e132519bc3fb5fadd9461e7eb7608565a9bbe339755
