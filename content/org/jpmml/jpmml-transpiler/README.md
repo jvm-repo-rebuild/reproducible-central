@@ -15,14 +15,14 @@ Source code: [https://github.com/jpmml/jpmml-transpiler.git](https://github.com/
 * [org.jpmml:pmml-transpiler-example](https://central.sonatype.com/artifact/org.jpmml/pmml-transpiler-example/overview)
 </details>
 
-rebuilding **18 releases** of org.jpmml:jpmml-transpiler:
+rebuilding **19 releases** of org.jpmml:jpmml-transpiler:
 - **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 12 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 9, 9 had all their differences removed :recycle:
+- 13 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 10, 10 had all their differences removed :recycle:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.5.3](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.3/pom) | | | |
+| [1.5.3](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.3/pom) | [mvn jdk11](jpmml-transpiler-1.5.3.buildspec) | [result](jpmml-transpiler-1.5.3.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.3.buildcompare) | 3 :recycle: | 312K |
 | [1.5.2](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.2/pom) | [mvn jdk11](jpmml-transpiler-1.5.2.buildspec) | [result](jpmml-transpiler-1.5.2.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.2.buildcompare) | 3 :recycle: | 298K |
 | [1.5.1](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.1/pom) | [mvn jdk11](jpmml-transpiler-1.5.1.buildspec) | [result](jpmml-transpiler-1.5.1.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.1.buildcompare) | 3 :recycle: | 276K |
 | [1.5.0](https://central.sonatype.com/artifact/org.jpmml/jpmml-transpiler/1.5.0/pom) | [mvn jdk11](jpmml-transpiler-1.5.0.buildspec) | [result](jpmml-transpiler-1.5.0.buildinfo): [4 :white_check_mark:  3 :warning:](jpmml-transpiler-1.5.0.buildcompare) | 3 :recycle: | 276K |
