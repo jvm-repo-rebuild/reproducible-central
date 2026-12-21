@@ -24,6 +24,7 @@ rebuilding **57 releases** of com.flowlogix:flowlogix:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [11.9.1](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.9.1/pom) | | | |
 | [11.9](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.9/pom) | [mvn jdk27](flowlogix-11.9.buildspec) | [result](flowlogix-11.9.buildinfo): [16 :white_check_mark: ](flowlogix-11.9.buildcompare) | | 1.3M |
 | [11.8](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.8/pom) | [mvn jdk27](flowlogix-11.8.buildspec) | [result](flowlogix-11.8.buildinfo): [16 :white_check_mark: ](flowlogix-11.8.buildcompare) | | 1.2M |
 | [11.7.7](https://central.sonatype.com/artifact/com.flowlogix/flowlogix/11.7.7/pom) | [mvn jdk27](flowlogix-11.7.7.buildspec) | [result](flowlogix-11.7.7.buildinfo): [16 :white_check_mark: ](flowlogix-11.7.7.buildcompare) | | 1.2M |
