@@ -1,0 +1,58 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Tooling ATR Maven Plugin
+group-id=org.apache.tooling
+artifact-id=atr-maven-plugin
+version=1.0.0-beta-2
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/tooling-atr-maven-plugin.git
+source.scm.tag=atr-maven-plugin-1.0.0-beta-2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.apache.tooling
+outputs.0.filename=atr-maven-plugin-1.0.0-beta-2.pom
+outputs.0.length=19477
+outputs.0.checksums.sha512=e37866a03101a76ab28de852d2f6b036ecb64a4dbcc77a3dd12b2c1189d175415e2b31d21a5c251d2c733ac20eb5a4f79ba8858cc864f43c117421c2e9a5700f
+
+outputs.1.groupId=org.apache.tooling
+outputs.1.filename=atr-maven-plugin-1.0.0-beta-2.jar
+outputs.1.length=53498
+outputs.1.checksums.sha512=3b639ed0bb2cc8abda326b663d2e2365709d0f8abd6fe443c621b0ac6e10aa55bd509af35035fd5e781bd198530203c7bf5e098c31efae65672e1f94c4f1d747
+
+outputs.2.groupId=org.apache.tooling
+outputs.2.filename=atr-maven-plugin-1.0.0-beta-2-source-release.zip
+outputs.2.length=98885
+outputs.2.checksums.sha512=2fbb9288580d90cd7445d4debf482ff2e77c8a861b25792d53e8a300afd4131c5ff3bc973d16721945a403a9dc329ae74db3d457de2d146ee6a65f92e16721ed
+
+outputs.3.groupId=org.apache.tooling
+outputs.3.filename=atr-maven-plugin-1.0.0-beta-2-sources.jar
+outputs.3.length=35378
+outputs.3.checksums.sha512=e89b96d20b268acb4b0595ff401cb402a34581c378cfcd032b9fa889cd69721059406e8d707e003593be786d7f702957523229f14ce59df18d385a7b22f7867a
+
+outputs.4.groupId=org.apache.tooling
+outputs.4.filename=atr-maven-plugin-1.0.0-beta-2-tests.jar
+outputs.4.length=9451
+outputs.4.checksums.sha512=a487ce49e6e094fdddd41a7b0349148909238daefe65ed74effa73f7df5e80c2bec27ea12cd97ac426c3bf8ae2d9e8d38394aa2e0fdd67ab40a3e62b9f31d2bc
+
+outputs.5.groupId=org.apache.tooling
+outputs.5.filename=atr-maven-plugin-1.0.0-beta-2-cyclonedx.json
+outputs.5.length=159098
+outputs.5.checksums.sha512=b6542df4c13c05c3c2f894c210c700d0e0bd91539093752cd569da6149a3cb1dacd8e18aa6fcae6d50fa3af261d3ed4045281bbaf889c75bfe15dfd237ac14e4
