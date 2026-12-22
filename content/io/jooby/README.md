@@ -99,8 +99,8 @@ Source code: [https://github.com/jooby-project/jooby.git](https://github.com/joo
 * [io.jooby:tests](https://central.sonatype.com/artifact/io.jooby/tests/overview)
 </details>
 
-rebuilding **91 releases** of io.jooby:jooby:
-- **38** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **92 releases** of io.jooby:jooby:
+- **39** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 53 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 6, 0 had all their differences removed :recycle:, 6 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
@@ -135,7 +135,7 @@ rebuilding **91 releases** of io.jooby:jooby:
 | [4.0.2](https://central.sonatype.com/artifact/io.jooby/jooby/4.0.2/pom) | [mvn jdk21](jooby-4.0.2.buildspec) | [result](jooby-project-4.0.2.buildinfo): [174 :white_check_mark: ](jooby-project-4.0.2.buildcompare) | | 13M |
 | [4.0.1](https://central.sonatype.com/artifact/io.jooby/jooby/4.0.1/pom) | [mvn jdk21](jooby-4.0.1.buildspec) | [result](jooby-project-4.0.1.buildinfo): [174 :white_check_mark: ](jooby-project-4.0.1.buildcompare) | | 13M |
 | [4.0.0](https://central.sonatype.com/artifact/io.jooby/jooby/4.0.0/pom) | [mvn jdk21](jooby-4.0.0.buildspec) | [result](jooby-project-4.0.0.buildinfo): [174 :white_check_mark: ](jooby-project-4.0.0.buildcompare) | | 13M |
-| [3.14.0](https://central.sonatype.com/artifact/io.jooby/jooby/3.14.0/pom) | | | |
+| [3.14.0](https://central.sonatype.com/artifact/io.jooby/jooby/3.14.0/pom) | [mvn jdk17](jooby-3.14.0.buildspec) | [result](jooby-project-3.14.0.buildinfo): [174 :white_check_mark: ](jooby-project-3.14.0.buildcompare) | | 14M |
 | [3.13.0](https://central.sonatype.com/artifact/io.jooby/jooby/3.13.0/pom) | [mvn jdk17](jooby-3.13.0.buildspec) | [result](jooby-project-3.13.0.buildinfo): [172 :white_check_mark:  2 :warning:](jooby-project-3.13.0.buildcompare) | 2 :rotating_light: | 14M |
 | [3.12.0](https://central.sonatype.com/artifact/io.jooby/jooby/3.12.0/pom) | [mvn jdk17](jooby-3.12.0.buildspec) | [result](jooby-project-3.12.0.buildinfo): [174 :white_check_mark: ](jooby-project-3.12.0.buildcompare) | | 14M |
 | [3.11.10](https://central.sonatype.com/artifact/io.jooby/jooby/3.11.10/pom) | [mvn jdk17](jooby-3.11.10.buildspec) | [result](jooby-project-3.11.10.buildinfo): [174 :white_check_mark: ](jooby-project-3.11.10.buildcompare) | | 14M |
