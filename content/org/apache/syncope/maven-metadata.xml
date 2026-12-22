@@ -3,8 +3,8 @@
   <groupId>org.apache.syncope</groupId>
   <artifactId>syncope</artifactId>
   <versioning>
-    <latest>4.1.4</latest>
-    <release>4.1.4</release>
+    <latest>4.2.0</latest>
+    <release>4.2.0</release>
     <versions>
       <version>1.0.0-RC1-incubating</version>
       <version>1.0.0-RC2-incubating</version>
@@ -116,7 +116,9 @@
       <version>4.1.2</version>
       <version>4.1.3</version>
       <version>4.1.4</version>
+      <version>4.1.5</version>
+      <version>4.2.0</version>
     </versions>
-    <lastUpdated>20261102123029</lastUpdated>
+    <lastUpdated>20261221120058</lastUpdated>
   </versioning>
 </metadata>

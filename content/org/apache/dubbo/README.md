@@ -205,6 +205,7 @@ rebuilding **86 releases** of org.apache.dubbo:dubbo:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.3.8](https://central.sonatype.com/artifact/org.apache.dubbo/dubbo/3.3.8/pom) | | | |
 | [3.3.7](https://central.sonatype.com/artifact/org.apache.dubbo/dubbo/3.3.7/pom) | [mvn jdk25](dubbo-3.3.7.buildspec) | [result](dubbo-parent-3.3.7.buildinfo): [266 :white_check_mark:  2 :warning:](dubbo-parent-3.3.7.buildcompare) | 1 :recycle: 1 :rotating_light: | 52M |
 | [3.3.6](https://central.sonatype.com/artifact/org.apache.dubbo/dubbo/3.3.6/pom) | [mvn jdk21](dubbo-3.3.6.buildspec) | [result](dubbo-parent-3.3.6.buildinfo): [257 :white_check_mark:  2 :warning:](dubbo-parent-3.3.6.buildcompare) | 1 :recycle: 1 :rotating_light: | 51M |
 | [3.3.5](https://central.sonatype.com/artifact/org.apache.dubbo/dubbo/3.3.5/pom) | [mvn jdk21](dubbo-3.3.5.buildspec) | [result](dubbo-parent-3.3.5.buildinfo): [253 :white_check_mark: ](dubbo-parent-3.3.5.buildcompare) | | 50M |

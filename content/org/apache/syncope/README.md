@@ -178,6 +178,8 @@ rebuilding **38 releases** of org.apache.syncope:syncope:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.2.0](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.2.0/pom) | | | |
+| [4.1.5](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.5/pom) | | | |
 | [4.1.4](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.4/pom) | [mvn jdk21](syncope-4.1.4.buildspec) | [result](syncope-4.1.4.buildinfo): [487 :white_check_mark:  24 :warning:](syncope-4.1.4.buildcompare) | 2 :rotating_light: 22 :no_entry_sign: | 516M |
 | [4.1.3](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.3/pom) | [mvn jdk21](syncope-4.1.3.buildspec) | [result](syncope-4.1.3.buildinfo): [510 :white_check_mark:  1 :warning:](syncope-4.1.3.buildcompare) [:memo:](https://github.com/apache/syncope/pull/1533) | 1 :rotating_light: | 516M |
 | [4.1.2](https://central.sonatype.com/artifact/org.apache.syncope/syncope/4.1.2/pom) | [mvn jdk21](syncope-4.1.2.buildspec) | [result](syncope-4.1.2.buildinfo): [510 :white_check_mark:  1 :warning:](syncope-4.1.2.buildcompare) | 1 :rotating_light: | 479M |
