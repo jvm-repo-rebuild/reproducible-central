@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/jooby-project/jooby.git](https://github.com/jooby-project/jooby.git)
 
-<details><summary>This project defines 87 modules:</summary>
+<details><summary>This project defines 88 modules:</summary>
 
 * [io.jooby:jooby](https://central.sonatype.com/artifact/io.jooby/jooby/overview)
 * [io.jooby:jooby-apt](https://central.sonatype.com/artifact/io.jooby/jooby-apt/overview)
@@ -72,6 +72,7 @@ Source code: [https://github.com/jooby-project/jooby.git](https://github.com/joo
 * [io.jooby:jooby-pebble](https://central.sonatype.com/artifact/io.jooby/jooby-pebble/overview)
 * [io.jooby:jooby-project](https://central.sonatype.com/artifact/io.jooby/jooby-project/overview)
 * [io.jooby:jooby-quartz](https://central.sonatype.com/artifact/io.jooby/jooby-quartz/overview)
+* [io.jooby:jooby-rainbowgum](https://central.sonatype.com/artifact/io.jooby/jooby-rainbowgum/overview)
 * [io.jooby:jooby-reactor](https://central.sonatype.com/artifact/io.jooby/jooby-reactor/overview)
 * [io.jooby:jooby-redis](https://central.sonatype.com/artifact/io.jooby/jooby-redis/overview)
 * [io.jooby:jooby-redoc](https://central.sonatype.com/artifact/io.jooby/jooby-redoc/overview)
@@ -98,14 +99,14 @@ Source code: [https://github.com/jooby-project/jooby.git](https://github.com/joo
 * [io.jooby:tests](https://central.sonatype.com/artifact/io.jooby/tests/overview)
 </details>
 
-rebuilding **90 releases** of io.jooby:jooby:
-- **37** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **91 releases** of io.jooby:jooby:
+- **38** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 53 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 6, 0 had all their differences removed :recycle:, 6 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [4.7.0](https://central.sonatype.com/artifact/io.jooby/jooby/4.7.0/pom) | | | |
+| [4.7.0](https://central.sonatype.com/artifact/io.jooby/jooby/4.7.0/pom) | [mvn jdk21](jooby-4.7.0.buildspec) | [result](jooby-project-4.7.0.buildinfo): [243 :white_check_mark: ](jooby-project-4.7.0.buildcompare) | | 15M |
 | [4.6.0](https://central.sonatype.com/artifact/io.jooby/jooby/4.6.0/pom) | [mvn jdk21](jooby-4.6.0.buildspec) | [result](jooby-project-4.6.0.buildinfo): [240 :white_check_mark: ](jooby-project-4.6.0.buildcompare) | | 15M |
 | [4.5.4](https://central.sonatype.com/artifact/io.jooby/jooby/4.5.4/pom) | [mvn jdk21](jooby-4.5.4.buildspec) | [result](jooby-project-4.5.4.buildinfo): [240 :white_check_mark: ](jooby-project-4.5.4.buildcompare) | | 14M |
 | [4.5.3](https://central.sonatype.com/artifact/io.jooby/jooby/4.5.3/pom) | [mvn jdk21](jooby-4.5.3.buildspec) | [result](jooby-project-4.5.3.buildinfo): [240 :white_check_mark: ](jooby-project-4.5.3.buildcompare) | | 14M |
