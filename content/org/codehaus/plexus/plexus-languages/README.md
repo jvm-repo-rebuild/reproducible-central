@@ -19,6 +19,7 @@ rebuilding **16 releases** of org.codehaus.plexus:plexus-languages:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.9.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.9.0/pom) | | | |
 | [1.8.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.8.0/pom) | [mvn jdk21](plexus-languages-1.8.0.buildspec) | [result](plexus-java-1.8.0.buildinfo): [5 :white_check_mark: ](plexus-java-1.8.0.buildcompare) | | 617K |
 | [1.7.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.7.1/pom) | [mvn jdk21](plexus-languages-1.7.1.buildspec) | [result](plexus-java-1.7.1.buildinfo): [5 :white_check_mark: ](plexus-java-1.7.1.buildcompare) | | 605K |
 | [1.7.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.7.0/pom) | [mvn jdk25](plexus-languages-1.7.0.buildspec) | [result](plexus-java-1.7.0.buildinfo): [5 :white_check_mark: ](plexus-java-1.7.0.buildcompare) | | 605K |
