@@ -7,25 +7,29 @@
 
 Source code: [https://github.com/cuioss/cui-parent-pom.git](https://github.com/cuioss/cui-parent-pom.git)
 
-<details><summary>This project defines 8 modules:</summary>
+<details><summary>This project defines 12 modules:</summary>
 
 * [de.cuioss:cui-java-bom](https://central.sonatype.com/artifact/de.cuioss/cui-java-bom/overview)
 * [de.cuioss:cui-java-parent](https://central.sonatype.com/artifact/de.cuioss/cui-java-parent/overview)
 * [de.cuioss:cui-parent-pom](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/overview)
 * [de.cuioss:cui-quarkus-parent](https://central.sonatype.com/artifact/de.cuioss/cui-quarkus-parent/overview)
+* [de.cuioss:jakarta-ee-bom](https://central.sonatype.com/artifact/de.cuioss/jakarta-ee-bom/overview)
+* [de.cuioss:jakarta-ee-orthogonal](https://central.sonatype.com/artifact/de.cuioss/jakarta-ee-orthogonal/overview)
+* [de.cuioss:jakarta-ee-parent](https://central.sonatype.com/artifact/de.cuioss/jakarta-ee-parent/overview)
 * [de.cuioss:java-ee-10-bom](https://central.sonatype.com/artifact/de.cuioss/java-ee-10-bom/overview)
 * [de.cuioss:java-ee-bom](https://central.sonatype.com/artifact/de.cuioss/java-ee-bom/overview)
 * [de.cuioss:java-ee-orthogonal](https://central.sonatype.com/artifact/de.cuioss/java-ee-orthogonal/overview)
+* [de.cuioss:microprofile-bom](https://central.sonatype.com/artifact/de.cuioss/microprofile-bom/overview)
 * [de.cuioss:quarkus-bom](https://central.sonatype.com/artifact/de.cuioss/quarkus-bom/overview)
 </details>
 
-rebuilding **75 releases** of de.cuioss:cui-parent-pom:
-- **69** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **76 releases** of de.cuioss:cui-parent-pom:
+- **70** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 6 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.2.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.2.0/pom) | | | |
+| [2.2.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.2.0/pom) | [mvn jdk25](cui-parent-pom-2.2.0.buildspec) | [result](cui-parent-pom-2.2.0.buildinfo): [9 :white_check_mark: ](cui-parent-pom-2.2.0.buildcompare) | | 106K |
 | [2.1.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.1.0/pom) | | | |
 | [2.0.2](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.2/pom) | | | |
 | [2.0.1](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.1/pom) | | | |
