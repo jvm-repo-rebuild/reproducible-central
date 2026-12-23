@@ -1,0 +1,89 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=atom-jaxb-parent
+group-id=fr.vidal.oss
+artifact-id=atom-jaxb-parent
+version=2.3.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:softwarevidal/atom-jaxb.git
+source.scm.tag=v2.3.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.30
+java.vendor=Azul Systems, Inc.
+os.name=Mac OS X
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.0.4
+mvn.aggregate.artifact-id=atom-woodstox
+
+# aggregated output
+
+outputs.0.coordinates=fr.vidal.oss:atom-jaxb-parent
+
+outputs.0.0.groupId=fr.vidal.oss
+outputs.0.0.filename=atom-jaxb-parent-2.3.0.pom
+outputs.0.0.length=10954
+outputs.0.0.checksums.sha512=29eeb31da8eb9d3527bab754b2476775c93593106a2f064430443f7578134b661a9b2c43551f26ec1250416520e43beb40d263475b65183282b81693a69d3969
+
+outputs.1.coordinates=fr.vidal.oss:atom-model
+
+outputs.1.0.groupId=fr.vidal.oss
+outputs.1.0.filename=atom-model-2.3.0.pom
+outputs.1.0.length=3282
+outputs.1.0.checksums.sha512=3a49feb84a9501bb5f3b8659bf5f93c9b33493114bb9c61317df848649d502da8904edd2f62be49352d473c2a35d5a1049dc8aa0a8aea9df37a47999c4724b53
+
+outputs.1.1.groupId=fr.vidal.oss
+outputs.1.1.filename=atom-model-2.3.0.jar
+outputs.1.1.length=55179
+outputs.1.1.checksums.sha512=af8fa76b4eaa7da5bdc5308821b135d2a5c8b77d24a04d37ce0bb4c49251a768be3fafa08e0762be4c7b96b58a6b0e5ed1c4a8d7c67ce553676da03b67e2641b
+
+outputs.1.2.groupId=fr.vidal.oss
+outputs.1.2.filename=atom-model-2.3.0-sources.jar
+outputs.1.2.length=23156
+outputs.1.2.checksums.sha512=35a354b14e4e1e16cfc61bbcfa83a349eba67883af945ed64a9d322843fe0467e1eef9ff02c8da6d0325ca98645998e4362efb1ded7cfcaf69414ebbf9c12a4d
+
+outputs.1.3.groupId=fr.vidal.oss
+outputs.1.3.filename=atom-model-2.3.0-tests.jar
+outputs.1.3.length=65744
+outputs.1.3.checksums.sha512=5f31d80a16f4f5cb1efaa278145be72cde879e7cbb8987125ce7cd3817a0a7767dc5f4aeb03d6fdec2ea75b9a30a91b2561ac4752a8538d4c793c707eae0db45
+
+outputs.2.coordinates=fr.vidal.oss:atom-jaxb
+
+outputs.2.0.groupId=fr.vidal.oss
+outputs.2.0.filename=atom-jaxb-2.3.0.pom
+outputs.2.0.length=2932
+outputs.2.0.checksums.sha512=ce2fc0d0973ccdc0dd3d1a8e8eab9281dbea6c2db80a1a510d68b80a0ffa58dfc4ec35b9520dfa7589e0678817cd10b1bc7ccbf098dce5a683adb9c606b89dca
+
+outputs.2.1.groupId=fr.vidal.oss
+outputs.2.1.filename=atom-jaxb-2.3.0.jar
+outputs.2.1.length=10347
+outputs.2.1.checksums.sha512=aa6e0b5a3019b1aadebdc8ecea5c000e7bcb98d7eb6fdce2cd7ed6a18b32c0995208289dc74ddb4b153d70058d1c7c48672969ce4439d47798190fb209053267
+
+outputs.2.2.groupId=fr.vidal.oss
+outputs.2.2.filename=atom-jaxb-2.3.0-sources.jar
+outputs.2.2.length=6099
+outputs.2.2.checksums.sha512=0eff6df9d4b8dd39b7b1fa327529b6f8b59d4a935b7dc0905673c7b55a766d6a6088bd1202483b3535dc96a3d9453a59429da40d79d02e4c744281fed628300a
+
+outputs.3.coordinates=fr.vidal.oss:atom-woodstox
+
+outputs.3.0.groupId=fr.vidal.oss
+outputs.3.0.filename=atom-woodstox-2.3.0.pom
+outputs.3.0.length=2327
+outputs.3.0.checksums.sha512=f90f43df9176782f8623dfb31f7f59639e7e69d579094ab3bc45a6d0bddc947989963b3a0e40ec91ad46a27a71518f17f25c604718834c3e7788c686338a9c8a
+
+outputs.3.1.groupId=fr.vidal.oss
+outputs.3.1.filename=atom-woodstox-2.3.0.jar
+outputs.3.1.length=18178
+outputs.3.1.checksums.sha512=9c988990561ecd388fe88407adee5cc386dbb585cb46dd308a4c4a53ae983ede472ef9b94f53ab6d9217e74887bf6d72986a81dd971f6949456f9c336535881b
+
+outputs.3.2.groupId=fr.vidal.oss
+outputs.3.2.filename=atom-woodstox-2.3.0-sources.jar
+outputs.3.2.length=11066
+outputs.3.2.checksums.sha512=37a82cc35567fa935dbb6258ce585096c46cbdbedcf19c768825b59c29414150af294faa2aa8bea02ecd3e0b2b668d8db94f219a9cc7a1f4c4299b2579ee62b6
