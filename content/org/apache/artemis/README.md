@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/apache/artemis.git](https://github.com/apache/artemis.git)
 
-<details><summary>This project defines 54 modules:</summary>
+<details><summary>This project defines 55 modules:</summary>
 
 * [org.apache.artemis:apache-artemis](https://central.sonatype.com/artifact/org.apache.artemis/apache-artemis/overview)
 * [org.apache.artemis:artemis-amqp-protocol](https://central.sonatype.com/artifact/org.apache.artemis/artemis-amqp-protocol/overview)
@@ -48,6 +48,7 @@ Source code: [https://github.com/apache/artemis.git](https://github.com/apache/a
 * [org.apache.artemis:artemis-lockmanager-api](https://central.sonatype.com/artifact/org.apache.artemis/artemis-lockmanager-api/overview)
 * [org.apache.artemis:artemis-lockmanager-ri](https://central.sonatype.com/artifact/org.apache.artemis/artemis-lockmanager-ri/overview)
 * [org.apache.artemis:artemis-log-annotation-processor](https://central.sonatype.com/artifact/org.apache.artemis/artemis-log-annotation-processor/overview)
+* [org.apache.artemis:artemis-log4j](https://central.sonatype.com/artifact/org.apache.artemis/artemis-log4j/overview)
 * [org.apache.artemis:artemis-maven-plugin](https://central.sonatype.com/artifact/org.apache.artemis/artemis-maven-plugin/overview)
 * [org.apache.artemis:artemis-mqtt-protocol](https://central.sonatype.com/artifact/org.apache.artemis/artemis-mqtt-protocol/overview)
 * [org.apache.artemis:artemis-openwire-protocol](https://central.sonatype.com/artifact/org.apache.artemis/artemis-openwire-protocol/overview)
@@ -65,13 +66,13 @@ Source code: [https://github.com/apache/artemis.git](https://github.com/apache/a
 * [org.apache.artemis:artemis-website](https://central.sonatype.com/artifact/org.apache.artemis/artemis-website/overview)
 </details>
 
-rebuilding **8 releases** of org.apache.artemis:artemis-project:
-- **8** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **9 releases** of org.apache.artemis:artemis-project:
+- **9** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [2.58.0](https://central.sonatype.com/artifact/org.apache.artemis/artemis-project/2.58.0/pom) | | | |
+| [2.58.0](https://central.sonatype.com/artifact/org.apache.artemis/artemis-project/2.58.0/pom) | [mvn jdk25](artemis-2.58.0.buildspec) | [result](artemis-project-2.58.0.buildinfo): [160 :white_check_mark: ](artemis-project-2.58.0.buildcompare) | | 213M |
 | [2.57.0](https://central.sonatype.com/artifact/org.apache.artemis/artemis-project/2.57.0/pom) | [mvn jdk25](artemis-2.57.0.buildspec) | [result](artemis-project-2.57.0.buildinfo): [155 :white_check_mark: ](artemis-project-2.57.0.buildcompare) | | 210M |
 | [2.56.0](https://central.sonatype.com/artifact/org.apache.artemis/artemis-project/2.56.0/pom) | [mvn jdk25](artemis-2.56.0.buildspec) | [result](artemis-project-2.56.0.buildinfo): [155 :white_check_mark: ](artemis-project-2.56.0.buildcompare) | | 209M |
 | [2.55.0](https://central.sonatype.com/artifact/org.apache.artemis/artemis-project/2.55.0/pom) | [mvn jdk25](artemis-2.55.0.buildspec) | [result](artemis-project-2.55.0.buildinfo): [155 :white_check_mark: ](artemis-project-2.55.0.buildcompare) | | 209M |
