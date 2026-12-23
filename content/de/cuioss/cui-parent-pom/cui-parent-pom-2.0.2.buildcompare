@@ -1,0 +1,7 @@
+version=2.0.2
+ok=8
+ko=0
+ignored=0
+okFiles="cui-parent-pom-2.0.2.pom cui-java-bom-2.0.2.pom cui-java-parent-2.0.2.pom cui-quarkus-parent-2.0.2.pom java-ee-bom-2.0.2.pom java-ee-10-bom-2.0.2.pom quarkus-bom-2.0.2.pom java-ee-orthogonal-2.0.2.pom"
+koFiles=""
+ignoredFiles=""

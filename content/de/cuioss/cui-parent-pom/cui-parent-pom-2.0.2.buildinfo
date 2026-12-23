@@ -1,0 +1,84 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=cui parent pom
+group-id=de.cuioss
+artifact-id=cui-parent-pom
+version=2.0.2
+
+# source information
+source.scm.uri=scm:git:https://github.com/cuioss/cui-parent-pom.git
+source.scm.tag=2.0.2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=java-ee-orthogonal
+
+# aggregated output
+
+outputs.0.coordinates=de.cuioss:cui-parent-pom
+
+outputs.0.0.groupId=de.cuioss
+outputs.0.0.filename=cui-parent-pom-2.0.2.pom
+outputs.0.0.length=47464
+outputs.0.0.checksums.sha512=6ad71bfde9aa8e20c97b178c99e71dad4a9e737c3c92bd2fb0cd54067dbe8bb747b7d28ffe1f9cca640710269558368187ef4e43bc8a1f5bc1bef64f15a3ab57
+
+outputs.1.coordinates=de.cuioss:cui-java-bom
+
+outputs.1.0.groupId=de.cuioss
+outputs.1.0.filename=cui-java-bom-2.0.2.pom
+outputs.1.0.length=11048
+outputs.1.0.checksums.sha512=10cdf88a7ed12e8cd0fe153fe76f7062f6f9f9529a29111058d1fbd3f551420d044d24827f086b2acef0629e6a3ee79b6d07dd29be04f3195bb1a8402d674c87
+
+outputs.2.coordinates=de.cuioss:cui-java-parent
+
+outputs.2.0.groupId=de.cuioss
+outputs.2.0.filename=cui-java-parent-2.0.2.pom
+outputs.2.0.length=23526
+outputs.2.0.checksums.sha512=c6222751ac17e7f4f2af5af21fa822aaf5c8390e54a5e9ff317cd9a05f893e192959dd3a8ecd6faf05b884b57a1c510a7713dda790807d4088ea3fe2c794226a
+
+outputs.3.coordinates=de.cuioss:cui-quarkus-parent
+
+outputs.3.0.groupId=de.cuioss
+outputs.3.0.filename=cui-quarkus-parent-2.0.2.pom
+outputs.3.0.length=6240
+outputs.3.0.checksums.sha512=ffab31713261e78a5a331ba0baebd022d4915b42b68444f8ceb153a60e034880e1eb1f1685c50e8e92f36efdf79653dca3f1a2077e62b77210fb3e3a20e08ede
+
+outputs.4.coordinates=de.cuioss:java-ee-bom
+
+outputs.4.0.groupId=de.cuioss
+outputs.4.0.filename=java-ee-bom-2.0.2.pom
+outputs.4.0.length=690
+outputs.4.0.checksums.sha512=c2cdb2806b572e341951cf7dbfb40cd1daac4d76d7ba5f8d626889791458db9881f848159aca2b782b07b67ff5da923dbdb78f5bf3be05f306466372beb5e9dc
+
+outputs.5.coordinates=de.cuioss:java-ee-10-bom
+
+outputs.5.0.groupId=de.cuioss
+outputs.5.0.filename=java-ee-10-bom-2.0.2.pom
+outputs.5.0.length=21554
+outputs.5.0.checksums.sha512=f07bbba4180c81cec09ea115f132c18141426d2e6d570fabc0e580aff53f91c66da1ca8b1bc1cc36963e54d9fcf4820d7d537910700108fd51a882b44b22c07c
+
+outputs.6.coordinates=de.cuioss:quarkus-bom
+
+outputs.6.0.groupId=de.cuioss
+outputs.6.0.filename=quarkus-bom-2.0.2.pom
+outputs.6.0.length=4062
+outputs.6.0.checksums.sha512=2ca999e077b58a001f8b142c18100484f0152717ff7d22f024066d03050ac67d1d3bc7dcce69e77353067b74b9da6daafd8bcb532574954fb10c38925e6fc305
+
+outputs.7.coordinates=de.cuioss:java-ee-orthogonal
+
+outputs.7.0.groupId=de.cuioss
+outputs.7.0.filename=java-ee-orthogonal-2.0.2.pom
+outputs.7.0.length=7476
+outputs.7.0.checksums.sha512=f549d83ce95a820fbc1441ba901815935709c3961349635fd31e6c64f2f8745bdf98f305132f93c60599480452e6548bd608019656dcd8dc4d5d510a48d5c120
