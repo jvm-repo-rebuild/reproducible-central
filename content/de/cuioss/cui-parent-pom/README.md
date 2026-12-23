@@ -23,8 +23,8 @@ Source code: [https://github.com/cuioss/cui-parent-pom.git](https://github.com/c
 * [de.cuioss:quarkus-bom](https://central.sonatype.com/artifact/de.cuioss/quarkus-bom/overview)
 </details>
 
-rebuilding **78 releases** of de.cuioss:cui-parent-pom:
-- **72** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **79 releases** of de.cuioss:cui-parent-pom:
+- **73** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 6 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
@@ -32,7 +32,7 @@ rebuilding **78 releases** of de.cuioss:cui-parent-pom:
 | [2.2.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.2.0/pom) | [mvn jdk25](cui-parent-pom-2.2.0.buildspec) | [result](cui-parent-pom-2.2.0.buildinfo): [9 :white_check_mark: ](cui-parent-pom-2.2.0.buildcompare) | | 106K |
 | [2.1.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.1.0/pom) | [mvn jdk25](cui-parent-pom-2.1.0.buildspec) | [result](cui-parent-pom-2.1.0.buildinfo): [11 :white_check_mark: ](cui-parent-pom-2.1.0.buildcompare) | | 110K |
 | [2.0.2](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.2/pom) | [mvn jdk25](cui-parent-pom-2.0.2.buildspec) | [result](cui-parent-pom-2.0.2.buildinfo): [8 :white_check_mark: ](cui-parent-pom-2.0.2.buildcompare) | | 120K |
-| [2.0.1](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.1/pom) | | | |
+| [2.0.1](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.1/pom) | [mvn jdk25](cui-parent-pom-2.0.1.buildspec) | [result](cui-parent-pom-2.0.1.buildinfo): [8 :white_check_mark: ](cui-parent-pom-2.0.1.buildcompare) | | 119K |
 | [2.0.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/2.0.0/pom) | [mvn jdk25](cui-parent-pom-2.0.0.buildspec) | [result](cui-parent-pom-2.0.0.buildinfo): [8 :white_check_mark: ](cui-parent-pom-2.0.0.buildcompare) | | 120K |
 | [1.8.0](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/1.8.0/pom) | [mvn jdk21](cui-parent-pom-1.8.0.buildspec) | [result](cui-parent-pom-1.8.0.buildinfo): [8 :white_check_mark: ](cui-parent-pom-1.8.0.buildcompare) | | 119K |
 | [1.7.7](https://central.sonatype.com/artifact/de.cuioss/cui-parent-pom/1.7.7/pom) | [mvn jdk21](cui-parent-pom-1.7.7.buildspec) | [result](cui-parent-pom-1.7.7.buildinfo): [8 :white_check_mark: ](cui-parent-pom-1.7.7.buildcompare) | | 119K |
