@@ -1,0 +1,9 @@
+version=2.2.0
+ok=11
+ko=0
+ignored=0
+okFiles="atom-jaxb-parent-2.2.0.pom atom-model-2.2.0.pom atom-model-2.2.0.jar atom-model-2.2.0-sources.jar atom-jaxb-2.2.0.pom atom-jaxb-2.2.0.jar atom-jaxb-2.2.0-sources.jar atom-jaxb-2.2.0-tests.jar atom-woodstox-2.2.0.pom atom-woodstox-2.2.0.jar atom-woodstox-2.2.0-sources.jar"
+koFiles=""
+ignoredFiles=""
+reference_java_version="11 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
