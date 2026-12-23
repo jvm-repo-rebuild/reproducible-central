@@ -1,0 +1,19 @@
+version=2.2.0
+ok=11
+ko=8
+ignored=0
+okFiles="atom-jaxb-parent-2.2.0.pom atom-model-2.2.0.pom atom-model-2.2.0.jar atom-model-2.2.0-sources.jar atom-jaxb-2.2.0.pom atom-jaxb-2.2.0.jar atom-jaxb-2.2.0-sources.jar atom-jaxb-2.2.0-tests.jar atom-woodstox-2.2.0.pom atom-woodstox-2.2.0.jar atom-woodstox-2.2.0-sources.jar"
+koFiles=""
+ignoredFiles=""
+missing=8
+missingFiles="atom-tests-2.2.0.pom atom-tests-2.2.0.jar atom-tests-2.2.0-sources.jar atom-differential-2.2.0.pom atom-differential-2.2.0.jar atom-jaxb-benchmark-2.2.0.pom atom-jaxb-benchmark-2.2.0.jar atom-jaxb-benchmark-2.2.0-sources.jar"
+reference_java_version="11 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-tests/2.2.0/atom-tests-2.2.0.pom; ls -l atom-tests/pom.xml
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-tests/2.2.0/atom-tests-2.2.0.jar; ls -l atom-tests/target/atom-tests-2.2.0.jar
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-tests/2.2.0/atom-tests-2.2.0-sources.jar; ls -l atom-tests/target/atom-tests-2.2.0-sources.jar
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-differential/2.2.0/atom-differential-2.2.0.pom; ls -l atom-differential/pom.xml
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-differential/2.2.0/atom-differential-2.2.0.jar; ls -l atom-differential/target/atom-differential-2.2.0.jar
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-jaxb-benchmark/2.2.0/atom-jaxb-benchmark-2.2.0.pom; ls -l benchmark/target/dependency-reduced-pom.xml
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-jaxb-benchmark/2.2.0/atom-jaxb-benchmark-2.2.0.jar; ls -l benchmark/target/atom-jaxb-benchmark-2.2.0.jar
+# wget https://repo.maven.apache.org/maven2/fr/vidal/oss/atom-jaxb-benchmark/2.2.0/atom-jaxb-benchmark-2.2.0-sources.jar; ls -l benchmark/target/atom-jaxb-benchmark-2.2.0-sources.jar
