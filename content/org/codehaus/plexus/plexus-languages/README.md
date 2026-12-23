@@ -13,13 +13,13 @@ Source code: [https://github.com/codehaus-plexus/plexus-languages.git](https://g
 * [org.codehaus.plexus:plexus-languages](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/overview)
 </details>
 
-rebuilding **16 releases** of org.codehaus.plexus:plexus-languages:
-- **11** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **17 releases** of org.codehaus.plexus:plexus-languages:
+- **12** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 5 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.9.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.9.0/pom) | | | |
+| [1.9.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.9.0/pom) | [mvn jdk21](plexus-languages-1.9.0.buildspec) | [result](plexus-java-1.9.0.buildinfo): [5 :white_check_mark: ](plexus-java-1.9.0.buildcompare) | | 620K |
 | [1.8.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.8.0/pom) | [mvn jdk21](plexus-languages-1.8.0.buildspec) | [result](plexus-java-1.8.0.buildinfo): [5 :white_check_mark: ](plexus-java-1.8.0.buildcompare) | | 617K |
 | [1.7.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.7.1/pom) | [mvn jdk21](plexus-languages-1.7.1.buildspec) | [result](plexus-java-1.7.1.buildinfo): [5 :white_check_mark: ](plexus-java-1.7.1.buildcompare) | | 605K |
 | [1.7.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-languages/1.7.0/pom) | [mvn jdk25](plexus-languages-1.7.0.buildspec) | [result](plexus-java-1.7.0.buildinfo): [5 :white_check_mark: ](plexus-java-1.7.0.buildcompare) | | 605K |
