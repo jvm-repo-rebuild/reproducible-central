@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=resolver-proxy-maven-plugin
+group-id=com.github.veithen.maven
+artifact-id=resolver-proxy-maven-plugin
+version=0.6.1
+
+# source information
+source.scm.uri=scm:git:http://github.com/veithen/resolver-proxy-maven-plugin.git
+source.scm.tag=0.6.1
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.10.3
+
+# output
+
+outputs.0.groupId=com.github.veithen.maven
+outputs.0.filename=resolver-proxy-maven-plugin-0.6.1.pom
+outputs.0.length=6022
+outputs.0.checksums.sha512=93a5806ec0a7b9fac09f646d4f136087ea693172e11c44fe443c0d26a7c0e6e72f506509ffd14dff8d64a2924c18b5b4ed4223599dd764837bcdbaec25e0e99c
+
+outputs.1.groupId=com.github.veithen.maven
+outputs.1.filename=resolver-proxy-maven-plugin-0.6.1.jar
+outputs.1.length=20314
+outputs.1.checksums.sha512=9406b759cd7b504fc019ca544c8a9856214dec5afe9a0f589cc085706f7ea699faac1fa17493742a9c28b50a6642693f227cf79bf644ee517eea4e147f08ed5c
+
+outputs.2.groupId=com.github.veithen.maven
+outputs.2.filename=resolver-proxy-maven-plugin-0.6.1-sources.jar
+outputs.2.length=13064
+outputs.2.checksums.sha512=cb4f687f5af384df54259ad02abbcaa1dc0d8d157cef62ee16c64ab124b39f08aaee5201e838dc01cf02fb2b88008a6785de1b952f877cc5f7a3127dfb3bf5dd
+
+outputs.3.groupId=com.github.veithen.maven
+outputs.3.filename=resolver-proxy-maven-plugin-0.6.1-source-release.zip
+outputs.3.length=44780
+outputs.3.checksums.sha512=0a84c68203428b877a0aa60488397b3370c2ffd7f5911fdf7a1d14ac2bd69dbe6f4bab59b27d6fc0ce0daaeec78b926fe1f6be928cec4fc93599c6a9ebf017fd
