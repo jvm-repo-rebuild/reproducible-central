@@ -1,0 +1,91 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=cui parent pom
+group-id=de.cuioss
+artifact-id=cui-parent-pom
+version=2.2.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/cuioss/cuioss-parent-pom.git
+source.scm.tag=2.2.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=microprofile-bom
+
+# aggregated output
+
+outputs.0.coordinates=de.cuioss:cui-parent-pom
+
+outputs.0.0.groupId=de.cuioss
+outputs.0.0.filename=cui-parent-pom-2.2.0.pom
+outputs.0.0.length=38472
+outputs.0.0.checksums.sha512=0d5b2df46646971e707200a5a8194565b26cda95bd97ae1dc03aca94daccb773de6894b283dbec753ce022e7a08f978bfee6a02845b5fbfc7ce9912b766eaf2c
+
+outputs.1.coordinates=de.cuioss:cui-java-bom
+
+outputs.1.0.groupId=de.cuioss
+outputs.1.0.filename=cui-java-bom-2.2.0.pom
+outputs.1.0.length=10514
+outputs.1.0.checksums.sha512=c65a5e62a4d22fcba0b5e225337946b4d684cf39c4e5751c8c0fd74181a2b7b26a8c81bd68af235c5c83c9465dc416b34a72a41a6e444f21fca063ea9d145133
+
+outputs.2.coordinates=de.cuioss:cui-java-parent
+
+outputs.2.0.groupId=de.cuioss
+outputs.2.0.filename=cui-java-parent-2.2.0.pom
+outputs.2.0.length=21941
+outputs.2.0.checksums.sha512=9d5610bc3258b1dbc7cf2c3da0ee9032427a9bab0799be67b2893af1b03e165615344396762662af2f0412401f9d4ea70fe4b78ec6f05f2bd295c0a15f486e9b
+
+outputs.3.coordinates=de.cuioss:cui-quarkus-parent
+
+outputs.3.0.groupId=de.cuioss
+outputs.3.0.filename=cui-quarkus-parent-2.2.0.pom
+outputs.3.0.length=6240
+outputs.3.0.checksums.sha512=9b5951ced2218fa42d654024b06d59e66a624761345a68d2c64b04a52fc33efa58eee680da6f1c41fc25ce85268f4ed60452bca402920e287719e559afd65151
+
+outputs.4.coordinates=de.cuioss:jakarta-ee-parent
+
+outputs.4.0.groupId=de.cuioss
+outputs.4.0.filename=jakarta-ee-parent-2.2.0.pom
+outputs.4.0.length=741
+outputs.4.0.checksums.sha512=0178837c067542d577281b1b3005adf961b41c62c05abe381b6adbe9aabab7c896042c63b58dfb33dde247d8d45985fbf62c8fb2fdf8d980784704dc6ec7d09e
+
+outputs.5.coordinates=de.cuioss:jakarta-ee-bom
+
+outputs.5.0.groupId=de.cuioss
+outputs.5.0.filename=jakarta-ee-bom-2.2.0.pom
+outputs.5.0.length=10392
+outputs.5.0.checksums.sha512=df521d7f44694479e896354a512c109396ad52bf9516e0ecf7ff3492b2b5864336ef9c1d75229777f66bd031ec53a7e4346f1ce0e2a7fd1b912e410cc6c035af
+
+outputs.6.coordinates=de.cuioss:quarkus-bom
+
+outputs.6.0.groupId=de.cuioss
+outputs.6.0.filename=quarkus-bom-2.2.0.pom
+outputs.6.0.length=3603
+outputs.6.0.checksums.sha512=865117d6638313a8e1da331043e00587d502b0493530ee0495397ecc330d644a24626be2e8595d97a5c9d7522c5b123e438b68bbaabd2823d8af98016eadaacf
+
+outputs.7.coordinates=de.cuioss:jakarta-ee-orthogonal
+
+outputs.7.0.groupId=de.cuioss
+outputs.7.0.filename=jakarta-ee-orthogonal-2.2.0.pom
+outputs.7.0.length=6346
+outputs.7.0.checksums.sha512=e9146e2fcf571d208db006b5aa4650a97a36414d0a34a2acab41af0a6a00aa5b1d0ff49cb58dc090aa728e231edc25dd85c974476b52d917d0e78ca8cd85201d
+
+outputs.8.coordinates=de.cuioss:microprofile-bom
+
+outputs.8.0.groupId=de.cuioss
+outputs.8.0.filename=microprofile-bom-2.2.0.pom
+outputs.8.0.length=10256
+outputs.8.0.checksums.sha512=d1cbe766f96c77f06919a916842d05703a30b842972472899c3f2a1da9bd11c9f6dd59139bc3931154127474f4934dfaf6d644bc4718b410bc1001557994c739
