@@ -52,6 +52,7 @@ rebuilding **106 releases** of io.dropwizard:dropwizard-project:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [5.0.3](https://central.sonatype.com/artifact/io.dropwizard/dropwizard-project/5.0.3/pom) | | | |
 | [5.0.2](https://central.sonatype.com/artifact/io.dropwizard/dropwizard-project/5.0.2/pom) | [mvn jdk17](dropwizard-5.0.2.buildspec) | [result](dropwizard-project-5.0.2.buildinfo): [91 :white_check_mark: ](dropwizard-project-5.0.2.buildcompare) | | 1.5M |
 | [5.0.1](https://central.sonatype.com/artifact/io.dropwizard/dropwizard-project/5.0.1/pom) | [mvn jdk17](dropwizard-5.0.1.buildspec) | [result](dropwizard-project-5.0.1.buildinfo): [91 :white_check_mark: ](dropwizard-project-5.0.1.buildcompare) | | 1.5M |
 | [5.0.0](https://central.sonatype.com/artifact/io.dropwizard/dropwizard-project/5.0.0/pom) | [mvn jdk17](dropwizard-5.0.0.buildspec) | [result](dropwizard-project-5.0.0.buildinfo): [91 :white_check_mark: ](dropwizard-project-5.0.0.buildcompare) | | 1.5M |
