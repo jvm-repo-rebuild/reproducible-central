@@ -1,0 +1,62 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=SmartSprites
+group-id=com.github.hazendaz
+artifact-id=smartsprites
+version=0.6.0
+
+# source information
+source.scm.uri=scm:git:ssh://git@github.com/hazendaz/smartsprites.git
+source.scm.tag=smartsprites-0.6.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\r\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.16
+
+# output
+
+outputs.0.groupId=com.github.hazendaz
+outputs.0.filename=smartsprites-0.6.0.pom
+outputs.0.length=6052
+outputs.0.checksums.sha512=294f122b76cb1425b36c255e267662b2f85a3d44774082dada898114f634b16fc9b154c99e618e04ba3d671c766fa99ce4e75073e46541e6bbb2ff1d2e0ccdd0
+
+outputs.1.groupId=com.github.hazendaz
+outputs.1.filename=smartsprites-0.6.0.jar
+outputs.1.length=88601
+outputs.1.checksums.sha512=7c2d57d18d05757fcd2f6a1fd0d76c85501a5a7326c2b98f1ee4e8eddbc70f9524bdb18c7b0aa70606400fc933a0c0ff6d1c6e02f6d92dd8679763ea99b07234
+
+outputs.2.groupId=com.github.hazendaz
+outputs.2.filename=smartsprites-0.6.0-tests.jar
+outputs.2.length=269403
+outputs.2.checksums.sha512=bffc31421470179063adf9fb5493e37606e46b02d64d575647e65bf7da701a148f39d2a60559559916ca51e844d0a9bf701fff7ee572edb72aac7c0834221e23
+
+outputs.3.groupId=com.github.hazendaz
+outputs.3.filename=smartsprites-0.6.0-sources.jar
+outputs.3.length=66238
+outputs.3.checksums.sha512=6c8860bdfab9035fa07cc1330e118becc02d6712106203aa786495ea07853d85e00429bc272bc467cd26479265409561f10c2777071a130d4083f12f0dac2e8b
+
+outputs.4.groupId=com.github.hazendaz
+outputs.4.filename=smartsprites-0.6.0-test-sources.jar
+outputs.4.length=248366
+outputs.4.checksums.sha512=ae737c46311676c92bd0241d63ea1899fa8ab0c029553bca0924cc503c22380a36cbeb947796f02eb3513d579cf51b5a5fe1a8f7a0b8f0dd63a1f1fc9515951c
+
+outputs.5.groupId=com.github.hazendaz
+outputs.5.filename=smartsprites-0.6.0-cyclonedx.xml
+outputs.5.length=87244
+outputs.5.checksums.sha512=828e1f2e26a65bddb18755db6687b54d16556222dccb0ebeeeb791e2dd5e0ab461476b59b8ba69c06332f280d8644b5fa720f9afd786652d9bcdc593d60b3eef
+
+outputs.6.groupId=com.github.hazendaz
+outputs.6.filename=smartsprites-0.6.0-cyclonedx.json
+outputs.6.length=96813
+outputs.6.checksums.sha512=816e3287897bd6ed583f3f058ae708ea7517f1b3c53978a23cba0deb8f2bd1c499ec0a39dc423de693824813ecc15e8f4d0e6bf580742eebcb3a1ed524063aed
