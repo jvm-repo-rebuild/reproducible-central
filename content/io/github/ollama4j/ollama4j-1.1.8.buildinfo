@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Ollama4j
+group-id=io.github.ollama4j
+artifact-id=ollama4j
+version=1.1.8
+
+# source information
+source.scm.uri=scm:git:git@github.com:ollama4j/ollama4j.git
+source.scm.tag=1.1.8
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=io.github.ollama4j
+outputs.0.filename=ollama4j-1.1.8.pom
+outputs.0.length=20706
+outputs.0.checksums.sha512=0d1609c60ebfc3c7fc8be959dc133af775588db8076348105c07ade9b22e5cc910a8dcf2fff07ce405d69c104b2fcd324fbf6957114e9a0feb3a8a49d023f1d9
+
+outputs.1.groupId=io.github.ollama4j
+outputs.1.filename=ollama4j-1.1.8.jar
+outputs.1.length=182602
+outputs.1.checksums.sha512=bc577256dc3d581e06d1e8295569bfd937ff246c424943a2b929a2686fdae8eb5c2e0097ba4b9187b1a53aca9c011ccb5f4769c5ddc4610297a68d677311d75a
+
+outputs.2.groupId=io.github.ollama4j
+outputs.2.filename=ollama4j-1.1.8-sources.jar
+outputs.2.length=81617
+outputs.2.checksums.sha512=d44f3ac7f90139eac1d5542ad7e58ac8aeb3d337d4154082b3a5db6451b970ad2f01b70c81555b3ab7fd82b774084b3fe58b80f6f5b40f90145cfaccf8b2433a
