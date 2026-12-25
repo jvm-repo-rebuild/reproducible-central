@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/ratchet-run/ratchet.git](https://github.com/ratchet-run/ratchet.git)
 
-<details><summary>This project defines 50 modules:</summary>
+<details><summary>This project defines 51 modules:</summary>
 
 * [run.ratchet:ratchet](https://central.sonatype.com/artifact/run.ratchet/ratchet/overview)
 * [run.ratchet:ratchet-api](https://central.sonatype.com/artifact/run.ratchet/ratchet-api/overview)
@@ -49,6 +49,7 @@ Source code: [https://github.com/ratchet-run/ratchet.git](https://github.com/rat
 * [run.ratchet:ratchet-store-mysql](https://central.sonatype.com/artifact/run.ratchet/ratchet-store-mysql/overview)
 * [run.ratchet:ratchet-store-oracle](https://central.sonatype.com/artifact/run.ratchet/ratchet-store-oracle/overview)
 * [run.ratchet:ratchet-store-postgresql](https://central.sonatype.com/artifact/run.ratchet/ratchet-store-postgresql/overview)
+* [run.ratchet:ratchet-store-sql](https://central.sonatype.com/artifact/run.ratchet/ratchet-store-sql/overview)
 * [run.ratchet:ratchet-store-sqlserver](https://central.sonatype.com/artifact/run.ratchet/ratchet-store-sqlserver/overview)
 * [run.ratchet:ratchet-tck](https://central.sonatype.com/artifact/run.ratchet/ratchet-tck/overview)
 * [run.ratchet:ratchet-tck-api](https://central.sonatype.com/artifact/run.ratchet/ratchet-tck-api/overview)
@@ -61,13 +62,13 @@ Source code: [https://github.com/ratchet-run/ratchet.git](https://github.com/rat
 * [run.ratchet:ratchet-version-compatibility](https://central.sonatype.com/artifact/run.ratchet/ratchet-version-compatibility/overview)
 </details>
 
-rebuilding **9 releases** of run.ratchet:ratchet-parent:
-- **9** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **10 releases** of run.ratchet:ratchet-parent:
+- **10** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.7.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.7.0/pom) | | | |
+| [0.7.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.7.0/pom) | [mvn jdk25](ratchet-0.7.0.buildspec) | [result](ratchet-parent-0.7.0.buildinfo): [244 :white_check_mark: ](ratchet-parent-0.7.0.buildcompare) | | 46M |
 | [0.6.1](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.6.1/pom) | [mvn jdk21](ratchet-0.6.1.buildspec) | [result](ratchet-parent-0.6.1.buildinfo): [239 :white_check_mark: ](ratchet-parent-0.6.1.buildcompare) | | 43M |
 | [0.6.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.6.0/pom) | [mvn jdk21](ratchet-0.6.0.buildspec) | [result](ratchet-parent-0.6.0.buildinfo): [239 :white_check_mark: ](ratchet-parent-0.6.0.buildcompare) | | 43M |
 | [0.5.0](https://central.sonatype.com/artifact/run.ratchet/ratchet-parent/0.5.0/pom) | [mvn jdk21](ratchet-0.5.0.buildspec) | [result](ratchet-parent-0.5.0.buildinfo): [219 :white_check_mark: ](ratchet-parent-0.5.0.buildcompare) | | 38M |
