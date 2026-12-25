@@ -13,6 +13,7 @@ rebuilding **1 releases** of org.metricshub:xflat:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.0.03](https://central.sonatype.com/artifact/org.metricshub/xflat/1.0.03/pom) | | | |
 | [1.0.02](https://central.sonatype.com/artifact/org.metricshub/xflat/1.0.02/pom) | [mvn jdk17](xflat-1.0.02.buildspec) | [result](xflat-1.0.02.buildinfo): [3 :white_check_mark: ](xflat-1.0.02.buildcompare) | | 46K |
 
 <i>(size is calculated without javadoc, that has been excluded from reproducibility checks)</i>

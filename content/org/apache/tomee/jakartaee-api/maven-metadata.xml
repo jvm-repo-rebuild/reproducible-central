@@ -3,10 +3,11 @@
   <groupId>org.apache.tomee</groupId>
   <artifactId>jakartaee-api</artifactId>
   <versioning>
-    <latest>11.0.0-M1</latest>
-    <release>11.0.0-M1</release>
+    <latest>11.0.0</latest>
+    <release>11.0.0</release>
     <versions>
       <version>9.1-M2</version>
+      <version>9.1</version>
       <version>9.1.0</version>
       <version>9.1.1</version>
       <version>10.0-M1</version>
@@ -14,7 +15,8 @@
       <version>10.0</version>
       <version>10.0.1</version>
       <version>11.0.0-M1</version>
+      <version>11.0.0</version>
     </versions>
-    <lastUpdated>20260608105512</lastUpdated>
+    <lastUpdated>20261224144826</lastUpdated>
   </versioning>
 </metadata>

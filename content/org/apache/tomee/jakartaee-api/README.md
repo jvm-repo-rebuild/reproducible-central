@@ -13,13 +13,14 @@ Source code: [https://github.com/apache/tomee-jakartaee-api.git](https://github.
 * [org.apache.tomee:jakartaee-api-parent](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api-parent/overview)
 </details>
 
-rebuilding **8 releases** of org.apache.tomee:jakartaee-api:
-- **5** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **9 releases** of org.apache.tomee:jakartaee-api:
+- **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 3 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 1, 1 had all their differences removed :recycle:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [11.0.0](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/11.0.0/pom) | | | |
 | [11.0.0-M1](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api-parent/11.0.0-M1/pom) | [mvn jdk25](jakartaee-api-11.0.0-M1.buildspec) | [result](jakartaee-api-parent-11.0.0-M1.buildinfo): [8 :white_check_mark:  1 :warning:](jakartaee-api-parent-11.0.0-M1.buildcompare) [:mag:](jakartaee-api-parent-11.0.0-M1.diffoscope) | 1 :recycle: | 9.4M |
 | [10.0.1](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api-parent/10.0.1/pom) | [mvn jdk11](jakartaee-api-10.0.1.buildspec) | [result](jakartaee-api-parent-10.0.1.buildinfo): [9 :white_check_mark: ](jakartaee-api-parent-10.0.1.buildcompare) | | 14M |
 | [10.0](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api-parent/10.0/pom) | [mvn jdk17](jakartaee-api-10.0.buildspec) | [result](jakartaee-api-parent-10.0.buildinfo): [9 :white_check_mark: ](jakartaee-api-parent-10.0.buildcompare) | | 14M |
@@ -27,6 +28,7 @@ rebuilding **8 releases** of org.apache.tomee:jakartaee-api:
 | [10.0-M1](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/10.0-M1/pom) | [mvn jdk11](jakartaee-api-10.0-M1.buildspec) | [result](jakartaee-api-10.0-M1.buildinfo): [8 :white_check_mark: ](jakartaee-api-10.0-M1.buildcompare) | | 15M |
 | [9.1.1](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/9.1.1/pom) | [mvn jdk11](jakartaee-api-9.1.1.buildspec) | [result](jakartaee-api-9.1.1.buildinfo): [7 :white_check_mark:  1 :warning:](jakartaee-api-9.1.1.buildcompare) [:mag:](jakartaee-api-9.1.1.diffoscope) | - | 13M |
 | [9.1.0](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/9.1.0/pom) | [mvn jdk11](jakartaee-api-9.1.0.buildspec) | :x: | |
+| [9.1](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/9.1/pom) | [mvn jdk8](jakartaee-api-9.1.buildspec) | [result](jakartaee-api-9.1.buildinfo): [8 :white_check_mark: ](jakartaee-api-9.1.buildcompare) | | 14M |
 | [9.1-M2](https://central.sonatype.com/artifact/org.apache.tomee/jakartaee-api/9.1-M2/pom) | [mvn jdk15](jakartaee-api-9.1-M2.buildspec) | [result](jakartaee-api-9.1-M2.buildinfo): [8 :white_check_mark: ](jakartaee-api-9.1-M2.buildcompare) | | 14M |
 
 <i>(size is calculated without javadoc, that has been excluded from reproducibility checks)</i>
