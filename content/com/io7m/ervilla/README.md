@@ -5,7 +5,7 @@
 
 ## Project: [com.io7m.ervilla:com.io7m.ervilla](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/versions) [![Reproducible Builds](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/jvm-repo-rebuild/reproducible-central/master/content/com/io7m/ervilla/badge.json)](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/content/com/io7m/ervilla/README.md)
 
-Source code: [https://github.com/io7m/ervilla.git](https://github.com/io7m/ervilla.git)
+Source code: [https://code.io7m.com/main/ervilla.git](https://code.io7m.com/main/ervilla.git)
 
 <details><summary>This project defines 7 modules:</summary>
 
@@ -18,14 +18,14 @@ Source code: [https://github.com/io7m/ervilla.git](https://github.com/io7m/ervil
 * [com.io7m.ervilla:com.io7m.ervilla.tests](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla.tests/overview)
 </details>
 
-rebuilding **9 releases** of com.io7m.ervilla:com.io7m.ervilla:
+rebuilding **10 releases** of com.io7m.ervilla:com.io7m.ervilla:
 - **8** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 1 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 1, 0 had all their differences removed :recycle:, 1 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 2 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 2, 0 had all their differences removed :recycle:, 2 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.2.0](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/1.2.0/pom) | | | |
+| [1.2.0](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/1.2.0/pom) | [mvn jdk21](com.io7m.ervilla-1.2.0.buildspec) | [result](com.io7m.ervilla-1.2.0.buildinfo): [24 :white_check_mark:  8 :warning:](com.io7m.ervilla-1.2.0.buildcompare) | 3 :rotating_light: 5 :no_entry_sign: | 1.4M |
 | [1.1.0](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/1.1.0/pom) | [mvn jdk21](com.io7m.ervilla-1.1.0.buildspec) | [result](com.io7m.ervilla-1.1.0.buildinfo): [9 :white_check_mark:  23 :warning:](com.io7m.ervilla-1.1.0.buildcompare) [:mag:](com.io7m.ervilla-1.1.0.diffoscope) | 15 :recycle: 3 :rotating_light: 5 :no_entry_sign: | 1.4M |
 | [1.0.0](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/1.0.0/pom) | [mvn jdk21](com.io7m.ervilla-1.0.0.buildspec) | [result](com.io7m.ervilla-1.0.0.buildinfo): [27 :white_check_mark: ](com.io7m.ervilla-1.0.0.buildcompare) | | 1.3M |
 | [1.0.0-beta0002](https://central.sonatype.com/artifact/com.io7m.ervilla/com.io7m.ervilla/1.0.0-beta0002/pom) | [mvn jdk21](com.io7m.ervilla-1.0.0-beta0002.buildspec) | [result](com.io7m.ervilla-1.0.0-beta0002.buildinfo): [27 :white_check_mark: ](com.io7m.ervilla-1.0.0-beta0002.buildcompare) | | 1.3M |
