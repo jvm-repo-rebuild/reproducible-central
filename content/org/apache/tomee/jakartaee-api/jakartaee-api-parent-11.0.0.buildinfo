@@ -1,0 +1,77 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache TomEE :: Jakarta EE 11 Full API :: Parent
+group-id=org.apache.tomee
+artifact-id=jakartaee-api-parent
+version=11.0.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/apache/tomee-jakartaee-api.git
+source.scm.tag=jakartaee-api-parent-11.0.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1021-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=jakartaee-api
+
+# aggregated output
+
+outputs.0.coordinates=org.apache.tomee:jakartaee-api-parent
+
+outputs.0.0.groupId=org.apache.tomee
+outputs.0.0.filename=jakartaee-api-parent-11.0.0.pom
+outputs.0.0.length=3694
+outputs.0.0.checksums.sha512=574267cc0c97ec4512a19eb30658e351eb31e1059dc2fc98740aa88d7d46d905618458ae00d2ebca545e08fa46c69cffa93315dafd90f9b8a62a0fc1d009d0dd
+
+outputs.0.1.groupId=org.apache.tomee
+outputs.0.1.filename=jakartaee-api-parent-11.0.0-source-release.zip
+outputs.0.1.length=41207
+outputs.0.1.checksums.sha512=237ca63eb306c0cd299fd9799fa58a53bb8d651e41dd6fce02143f1bf032c9e636dd485f65bc18fb015acc2623c2a30649aa70d34be5ba8914cb238959ed136f
+
+outputs.1.coordinates=org.apache.tomee:jakartaee-api
+
+outputs.1.0.groupId=org.apache.tomee
+outputs.1.0.filename=jakartaee-api-11.0.0.pom
+outputs.1.0.length=49308
+outputs.1.0.checksums.sha512=eb608d91a395a78d25fa6c400e5c0cbb34d5f675da5a1b668f76356e3ed7db0c9d658cd45a2bf93f0075ffe23c37c38045cb4c7204c3930b6cddd5b3acd8389c
+
+outputs.1.1.groupId=org.apache.tomee
+outputs.1.1.filename=jakartaee-api-11.0.0.jar
+outputs.1.1.length=1792155
+outputs.1.1.checksums.sha512=ea5f94bc2cb7efbe259eb5a9fc4ac76404f21bc5ed9d88db46903cf3e4bc9dc80d758d0a2448bf893f62d2f2bcaa52be4b6f4fb8fe59d89ffd4eb05a98838461
+
+outputs.1.2.groupId=org.apache.tomee
+outputs.1.2.filename=jakartaee-api-11.0.0.zip
+outputs.1.2.length=1715502
+outputs.1.2.checksums.sha512=59fa604d2327ad45f0d68ae04892d09de0e55d3f783bad8d1ca6a17cb67aea62b045d84370639190474a116eb9635a85dd827e558b7dcb2bc173c5bb74d349db
+
+outputs.1.3.groupId=org.apache.tomee
+outputs.1.3.filename=jakartaee-api-11.0.0-sources.jar
+outputs.1.3.length=2745061
+outputs.1.3.checksums.sha512=8153883ae0d3714d668233bb7c49db8100005124c6cb87ba6b4127a2ba4c79cfce20d0b92011f1e572d9334770870f530569e24f937f6e5afb23a42ab770c93e
+
+outputs.1.4.groupId=org.apache.tomee
+outputs.1.4.filename=jakartaee-api-11.0.0-tomcat.jar
+outputs.1.4.length=1186661
+outputs.1.4.checksums.sha512=d8eda3ae6cd936778db748adbd68161cda839b45d02a8ccca56a324a85bcd04561a1dc83272556a26fe4084391fad4ff345b53a8422f7a2e6b73ded0cdd3247c
+
+outputs.1.5.groupId=org.apache.tomee
+outputs.1.5.filename=jakartaee-api-11.0.0-tomcat-sources.jar
+outputs.1.5.length=2025939
+outputs.1.5.checksums.sha512=86727a27a5d2dfe000a055655ac0a57921c1cf1dd585fb1a3ef73c22d3d45fe0aa1b49ba4bba3ea6d60d46cae8511d298046f8bb94faaddb201f4d33ea02c2eb
+
+outputs.1.6.groupId=org.apache.tomee
+outputs.1.6.filename=jakartaee-api-11.0.0-features.xml
+outputs.1.6.length=3300
+outputs.1.6.checksums.sha512=5959062f8f86b5b0385221977e91e5e49f6d0b9ece089a31538fc06c32f4b568d209b84fe355563a9001eb618488baf8daea421402d249dd02efe8e415387c5e
