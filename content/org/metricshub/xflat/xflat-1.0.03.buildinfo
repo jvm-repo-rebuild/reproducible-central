@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=XFlat Utility
+group-id=org.metricshub
+artifact-id=xflat
+version=1.0.03
+
+# source information
+source.scm.uri=scm:git:https://github.com/metricshub/xflat.git
+source.scm.tag=v1.0.03
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=org.metricshub
+outputs.0.filename=xflat-1.0.03.pom
+outputs.0.length=4377
+outputs.0.checksums.sha512=7863357acfd3972bdd6a93de712ec65e0d32172c36d7c6553ad9f30a91127f6e41220af41a3ca8283186269437a2bb08e542731df8e0176e7e4af625b5c19e6e
+
+outputs.1.groupId=org.metricshub
+outputs.1.filename=xflat-1.0.03.jar
+outputs.1.length=24073
+outputs.1.checksums.sha512=73c9879620975cfa3364efe4fde4b1fa589cceb149f3eaa90023304dfaf5600c8bcea5e70fbd683bfde04aa6e4be43e26477a4d6746a4751740697918dd60f6c
+
+outputs.2.groupId=org.metricshub
+outputs.2.filename=xflat-1.0.03-sources.jar
+outputs.2.length=19359
+outputs.2.checksums.sha512=72135ff00e548d28ce5d0a5f315461871c08f0384a64bc1b644007e072866fd55061636a1d3aafacf904b3bd0d54906ae0249f8e4daf2fecfc2bd7f13a5c5781
