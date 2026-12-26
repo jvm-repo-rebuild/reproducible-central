@@ -42,6 +42,7 @@ rebuilding **23 releases** of io.yupiik.fusion:fusion:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.3.1](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.1/pom) | | | |
 | [1.3.0](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.0/pom) | [mvn jdk25](fusion-1.3.0.buildspec) | [result](fusion-1.3.0.buildinfo): [66 :white_check_mark: ](fusion-1.3.0.buildcompare) | | 2.7M |
 | [1.2.0](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.2.0/pom) | [mvn jdk17](fusion-1.2.0.buildspec) | [result](fusion-1.2.0.buildinfo): [67 :white_check_mark: ](fusion-1.2.0.buildcompare) | | 2.7M |
 | [1.1.0](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.1.0/pom) | [mvn jdk17](fusion-1.1.0.buildspec) | [result](fusion-1.1.0.buildinfo): [50 :white_check_mark: ](fusion-1.1.0.buildcompare) | | 2.2M |
