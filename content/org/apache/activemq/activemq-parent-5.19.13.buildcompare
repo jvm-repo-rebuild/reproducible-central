@@ -1,0 +1,50 @@
+version=5.19.13
+ok=61
+ko=35
+ignored=0
+okFiles="activemq-parent-5.19.13.pom activemq-parent-5.19.13-source-release.zip activemq-openwire-generator-5.19.13.pom activemq-client-5.19.13.pom activemq-client-5.19.13-sources.jar activemq-client-jakarta-5.19.13.pom activemq-openwire-legacy-5.19.13.pom activemq-openwire-legacy-5.19.13.jar activemq-jaas-5.19.13.pom activemq-broker-5.19.13.pom activemq-kahadb-store-5.19.13.pom activemq-stomp-5.19.13.pom activemq-mqtt-5.19.13.pom activemq-jdbc-store-5.19.13.pom activemq-jms-pool-5.19.13.pom activemq-pool-5.19.13.pom activemq-ra-5.19.13.pom activemq-ra-5.19.13.xsd activemq-ra-5.19.13-schema.html activemq-ra-5.19.13.xsd.html activemq-spring-5.19.13.pom activemq-spring-5.19.13.xsd activemq-spring-5.19.13-schema.html activemq-console-5.19.13.pom activemq-partition-5.19.13.pom activemq-runtime-config-5.19.13.pom activemq-tooling-5.19.13.pom activemq-junit-5.19.13.pom activemq-unit-tests-5.19.13.pom activemq-unit-tests-5.19.13.jar activemq-http-5.19.13.pom activemq-amqp-5.19.13.pom activemq-shiro-5.19.13.pom activemq-all-5.19.13.pom activemq-all-5.19.13-sources.jar activemq-log4j-appender-5.19.13.pom activemq-log4j-appender-5.19.13.jar activemq-karaf-5.19.13.pom activemq-karaf-5.19.13-features.xml activemq-karaf-5.19.13-features-core.xml activemq-karaf-5.19.13-activemq.xml activemq-karaf-5.19.13-activemq.cfg activemq-karaf-5.19.13-activemq-webconsole.cfg activemq-cf-5.19.13.pom activemq-cf-5.19.13.jar activemq-rar-5.19.13.pom activemq-run-5.19.13.pom activemq-memtest-maven-plugin-5.19.13.pom activemq-perf-maven-plugin-5.19.13.pom activemq-maven-plugin-5.19.13.pom activemq-web-5.19.13.pom activemq-osgi-5.19.13.pom activemq-osgi-5.19.13-sources.jar activemq-blueprint-5.19.13.pom activemq-blueprint-5.19.13.jar activemq-web-demo-5.19.13.pom activemq-web-demo-5.19.13.war activemq-web-console-5.19.13.pom activemq-karaf-itest-5.19.13.pom activemq-karaf-itest-5.19.13.jar apache-activemq-5.19.13.pom"
+koFiles="activemq-openwire-generator-5.19.13.jar activemq-client-5.19.13.jar activemq-client-5.19.13-tests.jar activemq-client-jakarta-5.19.13.jar activemq-jaas-5.19.13.jar activemq-broker-5.19.13.jar activemq-broker-5.19.13-tests.jar activemq-kahadb-store-5.19.13.jar activemq-stomp-5.19.13.jar activemq-mqtt-5.19.13.jar activemq-jdbc-store-5.19.13.jar activemq-jms-pool-5.19.13.jar activemq-pool-5.19.13.jar activemq-ra-5.19.13.jar activemq-spring-5.19.13.jar activemq-console-5.19.13.jar activemq-partition-5.19.13.jar activemq-runtime-config-5.19.13.jar activemq-junit-5.19.13.jar activemq-unit-tests-5.19.13-tests.jar activemq-http-5.19.13.jar activemq-amqp-5.19.13.jar activemq-shiro-5.19.13.jar activemq-all-5.19.13.jar activemq-karaf-5.19.13.jar activemq-rar-5.19.13.rar activemq-run-5.19.13.jar activemq-memtest-maven-plugin-5.19.13.jar activemq-perf-maven-plugin-5.19.13.jar activemq-maven-plugin-5.19.13.jar activemq-web-5.19.13.jar activemq-osgi-5.19.13.jar activemq-web-console-5.19.13.war apache-activemq-5.19.13-bin.tar.gz apache-activemq-5.19.13-bin.zip"
+ignoredFiles=""
+reference_java_version="11 (from MANIFEST.MF Build-Jdk-Spec)"
+reference_os_name="Unix (from pom.properties newline)"
+# diffoscope target/reference/org.apache.activemq/activemq-openwire-generator-5.19.13.jar activemq-openwire-generator/target/activemq-openwire-generator-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-client-5.19.13.jar activemq-client/target/activemq-client-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-client-5.19.13-tests.jar activemq-client/target/activemq-client-5.19.13-tests.jar
+# diffoscope target/reference/org.apache.activemq/activemq-client-jakarta-5.19.13.jar activemq-client-jakarta/target/activemq-client-jakarta-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-jaas-5.19.13.jar activemq-jaas/target/activemq-jaas-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-broker-5.19.13.jar activemq-broker/target/activemq-broker-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-broker-5.19.13-tests.jar activemq-broker/target/activemq-broker-5.19.13-tests.jar
+# diffoscope target/reference/org.apache.activemq/activemq-kahadb-store-5.19.13.jar activemq-kahadb-store/target/activemq-kahadb-store-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-stomp-5.19.13.jar activemq-stomp/target/activemq-stomp-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-mqtt-5.19.13.jar activemq-mqtt/target/activemq-mqtt-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-jdbc-store-5.19.13.jar activemq-jdbc-store/target/activemq-jdbc-store-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-jms-pool-5.19.13.jar activemq-jms-pool/target/activemq-jms-pool-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-pool-5.19.13.jar activemq-pool/target/activemq-pool-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-ra-5.19.13.jar activemq-ra/target/activemq-ra-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-spring-5.19.13.jar activemq-spring/target/activemq-spring-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-console-5.19.13.jar activemq-console/target/activemq-console-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-partition-5.19.13.jar activemq-partition/target/activemq-partition-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-runtime-config-5.19.13.jar activemq-runtime-config/target/activemq-runtime-config-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq.tooling/activemq-junit-5.19.13.jar activemq-tooling/activemq-junit/target/activemq-junit-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-unit-tests-5.19.13-tests.jar activemq-unit-tests/target/activemq-unit-tests-5.19.13-tests.jar
+# diffoscope target/reference/org.apache.activemq/activemq-http-5.19.13.jar activemq-http/target/activemq-http-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-amqp-5.19.13.jar activemq-amqp/target/activemq-amqp-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-shiro-5.19.13.jar activemq-shiro/target/activemq-shiro-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-all-5.19.13.jar activemq-all/target/activemq-all-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-karaf-5.19.13.jar activemq-karaf/target/activemq-karaf-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-rar-5.19.13.rar activemq-rar/target/activemq-rar-5.19.13.rar
+# diffoscope target/reference/org.apache.activemq/activemq-run-5.19.13.jar activemq-run/target/activemq-run-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq.tooling/activemq-memtest-maven-plugin-5.19.13.jar activemq-tooling/activemq-memtest-maven-plugin/target/activemq-memtest-maven-plugin-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq.tooling/activemq-perf-maven-plugin-5.19.13.jar activemq-tooling/activemq-perf-maven-plugin/target/activemq-perf-maven-plugin-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq.tooling/activemq-maven-plugin-5.19.13.jar activemq-tooling/activemq-maven-plugin/target/activemq-maven-plugin-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-web-5.19.13.jar activemq-web/target/activemq-web-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-osgi-5.19.13.jar activemq-osgi/target/activemq-osgi-5.19.13.jar
+# diffoscope target/reference/org.apache.activemq/activemq-web-console-5.19.13.war activemq-web-console/target/activemq-web-console-5.19.13.war
+# diffoscope target/reference/org.apache.activemq/apache-activemq-5.19.13-bin.tar.gz assembly/target/apache-activemq-5.19.13-bin.tar.gz
+# diffoscope target/reference/org.apache.activemq/apache-activemq-5.19.13-bin.zip assembly/target/apache-activemq-5.19.13-bin.zip
+stabilize_ok=0
+stabilize_ko=32
+stabilize_ignored=3
+stabilize_okFiles=""
+stabilize_koFiles="activemq-openwire-generator-5.19.13.jar.stabilized activemq-client-5.19.13.jar.stabilized activemq-client-5.19.13-tests.jar.stabilized activemq-client-jakarta-5.19.13.jar.stabilized activemq-jaas-5.19.13.jar.stabilized activemq-broker-5.19.13.jar.stabilized activemq-broker-5.19.13-tests.jar.stabilized activemq-kahadb-store-5.19.13.jar.stabilized activemq-stomp-5.19.13.jar.stabilized activemq-mqtt-5.19.13.jar.stabilized activemq-jdbc-store-5.19.13.jar.stabilized activemq-jms-pool-5.19.13.jar.stabilized activemq-pool-5.19.13.jar.stabilized activemq-ra-5.19.13.jar.stabilized activemq-spring-5.19.13.jar.stabilized activemq-console-5.19.13.jar.stabilized activemq-partition-5.19.13.jar.stabilized activemq-runtime-config-5.19.13.jar.stabilized activemq-junit-5.19.13.jar.stabilized activemq-unit-tests-5.19.13-tests.jar.stabilized activemq-http-5.19.13.jar.stabilized activemq-amqp-5.19.13.jar.stabilized activemq-shiro-5.19.13.jar.stabilized activemq-all-5.19.13.jar.stabilized activemq-karaf-5.19.13.jar.stabilized activemq-run-5.19.13.jar.stabilized activemq-memtest-maven-plugin-5.19.13.jar.stabilized activemq-perf-maven-plugin-5.19.13.jar.stabilized activemq-maven-plugin-5.19.13.jar.stabilized activemq-web-5.19.13.jar.stabilized activemq-osgi-5.19.13.jar.stabilized apache-activemq-5.19.13-bin.zip.stabilized"
+stabilize_ignoredFiles="activemq-rar-5.19.13.rar activemq-web-console-5.19.13.war apache-activemq-5.19.13-bin.tar.gz"

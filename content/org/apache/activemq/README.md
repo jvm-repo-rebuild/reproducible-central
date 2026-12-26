@@ -61,10 +61,10 @@ Source code: [https://github.com/apache/activemq.git](https://github.com/apache/
 * [org.apache.activemq:apache-activemq](https://central.sonatype.com/artifact/org.apache.activemq/apache-activemq/overview)
 </details>
 
-rebuilding **62 releases** of org.apache.activemq:activemq-parent:
+rebuilding **63 releases** of org.apache.activemq:activemq-parent:
 - **38** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 24 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 6, 0 had all their differences removed :recycle:, 6 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 25 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 7, 0 had all their differences removed :recycle:, 7 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
@@ -96,7 +96,7 @@ rebuilding **62 releases** of org.apache.activemq:activemq-parent:
 | [6.1.0](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/6.1.0/pom) | [mvn jdk17](activemq-6.1.0.buildspec) | [result](activemq-parent-6.1.0.buildinfo): [95 :white_check_mark: ](activemq-parent-6.1.0.buildcompare) | | 216M |
 | [6.0.1](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/6.0.1/pom) | [mvn jdk17](activemq-6.0.1.buildspec) | [result](activemq-parent-6.0.1.buildinfo): [95 :white_check_mark: ](activemq-parent-6.0.1.buildcompare) | | 213M |
 | [6.0.0](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/6.0.0/pom) | [mvn jdk17](activemq-6.0.0.buildspec) | [result](activemq-parent-6.0.0.buildinfo): [95 :white_check_mark: ](activemq-parent-6.0.0.buildcompare) | | 213M |
-| [5.19.13](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/5.19.13/pom) | | | |
+| [5.19.13](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/5.19.13/pom) | [mvn jdk11](activemq-5.19.13.buildspec) | [result](activemq-parent-5.19.13.buildinfo): [61 :white_check_mark:  35 :warning:](activemq-parent-5.19.13.buildcompare) | 32 :rotating_light: 3 :no_entry_sign: | 211M |
 | [5.19.12](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/5.19.12/pom) | [mvn jdk11](activemq-5.19.12.buildspec) | [result](activemq-parent-5.19.12.buildinfo): [96 :white_check_mark: ](activemq-parent-5.19.12.buildcompare) | | 209M |
 | [5.19.11](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/5.19.11/pom) | [mvn jdk11](activemq-5.19.11.buildspec) | [result](activemq-parent-5.19.11.buildinfo): [96 :white_check_mark: ](activemq-parent-5.19.11.buildcompare) | | 209M |
 | [5.19.10](https://central.sonatype.com/artifact/org.apache.activemq/activemq-parent/5.19.10/pom) | [mvn jdk11](activemq-5.19.10.buildspec) | [result](activemq-parent-5.19.10.buildinfo): [96 :white_check_mark: ](activemq-parent-5.19.10.buildcompare) | | 209M |
