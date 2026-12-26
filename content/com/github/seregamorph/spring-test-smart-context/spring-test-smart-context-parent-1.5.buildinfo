@@ -1,0 +1,52 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=spring-test-smart-context parent
+group-id=com.github.seregamorph
+artifact-id=spring-test-smart-context-parent
+version=1.5
+
+# source information
+source.scm.uri=scm:git:git@github.com:seregamorph/spring-test-smart-context.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.1
+java.vendor=Oracle Corporation
+os.name=Linux
+os.version=7.0.0-48-generic
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.aggregate.artifact-id=spring-test-smart-context
+
+# aggregated output
+
+outputs.0.coordinates=com.github.seregamorph:spring-test-smart-context-parent
+
+outputs.0.0.groupId=com.github.seregamorph
+outputs.0.0.filename=spring-test-smart-context-parent-1.5.pom
+outputs.0.0.length=11957
+outputs.0.0.checksums.sha512=3aafbbca33ab4fc7be2397a52c406b1430b58640db5fef6a349c004832c2abf5adc85f93ade30f1f20be1644162b7d7edfed407fc8e581945712642a3a5b4076
+
+outputs.1.coordinates=com.github.seregamorph:spring-test-smart-context
+
+outputs.1.0.groupId=com.github.seregamorph
+outputs.1.0.filename=spring-test-smart-context-1.5.pom
+outputs.1.0.length=4264
+outputs.1.0.checksums.sha512=a114c461df9cc18ada3f0f57e555e80a3ea6e43ee7493d51216318b4a7a459c012cb11b1c48425a5335fab8c8c1f1838be12c7dbb2066a70c34e54267027efed
+
+outputs.1.1.groupId=com.github.seregamorph
+outputs.1.1.filename=spring-test-smart-context-1.5.jar
+outputs.1.1.length=72703
+outputs.1.1.checksums.sha512=ff3cb972d371e87a356b422ba13bca7c9a7fd55a8b83ae905888bf9d38a9b65fe806d8a775b0db6b68d90bc375e7580c33902caf0cd5a1259c85cfdc9496658e
+
+outputs.1.2.groupId=com.github.seregamorph
+outputs.1.2.filename=spring-test-smart-context-1.5-sources.jar
+outputs.1.2.length=39955
+outputs.1.2.checksums.sha512=533a5bd9ee376bf78b0c8e9b087e9a0b82c6ed9b523e4d454ffa6c1bee27d6202be3e88f6c0cb05eebd181130af73eb402120fbe6cd5ae85c66c169ef3e6f182
