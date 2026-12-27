@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Common DAO
+group-id=com.hibegin
+artifact-id=common-dao
+version=1.2.6
+
+# source information
+source.scm.uri=scm:git:https://github.com/94fzb/common-dao
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=11.0.33.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1021-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+
+# output
+
+outputs.0.groupId=com.hibegin
+outputs.0.filename=common-dao-1.2.6.pom
+outputs.0.length=8769
+outputs.0.checksums.sha512=ccae98c04b05f660bc0665e66f6ccfe784a97d291f996a27ab3adbbeaa5427b7293f17b27822ffc8230685e1b4399fc6e901965454087f1d3a5e2c9f24ca0d76
+
+outputs.1.groupId=com.hibegin
+outputs.1.filename=common-dao-1.2.6.jar
+outputs.1.length=94860
+outputs.1.checksums.sha512=166a9c167c6d5f852281a4aa6cb1df792af57f409ae8215ff1d324ac5dd331ee1996073547643abf71cf195efedb0aac0fa62f7ba05a8052a56554d7170ddf32
+
+outputs.2.groupId=com.hibegin
+outputs.2.filename=common-dao-1.2.6-sources.jar
+outputs.2.length=47178
+outputs.2.checksums.sha512=10b4c3c868491d355ea73266c8eeae7f5010396f82fdf9bc34c11b6c53c017b47dcf372d12f69a88b73eb0515962dadf5be2bc9c2639bf6ba77c5d55427ddc7a
