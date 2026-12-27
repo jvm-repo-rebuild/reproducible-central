@@ -23,6 +23,7 @@ rebuilding **117 releases** of eu.maveniverse.maven.toolbox:toolbox:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [0.17.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.toolbox/toolbox/0.17.0/pom) | | | |
 | [0.16.2](https://central.sonatype.com/artifact/eu.maveniverse.maven.toolbox/toolbox/0.16.2/pom) | [mvn jdk25](toolbox-0.16.2.buildspec) | [result](toolbox-0.16.2.buildinfo): [14 :white_check_mark:  1 :warning:](toolbox-0.16.2.buildcompare) | 1 :recycle: | 37M |
 | [0.16.1](https://central.sonatype.com/artifact/eu.maveniverse.maven.toolbox/toolbox/0.16.1/pom) | [mvn jdk25](toolbox-0.16.1.buildspec) | [result](toolbox-0.16.1.buildinfo): [14 :white_check_mark:  1 :warning:](toolbox-0.16.1.buildcompare) | 1 :recycle: | 37M |
 | [0.16.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.toolbox/toolbox/0.16.0/pom) | [mvn jdk21](toolbox-0.16.0.buildspec) | [result](toolbox-0.16.0.buildinfo): [14 :white_check_mark:  1 :warning:](toolbox-0.16.0.buildcompare) | 1 :recycle: | 37M |

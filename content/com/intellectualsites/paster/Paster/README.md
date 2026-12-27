@@ -13,6 +13,8 @@ rebuilding **2 releases** of com.intellectualsites.paster:Paster:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.1.9](https://central.sonatype.com/artifact/com.intellectualsites.paster/Paster/1.1.9/pom) | | | |
+| [1.1.8](https://central.sonatype.com/artifact/com.intellectualsites.paster/Paster/1.1.8/pom) | | | |
 | [1.1.7](https://central.sonatype.com/artifact/com.intellectualsites.paster/Paster/1.1.7/pom) | [gradle jdk17](Paster-1.1.7.buildspec) | [result](Paster-1.1.7.buildinfo): [3 :white_check_mark: ](Paster-1.1.7.buildcompare) | | 15K |
 | [1.1.6](https://central.sonatype.com/artifact/com.intellectualsites.paster/Paster/1.1.6/pom) | [gradle jdk17](Paster-1.1.6.buildspec) | [result](Paster-1.1.6.buildinfo): [4 :white_check_mark: ](Paster-1.1.6.buildcompare) | | 19K |
 
