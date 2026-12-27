@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/teams4j/teams4j.git](https://github.com/teams4j/teams4j.git)
 
-<details><summary>This project defines 23 modules:</summary>
+<details><summary>This project defines 25 modules:</summary>
 
 * [io.github.teams4j:teams4j-bom](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-bom/overview)
 * [io.github.teams4j:teams4j-bot](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-bot/overview)
@@ -23,6 +23,8 @@ Source code: [https://github.com/teams4j/teams4j.git](https://github.com/teams4j
 * [io.github.teams4j:teams4j-cards-kotlin](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards-kotlin/overview)
 * [io.github.teams4j:teams4j-cards-kotlinx](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards-kotlinx/overview)
 * [io.github.teams4j:teams4j-http](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-http/overview)
+* [io.github.teams4j:teams4j-http-ktor](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-http-ktor/overview)
+* [io.github.teams4j:teams4j-http-okhttp](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-http-okhttp/overview)
 * [io.github.teams4j:teams4j-log4j2](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-log4j2/overview)
 * [io.github.teams4j:teams4j-logback](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-logback/overview)
 * [io.github.teams4j:teams4j-logging-core](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-logging-core/overview)
@@ -34,13 +36,14 @@ Source code: [https://github.com/teams4j/teams4j.git](https://github.com/teams4j
 * [io.github.teams4j:teams4j-webhook-spring-boot4-starter](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-webhook-spring-boot4-starter/overview)
 </details>
 
-rebuilding **6 releases** of io.github.teams4j:teams4j-cards:
+rebuilding **7 releases** of io.github.teams4j:teams4j-cards:
 - **6** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+- 1 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 1, 0 had all their differences removed :recycle:, 1 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.7.0](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards/0.7.0/pom) | | | |
+| [0.7.0](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards/0.7.0/pom) | [gradle jdk21](teams4j-cards-0.7.0.buildspec) | [result](teams4j-cards-0.7.0.buildinfo): [64 :white_check_mark:  21 :warning:](teams4j-cards-0.7.0.buildcompare) | 21 :no_entry_sign: | 1.8M |
 | [0.6.0](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards/0.6.0/pom) | | | |
 | [0.5.1](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards/0.5.1/pom) | [gradle jdk21](teams4j-cards-0.5.1.buildspec) | [result](teams4j-cards-0.5.1.buildinfo): [77 :white_check_mark: ](teams4j-cards-0.5.1.buildcompare) | | 1.7M |
 | [0.5.0](https://central.sonatype.com/artifact/io.github.teams4j/teams4j-cards/0.5.0/pom) | [gradle jdk21](teams4j-cards-0.5.0.buildspec) | [result](teams4j-cards-0.5.0.buildinfo): [58 :white_check_mark: ](teams4j-cards-0.5.0.buildcompare) | | 1.4M |
