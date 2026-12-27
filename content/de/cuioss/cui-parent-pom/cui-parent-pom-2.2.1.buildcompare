@@ -1,0 +1,7 @@
+version=2.2.1
+ok=9
+ko=0
+ignored=0
+okFiles="cui-parent-pom-2.2.1.pom cui-java-bom-2.2.1.pom cui-java-parent-2.2.1.pom cui-quarkus-parent-2.2.1.pom jakarta-ee-parent-2.2.1.pom jakarta-ee-bom-2.2.1.pom quarkus-bom-2.2.1.pom jakarta-ee-orthogonal-2.2.1.pom microprofile-bom-2.2.1.pom"
+koFiles=""
+ignoredFiles=""
