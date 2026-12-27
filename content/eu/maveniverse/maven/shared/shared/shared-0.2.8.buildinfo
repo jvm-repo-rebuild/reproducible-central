@@ -1,0 +1,86 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=eu.maveniverse.maven.shared:shared
+group-id=eu.maveniverse.maven.shared
+artifact-id=shared
+version=0.2.8
+
+# source information
+source.scm.uri=scm:git:git@github.com:maveniverse/maven-shared.git
+source.scm.tag=release-0.2.8
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.9
+mvn.aggregate.artifact-id=plugin
+
+# aggregated output
+
+outputs.0.coordinates=eu.maveniverse.maven.shared:shared
+
+outputs.0.0.groupId=eu.maveniverse.maven.shared
+outputs.0.0.filename=shared-0.2.8.pom
+outputs.0.0.length=6852
+outputs.0.0.checksums.sha512=3bb428e30f61d08f63d2183f68f179ae8fb0fe6a15efd2c1f30acb0c89b24eded39c3b77c90e1de368ed0b52af4db42b6c6e56ce422671e1f320ddbbaf6bffce
+
+outputs.1.coordinates=eu.maveniverse.maven.shared:core
+
+outputs.1.0.groupId=eu.maveniverse.maven.shared
+outputs.1.0.filename=core-0.2.8.pom
+outputs.1.0.length=1270
+outputs.1.0.checksums.sha512=971f76c5e86804763d3a73a54ab73c96a813232ce75fdb3b5b7de313562c81f1ece9ecb07085424448111528e92200db14e259dd86ad002c0c57dde96e1fc58d
+
+outputs.1.1.groupId=eu.maveniverse.maven.shared
+outputs.1.1.filename=core-0.2.8.jar
+outputs.1.1.length=21764
+outputs.1.1.checksums.sha512=d9e53be861bf70305109015d39424b1d7b37bf5a16ad09f27e3b22860e9e0c8ab8235d24247a2d23f5fe7cbc2d1ccd37dd34b674b850c2589d5ff18f6f33b4f3
+
+outputs.1.2.groupId=eu.maveniverse.maven.shared
+outputs.1.2.filename=core-0.2.8-sources.jar
+outputs.1.2.length=14016
+outputs.1.2.checksums.sha512=57ef519bbc10f3bcff2f54f17371c852bed1cb88a79e34d0d2df95e28d40cc59e0ce767074cc095c8180a6158861bd4ca4a7c54a18dab4ee34646465292afff3
+
+outputs.2.coordinates=eu.maveniverse.maven.shared:extension
+
+outputs.2.0.groupId=eu.maveniverse.maven.shared
+outputs.2.0.filename=extension-0.2.8.pom
+outputs.2.0.length=2619
+outputs.2.0.checksums.sha512=e295964cde2ef0fbff095d8c48cd95cf34a5ad2d3ec1dbda257305c25183706246fe52308aca6477a761172846bbdf7962a5a0ad698271d2a04e03e7bfb5a62e
+
+outputs.2.1.groupId=eu.maveniverse.maven.shared
+outputs.2.1.filename=extension-0.2.8.jar
+outputs.2.1.length=6153
+outputs.2.1.checksums.sha512=b7dda6145681718da4866d00689ca8be61e9a62f87e0fe873532c54c87576cd8930ce899d5d9d3e684de9bfe289a77653ad4f386b07065d4e1929d304df5f65f
+
+outputs.2.2.groupId=eu.maveniverse.maven.shared
+outputs.2.2.filename=extension-0.2.8-sources.jar
+outputs.2.2.length=5890
+outputs.2.2.checksums.sha512=c8dfb7364eaf666b520cc8e026d944e2f04be631c27e8747a7f9c06985ae187b7b1a8a6413484b8e1a61a1077f15d5f8c134707f9ce0ad16b121547ac9646da2
+
+outputs.3.coordinates=eu.maveniverse.maven.shared:plugin
+
+outputs.3.0.groupId=eu.maveniverse.maven.shared
+outputs.3.0.filename=plugin-0.2.8.pom
+outputs.3.0.length=2812
+outputs.3.0.checksums.sha512=2efeca2b5f513e3223bd4d24009c2539e4feb74f34a968436e73e66d22343d36b222f553de16fe2605c2bb80fcfd849d3dcc0f6499f787f4d5a47836b76eb771
+
+outputs.3.1.groupId=eu.maveniverse.maven.shared
+outputs.3.1.filename=plugin-0.2.8.jar
+outputs.3.1.length=4233
+outputs.3.1.checksums.sha512=9a9617d4e80fda8e6617c6f6c8623907772d633ea162c5b5800b3f2483fa7110ff71435092fc5ae76d184c01a69e55226d362376d6766ca18fdea4f73e5f6c24
+
+outputs.3.2.groupId=eu.maveniverse.maven.shared
+outputs.3.2.filename=plugin-0.2.8-sources.jar
+outputs.3.2.length=4860
+outputs.3.2.checksums.sha512=8cec933e3c48b7b19c7bb4c24ebf12cb4ac120c1ed382b0a6709bcaead4a7704a10d3580c6f65b778ab526b62198ff28b97324aaacd322fc6070a45a2abc7622
