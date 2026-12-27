@@ -1,0 +1,63 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Source Plugin
+group-id=org.apache.maven.plugins
+artifact-id=maven-source-plugin
+version=4.0.0-beta-2
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/maven-source-plugin.git
+source.scm.tag=maven-source-plugin-4.0.0-beta-2
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=4.0.0-rc-7
+mvn.minimum.version=4.0.0-rc-7
+
+# output
+
+outputs.0.groupId=org.apache.maven.plugins
+outputs.0.filename=maven-source-plugin-4.0.0-beta-2.pom
+outputs.0.length=6483
+outputs.0.checksums.sha512=2f0abb9147d60689103d01e7937423fd0b353de6ca84c0e4d24ddd8ab5a719cf824107bc38b9409f762ff3af30cfba3f422f517c927a493fed4ec14130085662
+
+outputs.1.groupId=org.apache.maven.plugins
+outputs.1.filename=maven-source-plugin-4.0.0-beta-2-build.pom
+outputs.1.length=7637
+outputs.1.checksums.sha512=5c17d46da3a63f52688df948accd26e3bab973a9800d4dbae78563e004f8fcf1f499485c2ba3b57c09efc6a2226cfadd019ca850eb3656626ac4e7dd97afe1a3
+
+outputs.2.groupId=org.apache.maven.plugins
+outputs.2.filename=maven-source-plugin-4.0.0-beta-2.jar
+outputs.2.length=39241
+outputs.2.checksums.sha512=02501ac04899b95b647a2b9cbec2ef5e506879b14207c88373c98e43cacc5ea7ec788bdd416e91dc21c611035c4033482bf6b585e7d313c0e0f3f2cf3cf9f238
+
+outputs.3.groupId=org.apache.maven.plugins
+outputs.3.filename=maven-source-plugin-4.0.0-beta-2-source-release.zip
+outputs.3.length=241011
+outputs.3.checksums.sha512=0372b99dc5902615092ecad65be8a05a3c019ca25b16c09efd152d2f63ee5509031b70b9b42d68f102674d64a0d3921d1b7cc32162de6be540166fad69946c27
+
+outputs.4.groupId=org.apache.maven.plugins
+outputs.4.filename=maven-source-plugin-4.0.0-beta-2-sources.jar
+outputs.4.length=25447
+outputs.4.checksums.sha512=0faed177844038ed1095c2b0f8ebe60e0601f1bd34b3c3e6e59ab3947a7b57198c1fc0848efdc3c2fc816e42774bea3c53c2ea2e638ab9568b6c5c311bf0443a
+
+outputs.5.groupId=org.apache.maven.plugins
+outputs.5.filename=maven-source-plugin-4.0.0-beta-2-cyclonedx.xml
+outputs.5.length=60948
+outputs.5.checksums.sha512=54ddd443cb0fde078c6d3c62b3d96d15cc7b4e3127ce8d5e0a11d97e6695c0b064ef845e9aa26d1f4f7d68e4dd4a9b4516bdcac5eebdcd5b041de93a66f4624d
+
+outputs.6.groupId=org.apache.maven.plugins
+outputs.6.filename=maven-source-plugin-4.0.0-beta-2-cyclonedx.json
+outputs.6.length=66417
+outputs.6.checksums.sha512=a0079fe59c7f778836fe551518bd8cac12844073cb53073b9dea228ba2b72dc1599b512d3a9d55f37709ac2c3f7668d21300ecd92033e6bc8301d0249b481167
