@@ -1,0 +1,53 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=License Maven Plugin
+group-id=org.codehaus.mojo
+artifact-id=license-maven-plugin
+version=2.11.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/license-maven-plugin.git
+source.scm.tag=2.11.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.3
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=license-maven-plugin-2.11.0.pom
+outputs.0.length=26631
+outputs.0.checksums.sha512=a9000e32e152a45bbabddff30a399b06f770dd364e984bf459b49ca1bdb788164021577cd350874c5f6894c62da8227c4622bee90377439b361e2b84dadb2647
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=license-maven-plugin-2.11.0.jar
+outputs.1.length=661367
+outputs.1.checksums.sha512=0efbe6b43a44782bb2352ee0c084fd9a82620cb900a572dfa930b4a3a96e2f30c6bd0e6a7447a704271de4dc51489c3792722ff346919ab22413c14231ae9c28
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=license-maven-plugin-2.11.0-third-party.properties
+outputs.2.length=966
+outputs.2.checksums.sha512=af679b6ba78a2e9ff1672dc60dc4eef5ca53a184d124468a50ed3af10257751bd62250b498605b1eb63a02013709f5b18fe0842cf82496135318eec019257380
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=license-maven-plugin-2.11.0-source-release.zip
+outputs.3.length=1162434
+outputs.3.checksums.sha512=a06d6e7869023926668792b115000e4f82ba37d7d76ae0c1e2ec116002fd076a65969ce1f079da2f6f76de75417c257e3fcf3fbd9cec48d58410c1c85a006b73
+
+outputs.4.groupId=org.codehaus.mojo
+outputs.4.filename=license-maven-plugin-2.11.0-sources.jar
+outputs.4.length=434663
+outputs.4.checksums.sha512=031f2b04a89e6a0567596ee71578641772025450504c734b4fcb5d9445c5907eac421603bcb6e35298bdf30b60788b75c0be525730d678d25b9891ecb700b4ad
