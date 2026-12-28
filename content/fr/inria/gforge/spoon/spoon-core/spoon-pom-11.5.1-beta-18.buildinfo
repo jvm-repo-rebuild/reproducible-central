@@ -1,0 +1,76 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Spoon POM
+group-id=fr.inria.gforge.spoon
+artifact-id=spoon-pom
+version=11.5.1-beta-18
+
+# source information
+source.scm.uri=scm:git:https://github.com/INRIA/spoon.git
+source.scm.tag=v11.5.1-beta-18
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+mvn.aggregate.artifact-id=spoon-pom
+
+# aggregated output
+
+outputs.0.coordinates=fr.inria.gforge.spoon:spoon-core
+
+outputs.0.0.groupId=fr.inria.gforge.spoon
+outputs.0.0.filename=spoon-core-11.5.1-beta-18.pom
+outputs.0.0.length=10184
+outputs.0.0.checksums.sha512=6b0b4b916d00c4d0010c6078f8454a2219c18c8a2c8895cca95eb5a0fee1dab92dc44f9b7093d582fdf83674a2d190974484e84d8d7e6634b79832e82ca0189d
+
+outputs.0.1.groupId=fr.inria.gforge.spoon
+outputs.0.1.filename=spoon-core-11.5.1-beta-18.jar
+outputs.0.1.length=1972496
+outputs.0.1.checksums.sha512=1e9f3b3498772c7ae2b939b7b15615c989a38a7d6a6a87f491b56ccd887b28820c2b08c015fd029803bb36fe8426cc02f130cb0b66c35df12ca07f4a9aefdbba
+
+outputs.0.2.groupId=fr.inria.gforge.spoon
+outputs.0.2.filename=spoon-core-11.5.1-beta-18-jar-with-dependencies.jar
+outputs.0.2.length=15502036
+outputs.0.2.checksums.sha512=dcd3cff0059b9ccbdda7f914035d120957708f9a14043714e5ac38c8395e3fbb9668033696243c755f8cf1d4120fbed3939184c369d64058e973488ab488b196
+
+outputs.0.3.groupId=fr.inria.gforge.spoon
+outputs.0.3.filename=spoon-core-11.5.1-beta-18-sources.jar
+outputs.0.3.length=1093423
+outputs.0.3.checksums.sha512=142f1495ba6afcc5338ccaa9eef7c2e43dbccb16ba61c70272f30f1172c6cc659a887ae666716236c950194001ba02c4df06ce933b48014cb212de7742096803
+
+outputs.1.coordinates=fr.inria.gforge.spoon:spoon-javadoc
+
+outputs.1.0.groupId=fr.inria.gforge.spoon
+outputs.1.0.filename=spoon-javadoc-11.5.1-beta-18.pom
+outputs.1.0.length=3326
+outputs.1.0.checksums.sha512=33c4fe1054b6d20fcad193b195d0131662f17990e5fd41857b4db798d33a0617976cab116afd489fb4a88062feb78698e296ee4d2d59afee24e2f19f8f01b53b
+
+outputs.1.1.groupId=fr.inria.gforge.spoon
+outputs.1.1.filename=spoon-javadoc-11.5.1-beta-18.jar
+outputs.1.1.length=60903
+outputs.1.1.checksums.sha512=06b3640bf58da31a1e260e694426010dacb9398cd5f298305f7c365800f52739a838292326862e6d2588e95afae0d4f0b2ab65a45abad5d3883e6f0dfb8069b7
+
+outputs.1.2.groupId=fr.inria.gforge.spoon
+outputs.1.2.filename=spoon-javadoc-11.5.1-beta-18-sources.jar
+outputs.1.2.length=31013
+outputs.1.2.checksums.sha512=eac913e33090e1b54d9b03c21bd47512929fee269f24b033171fe781a10602b719d76da8851b9cdccb066fd72f1b3f688638deb4776c1e46eb107038767e1ca6
+
+outputs.2.coordinates=fr.inria.gforge.spoon:spoon-pom
+
+outputs.2.0.groupId=fr.inria.gforge.spoon
+outputs.2.0.filename=spoon-pom-11.5.1-beta-18.pom
+outputs.2.0.length=24371
+outputs.2.0.checksums.sha512=dd3f5397b5e4a474544d4686f0253ad7a41fe60ae06de3cfb605ccb7616ae0c3f6688df81262c78cbff11ca77d16c7d1d7b4a841b889e9678addce4583ef14d9
+# ignored spoon-pom-11.5.1-beta-18-cyclonedx.xml
+# ignored spoon-pom-11.5.1-beta-18-cyclonedx.json
