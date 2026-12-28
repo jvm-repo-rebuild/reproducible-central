@@ -25,6 +25,7 @@ rebuilding **123 releases** of com.hibegin:zrlog-base:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [4.1.0](https://central.sonatype.com/artifact/com.hibegin/zrlog-base/4.1.0/pom) | | | |
 | [4.0.2](https://central.sonatype.com/artifact/com.hibegin/zrlog-base/4.0.2/pom) | [mvn jdk21](zrlog-base-4.0.2.buildspec) | [result](zrlog-base-4.0.2.buildinfo): [19 :white_check_mark: ](zrlog-base-4.0.2.buildcompare) | | 896K |
 | [4.0.1](https://central.sonatype.com/artifact/com.hibegin/zrlog-base/4.0.1/pom) | [mvn jdk21](zrlog-base-4.0.1.buildspec) | [result](zrlog-base-4.0.1.buildinfo): [19 :white_check_mark: ](zrlog-base-4.0.1.buildcompare) | | 769K |
 | [4.0.0](https://central.sonatype.com/artifact/com.hibegin/zrlog-base/4.0.0/pom) | [mvn jdk21](zrlog-base-4.0.0.buildspec) | [result](zrlog-base-4.0.0.buildinfo): [19 :white_check_mark: ](zrlog-base-4.0.0.buildcompare) | | 635K |

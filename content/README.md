@@ -59,7 +59,7 @@ Reproducible Builds for Maven Central Repository
 | | [javabean-tester](../content/com/github/hazendaz/javabean-tester/README.md) | 26 | 22 :white_check_mark: / 4 :warning: |
 | | [jmockit](../content/com/github/hazendaz/jmockit/README.md) | 11 | 10 :white_check_mark: / 1 :warning: |
 | | [sitemesh](../content/com/github/hazendaz/sitemesh/README.md) | 12 | 12 :white_check_mark: |
-| | [smartsprites](../content/com/github/hazendaz/smartsprites/README.md) | 4 | 4 :white_check_mark: |
+| | [smartsprites](../content/com/github/hazendaz/smartsprites/README.md) | 5 | 4 :white_check_mark: / 1 :warning: |
 | com.github.hazendaz.git | [github-desktop](../content/com/github/hazendaz/git/github-desktop/README.md) | 57 | 21 :white_check_mark: / 36 :warning: |
 | com.github.hazendaz.maven | [coveralls-maven-plugin](../content/com/github/hazendaz/maven/coveralls-maven-plugin/README.md) | 11 | 11 :white_check_mark: |
 | | [directory-maven-plugin](../content/com/github/hazendaz/maven/directory-maven-plugin/README.md) | 8 | 8 :white_check_mark: |
@@ -120,7 +120,7 @@ Reproducible Builds for Maven Central Repository
 | com.google.guava | [guava](../content/com/google/guava/README.md) | 54 | 36 :white_check_mark: / 18 :warning: |
 | com.google.mug | [mug](../content/com/google/mug/README.md) | 24 | 24 :white_check_mark: |
 | com.google.code.gson | [gson](../content/com/google/code/gson/README.md) | 9 | 9 :white_check_mark: |
-| com.hibegin | [common-dao](../content/com/hibegin/common-dao/README.md) | 41 | 28 :white_check_mark: / 13 :warning: |
+| com.hibegin | [common-dao](../content/com/hibegin/common-dao/README.md) | 42 | 29 :white_check_mark: / 13 :warning: |
 | | [zrlog-base](../content/com/hibegin/zrlog-base/README.md) | 123 | 26 :white_check_mark: / 97 :warning: |
 | com.homeofthewizard | [gcp-secretmanager-maven-plugin](../content/com/homeofthewizard/gcp-secretmanager-maven-plugin/README.md) | 1 | 1 :white_check_mark: |
 | | [spring-bridge-maven-plugin](../content/com/homeofthewizard/spring-bridge-maven-plugin/README.md) | 1 | 1 :white_check_mark: |
@@ -130,7 +130,7 @@ Reproducible Builds for Maven Central Repository
 | com.intellectualsites.bom | [bom-newest](../content/com/intellectualsites/bom/bom-newest/README.md) | 11 | 11 :white_check_mark: |
 | com.intellectualsites.* | [fastasyncvoxelsniper](../content/com/intellectualsites/fastasyncvoxelsniper/fastasyncvoxelsniper/README.md) | 6 | 5 :white_check_mark: / 1 :warning: |
 | | [informative-annotations](../content/com/intellectualsites/informative-annotations/informative-annotations/README.md) | 2 | 2 :white_check_mark: |
-| | [paster](../content/com/intellectualsites/paster/Paster/README.md) | 2 | 2 :white_check_mark: |
+| | [paster](../content/com/intellectualsites/paster/Paster/README.md) | 4 | 4 :white_check_mark: |
 | | [plotsquared](../content/com/intellectualsites/plotsquared/plotsquared-bukkit/README.md) | 13 | 11 :white_check_mark: / 2 :warning: |
 | com.io7m.* | [*.abstand](../content/com/io7m/abstand/README.md) | 4 | 4 :white_check_mark: |
 | | [*.anethum](../content/com/io7m/anethum/README.md) | 6 | 6 :white_check_mark: |
@@ -249,14 +249,14 @@ Reproducible Builds for Maven Central Repository
 | cool.klass | [klass](../content/cool/klass/README.md) | 7 | 7 :warning: |
 | de.jflex | [jflex](../content/de/jflex/README.md) | 2 | 1 :white_check_mark: / 1 :warning: |
 | de.cuioss | [cui-java-tools](../content/de/cuioss/cui-java-tools/README.md) | 9 | 9 :white_check_mark: |
-| | [cui-parent-pom](../content/de/cuioss/cui-parent-pom/README.md) | 79 | 73 :white_check_mark: / 6 :warning: |
+| | [cui-parent-pom](../content/de/cuioss/cui-parent-pom/README.md) | 80 | 74 :white_check_mark: / 6 :warning: |
 | de.gematik.pki | [gemLibPki](../content/de/gematik/pki/gemLibPki/README.md) | 33 | 33 :white_check_mark: |
 | de.gematik.pki.gemlibpki | [gemLibPki](../content/de/gematik/pki/gemlibpki-old/README.md) | 3 | 3 :warning: |
 | de.knightsoft-net | [gwt-commons-codec](../content/de/knightsoft-net/gwt-commons-codec/README.md) | 7 | 7 :white_check_mark: |
 | | [gwt-commons-lang3](../content/de/knightsoft-net/gwt-commons-lang3/README.md) | 10 | 8 :white_check_mark: / 2 :warning: |
 | | [gwt-commons-validator](../content/de/knightsoft-net/gwt-commons-validator/README.md) | 7 | 5 :white_check_mark: / 2 :warning: |
 | de.unentscheidbar | [migratedb](../content/de/unentscheidbar/migratedb/README.md) | 11 | 10 :white_check_mark: / 1 :warning: |
-| dev.langchain4j | [langchain4j](../content/dev/langchain4j/README.md) | 87 | 62 :white_check_mark: / 25 :warning: |
+| dev.langchain4j | [langchain4j](../content/dev/langchain4j/README.md) | 88 | 63 :white_check_mark: / 25 :warning: |
 | dev.aspectj | [aspectj-maven-plugin](../content/dev/aspectj/aspectj-maven-plugin/README.md) | 2 | 2 :warning: |
 | dev.cdevents | [cdevents-sdk-java](../content/dev/cdevents/cdevents-sdk-java/README.md) | 3 | 3 :warning: |
 | dev.langchain4j.cdi | [langchain4j-cdi-parent](../content/dev/langchain4j/cdi/README.md) | 12 | 12 :white_check_mark: |
@@ -281,16 +281,16 @@ Reproducible Builds for Maven Central Repository
 | | [heimdall](../content/eu/maveniverse/maven/heimdall/README.md) | 4 | 4 :white_check_mark: |
 | | [ipfs](../content/eu/maveniverse/maven/ipfs/README.md) | 9 | 9 :white_check_mark: |
 | | [maven-boms](../content/eu/maveniverse/maven/maven-boms/README.md) | 6 | 6 :white_check_mark: |
-| | [mima](../content/eu/maveniverse/maven/mima/README.md) | 76 | 72 :white_check_mark: / 4 :warning: |
+| | [mima](../content/eu/maveniverse/maven/mima/README.md) | 77 | 73 :white_check_mark: / 4 :warning: |
 | | [mimir](../content/eu/maveniverse/maven/mimir/README.md) | 51 | 50 :white_check_mark: / 1 :warning: |
 | | [nisse](../content/eu/maveniverse/maven/nisse/README.md) | 42 | 42 :white_check_mark: |
 | | [njord](../content/eu/maveniverse/maven/njord/README.md) | 46 | 46 :white_check_mark: |
 | | [scalpel](../content/eu/maveniverse/maven/scalpel/README.md) | 19 | 19 :white_check_mark: |
-| | [toolbox](../content/eu/maveniverse/maven/toolbox/README.md) | 117 | 93 :white_check_mark: / 24 :warning: |
+| | [toolbox](../content/eu/maveniverse/maven/toolbox/README.md) | 118 | 93 :white_check_mark: / 25 :warning: |
 | | [toolrunner](../content/eu/maveniverse/maven/toolrunner/README.md) | 13 | 13 :white_check_mark: |
 | | [zippy](../content/eu/maveniverse/maven/zippy/README.md) | 3 | 3 :white_check_mark: |
 | | [mase](../content/eu/maveniverse/maven/mase/mase/README.md) | 7 | 7 :white_check_mark: |
-| | [shared](../content/eu/maveniverse/maven/shared/shared/README.md) | 20 | 20 :white_check_mark: |
+| | [shared](../content/eu/maveniverse/maven/shared/shared/README.md) | 21 | 21 :white_check_mark: |
 | fr.inria.gforge.spoon | [spoon-core](../content/fr/inria/gforge/spoon/spoon-core/README.md) | 206 | 102 :white_check_mark: / 104 :warning: |
 | fr.marcwrobel | [jbanking](../content/fr/marcwrobel/jbanking/README.md) | 3 | 3 :white_check_mark: |
 | fr.vidal.oss | [atom-jaxb](../content/fr/vidal/oss/README.md) | 9 | 6 :white_check_mark: / 3 :warning: |
@@ -361,7 +361,7 @@ Reproducible Builds for Maven Central Repository
 | io.github.sebastian-toepfer.json.rpc | [json-printable-maven-plugin](../content/io/github/sebastian-toepfer/json/rpc/json-printable-maven-plugin/README.md) | 6 | 6 :white_check_mark: |
 | | [json-rpc](../content/io/github/sebastian-toepfer/json/rpc/json-rpc/README.md) | 6 | 6 :white_check_mark: |
 | io.github.shanqiang-sq | [jstream](../content/io/github/shanqiang-sq/jstream/README.md) | 28 | 28 :white_check_mark: |
-| io.github.teams4j | [teams4j](../content/io/github/teams4j/teams4j-cards/README.md) | 6 | 6 :white_check_mark: |
+| io.github.teams4j | [teams4j](../content/io/github/teams4j/teams4j-cards/README.md) | 8 | 6 :white_check_mark: / 2 :warning: |
 | io.github.tfw-org | [tfw](../content/io/github/tfw-org/tfw/README.md) | 2 | 2 :white_check_mark: |
 | io.github.xanthic.cache | [cache-api](../content/io/github/xanthic/cache/cache-api/README.md) | 3 | 3 :white_check_mark: |
 | io.github.zlika | [reproducible-build-maven-plugin](../content/io/github/zlika/reproducible-build-maven-plugin/README.md) | 2 | 2 :white_check_mark: |
@@ -567,7 +567,7 @@ Reproducible Builds for Maven Central Repository
 | | [log4j-transform-bom](../content/org/apache/logging/log4j/transform/README.md) | 2 | 2 :white_check_mark: |
 | org.apache.maven.archetype | [maven-archetype](../content/org/apache/maven/archetype/README.md) | 6 | 6 :white_check_mark: |
 | org.apache.maven.archetypes | [maven-archetype-bundles](../content/org/apache/maven/archetypes/README.md) | 1 | 1 :white_check_mark: |
-| org.apache.maven.enforcer | [enforcer](../content/org/apache/maven/enforcer/README.md) | 12 | 12 :white_check_mark: |
+| org.apache.maven.enforcer | [enforcer](../content/org/apache/maven/enforcer/README.md) | 13 | 13 :white_check_mark: |
 | org.apache.maven.executor | [executor](../content/org/apache/maven/executor/README.md) | 1 | 1 :white_check_mark: |
 | org.apache.maven.indexer | [maven-indexer](../content/org/apache/maven/indexer/README.md) | 16 | 14 :white_check_mark: / 2 :warning: |
 | org.apache.maven.jxr | [maven-jxr](../content/org/apache/maven/jxr/README.md) | 8 | 8 :white_check_mark: |
@@ -619,7 +619,7 @@ Reproducible Builds for Maven Central Repository
 | | [maven-scripting-plugin](../content/org/apache/maven/plugins/maven-scripting-plugin/README.md) | 2 | 2 :white_check_mark: |
 | | [maven-shade-plugin](../content/org/apache/maven/plugins/maven-shade-plugin/README.md) | 13 | 13 :white_check_mark: |
 | | [maven-site-plugin](../content/org/apache/maven/plugins/maven-site-plugin/README.md) | 25 | 23 :white_check_mark: / 2 :warning: |
-| | [maven-source-plugin](../content/org/apache/maven/plugins/maven-source-plugin/README.md) | 6 | 5 :white_check_mark: / 1 :warning: |
+| | [maven-source-plugin](../content/org/apache/maven/plugins/maven-source-plugin/README.md) | 7 | 6 :white_check_mark: / 1 :warning: |
 | | [maven-toolchains-plugin](../content/org/apache/maven/plugins/maven-toolchains-plugin/README.md) | 3 | 3 :white_check_mark: |
 | | [maven-war-plugin](../content/org/apache/maven/plugins/maven-war-plugin/README.md) | 6 | 6 :white_check_mark: |
 | org.apache.maven.wrapper | [maven-wrapper](../content/org/apache/maven/plugins/maven-wrapper-plugin/README.md) | 11 | 10 :white_check_mark: / 1 :warning: |
@@ -996,7 +996,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 14 | 14 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 40 | 5 :white_check_mark: / 35 :warning: |
-| **Count:** | **982** | **13434** | **10043** :white_check_mark:<br>**3391** :warning: |
+| **Count:** | **982** | **13447** | **10052** :white_check_mark:<br>**3395** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1006,8 +1006,8 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
 <!-- BEGIN GENERATED STATS -->
 ```
      35 gradle     11
-    271 gradle     17
-    219 gradle     21
+    273 gradle     17
+    221 gradle     21
       5 gradle     24
     153 gradle     25
      35 mvn         7
@@ -1088,11 +1088,11 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-3.9.1  19
       7 mvn-3.9.1  20
     135 mvn-3.9.1  21
-      7 mvn-3.9.1  25
+      8 mvn-3.9.1  25
       5 mvn-3.9.10  17
       1 mvn-3.9.10  21
     255 mvn-3.9.11   8
-    128 mvn-3.9.11  11
+    129 mvn-3.9.11  11
     352 mvn-3.9.11  17
     482 mvn-3.9.11  21
       5 mvn-3.9.11  22
@@ -1105,7 +1105,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     543 mvn-3.9.12  21
      11 mvn-3.9.12  22
      24 mvn-3.9.12  24
-    318 mvn-3.9.12  25
+    320 mvn-3.9.12  25
       9 mvn-3.9.12  26
      19 mvn-3.9.12  27
       1 mvn-3.9.13  17
@@ -1121,7 +1121,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      13 mvn-3.9.16  17
      40 mvn-3.9.16  21
      20 mvn-3.9.16  22
-    102 mvn-3.9.16  25
+    104 mvn-3.9.16  25
       3 mvn-3.9.16  26
       2 mvn-3.9.16  27
      36 mvn-3.9.2   8
@@ -1203,7 +1203,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      17 mvn-3.9.9  22
       4 mvn-3.9.9  23
      48 mvn-3.9.9  24
-     87 mvn-3.9.9  25
+     89 mvn-3.9.9  25
       2 mvn-4.0.0-alpha-12  21
       2 mvn-4.0.0-alpha-12  22
       1 mvn-4.0.0-alpha-13  21
@@ -1234,6 +1234,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       1 mvn-4.0.0-rc-6  22
       9 mvn-4.0.0-rc-6  25
       2 mvn-4.0.0-rc-7  21
+      1 mvn-4.0.0-rc-7  25
      10 mvn-4.0.0-rc-7  27
       2 sbt         8
 ```

@@ -60,9 +60,11 @@ rebuilding **16 releases** of org.apache.jspwiki:jspwiki-builder:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.0.3](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.3/pom) | | | |
 | [3.0.2](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.2/pom) | [mvn jdk17](jspwiki-3.0.2.buildspec) | [result](jspwiki-builder-3.0.2.buildinfo): [175 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.2.buildcompare) | 1 :rotating_light: 1 :no_entry_sign: | 554M |
 | [3.0.1](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.1/pom) | [mvn jdk17 w](jspwiki-3.0.1.buildspec) | [result](jspwiki-builder-3.0.1.buildinfo): [172 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.1.buildcompare) | 2 :rotating_light: | 446M |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.0/pom) | [mvn jdk17 w](jspwiki-3.0.0.buildspec) | :x: | |
+| [2.12.8](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.8/pom) | | | |
 | [2.12.7](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.7/pom) | | | |
 | [2.12.6](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.6/pom) | [mvn jdk17 w](jspwiki-2.12.6.buildspec) | [result](jspwiki-builder-2.12.6.buildinfo): [154 :white_check_mark:  2 :warning:](jspwiki-builder-2.12.6.buildcompare) | 2 :recycle: | 326M |
 | [2.12.5](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/2.12.5/pom) | [mvn jdk11 w](jspwiki-2.12.5.buildspec) | [result](jspwiki-builder-2.12.5.buildinfo): [154 :white_check_mark:  2 :warning:](jspwiki-builder-2.12.5.buildcompare) | 2 :recycle: | 326M |
