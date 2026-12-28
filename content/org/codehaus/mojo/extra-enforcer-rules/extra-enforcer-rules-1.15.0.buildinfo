@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Extra Enforcer Rules
+group-id=org.codehaus.mojo
+artifact-id=extra-enforcer-rules
+version=1.15.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/mojohaus/extra-enforcer-rules.git
+source.scm.tag=1.15.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.2
+
+# output
+
+outputs.0.groupId=org.codehaus.mojo
+outputs.0.filename=extra-enforcer-rules-1.15.0.pom
+outputs.0.length=10614
+outputs.0.checksums.sha512=0dc2b5a9de61c9faddd250929a6d0450f78533373af22505ce5209388a8a9fa7e278dfddf924be5c4e07abc2bc226f255d247b0ec8cefcb2b44336e36e9744de
+
+outputs.1.groupId=org.codehaus.mojo
+outputs.1.filename=extra-enforcer-rules-1.15.0.jar
+outputs.1.length=59998
+outputs.1.checksums.sha512=36ba1bc7fb13f212be3f846a7fbf68e996c8c7adc6078f2badb349f13c2526b8388294a99d9796fda039aace9023b1c6647e12b8f47b01003679492cce688bb9
+
+outputs.2.groupId=org.codehaus.mojo
+outputs.2.filename=extra-enforcer-rules-1.15.0-source-release.zip
+outputs.2.length=219191
+outputs.2.checksums.sha512=8db9b1d41ff877f4b858eabd74bf3be48047acfcaeeec1909dc9d680698a70d0d2f79134352207ed20169a5e51b5fa6a0e2837c16a00cdde7078fc488d501210
+
+outputs.3.groupId=org.codehaus.mojo
+outputs.3.filename=extra-enforcer-rules-1.15.0-sources.jar
+outputs.3.length=42951
+outputs.3.checksums.sha512=108863caab00870c534c38d7d1fc2cd46399246bf4471797406b9c111c89c33ea892a77ed1aba4edcf0b6a959fe37b129cd0ba797f3e7633c28c2ae08d24c19c
