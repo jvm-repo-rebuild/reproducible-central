@@ -1,0 +1,43 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Cucumber Expressions
+group-id=io.cucumber
+artifact-id=cucumber-expressions
+version=20.3.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/cucumber/cucumber-expressions.git
+source.scm.tag=v20.3.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.rebuild-args=-Dmaven.session.versionFilter=e(org.jspecify:jspecify:(1.0.1,))
+
+# output
+
+outputs.0.groupId=io.cucumber
+outputs.0.filename=cucumber-expressions-20.3.0.pom
+outputs.0.length=7607
+outputs.0.checksums.sha512=119af9c06b96c054f4478ca404f3e0a123bcf478100c939bc272c3aa1f7569594ddd0018cc5fe03af43df8166c0090aa66627cd4072ef800b7b8c9a52e9c8411
+
+outputs.1.groupId=io.cucumber
+outputs.1.filename=cucumber-expressions-20.3.0.jar
+outputs.1.length=90196
+outputs.1.checksums.sha512=1571d5d44a6766911356d596c4f19198a4476ab4fde688209430b4598b2b2654947079dcefaa1fed811244b2d251820c82ae1d4f6d6b9eb3119a1eaedc140547
+
+outputs.2.groupId=io.cucumber
+outputs.2.filename=cucumber-expressions-20.3.0-sources.jar
+outputs.2.length=39993
+outputs.2.checksums.sha512=d01858453abe6ddf50faf00177256ec8a0f0730302baaefedaff1a64f5ae2b4b4e3bd181aabea7ee15d4024d712d66bf5a9ba0d7b36200ae15ab63e79375a5e3
