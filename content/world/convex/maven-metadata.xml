@@ -3,8 +3,8 @@
   <groupId>world.convex</groupId>
   <artifactId>convex</artifactId>
   <versioning>
-    <latest>0.8.20</latest>
-    <release>0.8.20</release>
+    <latest>0.8.21</latest>
+    <release>0.8.21</release>
     <versions>
       <version>0.7.0-rc1</version>
       <version>0.7.0-rc2</version>
@@ -46,7 +46,8 @@
       <version>0.8.18</version>
       <version>0.8.19</version>
       <version>0.8.20</version>
+      <version>0.8.21</version>
     </versions>
-    <lastUpdated>20261118125342</lastUpdated>
+    <lastUpdated>20261228140301</lastUpdated>
   </versioning>
 </metadata>

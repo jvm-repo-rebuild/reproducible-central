@@ -13,6 +13,7 @@ rebuilding **15 releases** of io.cucumber:cucumber-expressions:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [20.3.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.3.0/pom) | | | |
 | [20.2.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.2.0/pom) | [mvn jdk21](cucumber-expressions-20.2.0.buildspec) | [result](cucumber-expressions-20.2.0.buildinfo): [3 :white_check_mark: ](cucumber-expressions-20.2.0.buildcompare) | | 135K |
 | [20.1.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.1.0/pom) | [mvn jdk21](cucumber-expressions-20.1.0.buildspec) | [result](cucumber-expressions-20.1.0.buildinfo): [3 :white_check_mark: ](cucumber-expressions-20.1.0.buildcompare) | | 135K |
 | [20.0.0](https://central.sonatype.com/artifact/io.cucumber/cucumber-expressions/20.0.0/pom) | [mvn jdk21](cucumber-expressions-20.0.0.buildspec) | [result](cucumber-expressions-20.0.0.buildinfo): [3 :white_check_mark: ](cucumber-expressions-20.0.0.buildcompare) | | 129K |

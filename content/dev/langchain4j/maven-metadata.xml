@@ -3,8 +3,8 @@
   <groupId>dev.langchain4j</groupId>
   <artifactId>langchain4j</artifactId>
   <versioning>
-    <latest>1.25.0</latest>
-    <release>1.25.0</release>
+    <latest>1.25.1</latest>
+    <release>1.25.1</release>
     <versions>
       <version>0.0.002-test</version>
       <version>0.0.6-test</version>
@@ -86,6 +86,7 @@
       <version>1.11.13</version>
       <version>1.11.14</version>
       <version>1.11.15</version>
+      <version>1.11.16</version>
       <version>1.12.1</version>
       <version>1.12.2</version>
       <version>1.13.0</version>
@@ -112,6 +113,7 @@
       <version>1.19.6</version>
       <version>1.19.7</version>
       <version>1.19.8</version>
+      <version>1.19.9</version>
       <version>1.20.0</version>
       <version>1.20.1</version>
       <version>1.20.2</version>
@@ -121,7 +123,8 @@
       <version>1.24.0</version>
       <version>1.24.1</version>
       <version>1.25.0</version>
+      <version>1.25.1</version>
     </versions>
-    <lastUpdated>20261211093832</lastUpdated>
+    <lastUpdated>20261228150323</lastUpdated>
   </versioning>
 </metadata>
