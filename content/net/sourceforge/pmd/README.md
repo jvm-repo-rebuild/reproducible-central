@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/pmd/pmd.git](https://github.com/pmd/pmd.git)
 
-<details><summary>This project defines 49 modules:</summary>
+<details><summary>This project defines 50 modules:</summary>
 
 * [net.sourceforge.pmd:pmd](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/overview)
 * [net.sourceforge.pmd:pmd-ant](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-ant/overview)
@@ -34,6 +34,7 @@ Source code: [https://github.com/pmd/pmd.git](https://github.com/pmd/pmd.git)
 * [net.sourceforge.pmd:pmd-jsp](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-jsp/overview)
 * [net.sourceforge.pmd:pmd-julia](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-julia/overview)
 * [net.sourceforge.pmd:pmd-kotlin](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-kotlin/overview)
+* [net.sourceforge.pmd:pmd-lang-dummy](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-lang-dummy/overview)
 * [net.sourceforge.pmd:pmd-lang-test](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-lang-test/overview)
 * [net.sourceforge.pmd:pmd-languages-deps](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-languages-deps/overview)
 * [net.sourceforge.pmd:pmd-lua](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-lua/overview)
@@ -60,13 +61,13 @@ Source code: [https://github.com/pmd/pmd.git](https://github.com/pmd/pmd.git)
 * [net.sourceforge.pmd:pmd-xml](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd-xml/overview)
 </details>
 
-rebuilding **67 releases** of net.sourceforge.pmd:pmd:
-- **62** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **68 releases** of net.sourceforge.pmd:pmd:
+- **63** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 5 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [7.31.0](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/7.31.0/pom) | | | |
+| [7.31.0](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/7.31.0/pom) | [mvn jdk21](pmd-7.31.0.buildspec) | [result](pmd-7.31.0.buildinfo): [219 :white_check_mark: ](pmd-7.31.0.buildcompare) | | 18M |
 | [7.30.0](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/7.30.0/pom) | [mvn jdk21](pmd-7.30.0.buildspec) | [result](pmd-7.30.0.buildinfo): [215 :white_check_mark: ](pmd-7.30.0.buildcompare) | | 19M |
 | [7.29.0](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/7.29.0/pom) | [mvn jdk21](pmd-7.29.0.buildspec) | [result](pmd-7.29.0.buildinfo): [215 :white_check_mark: ](pmd-7.29.0.buildcompare) | | 19M |
 | [7.28.0](https://central.sonatype.com/artifact/net.sourceforge.pmd/pmd/7.28.0/pom) | [mvn jdk21](pmd-7.28.0.buildspec) | [result](pmd-7.28.0.buildinfo): [215 :white_check_mark: ](pmd-7.28.0.buildcompare) | | 19M |
