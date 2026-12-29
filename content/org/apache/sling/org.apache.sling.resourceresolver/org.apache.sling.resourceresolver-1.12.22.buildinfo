@@ -1,0 +1,47 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Sling Resource Resolver
+group-id=org.apache.sling
+artifact-id=org.apache.sling.resourceresolver
+version=1.12.22
+
+# source information
+source.scm.uri=scm:git:https://gitbox.apache.org/repos/asf/sling-org-apache-sling-resourceresolver.git
+source.scm.tag=org.apache.sling.resourceresolver-1.12.22
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\r\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=org.apache.sling
+outputs.0.filename=org.apache.sling.resourceresolver-1.12.22.pom
+outputs.0.length=10876
+outputs.0.checksums.sha512=3b761224e65e3e963b24de78dd7cfcd4e4dc06b30b78e38f1e0941e9bf74a2f62f098ebd00eb35f92d87fa3cb69b53d09b19be6dd51da78b686d79427a09de83
+
+outputs.1.groupId=org.apache.sling
+outputs.1.filename=org.apache.sling.resourceresolver-1.12.22.jar
+outputs.1.length=298993
+outputs.1.checksums.sha512=60738406a62d56f492887ee4e8280dc0a59c1d7167acb09f8b4c465b632c5743e9944984d1f3a6dd33850cd8748cf585a3c48a77b272af1e2553ef8a123e8b2a
+
+outputs.2.groupId=org.apache.sling
+outputs.2.filename=org.apache.sling.resourceresolver-1.12.22-source-release.zip
+outputs.2.length=369939
+outputs.2.checksums.sha512=9e523fef227c57ea8fcd06f5a8dac9ebeefa455ea15be154817e1f0ffd3b1e5afccf06487fbe5706c5f26d9ad8b04fc3f83cd3d3c059fc1304b61a7b23ff2334
+
+outputs.3.groupId=org.apache.sling
+outputs.3.filename=org.apache.sling.resourceresolver-1.12.22-sources.jar
+outputs.3.length=199989
+outputs.3.checksums.sha512=22ad6b5816e0588c564efc1f6d01c5b3ac5f5c1bbf09d164cce3927f87dc6f4b99f6566f75fb6da644f824c313ff8bbe470a5200d7bf401c144a2ad60f646035
