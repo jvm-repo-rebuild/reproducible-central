@@ -129,14 +129,14 @@ Source code: [https://github.com/langchain4j/langchain4j.git](https://github.com
 * [dev.langchain4j:langchain4j-zhipu-ai](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j-zhipu-ai/overview)
 </details>
 
-rebuilding **88 releases** of dev.langchain4j:langchain4j:
-- **63** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **89 releases** of dev.langchain4j:langchain4j:
+- **64** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 25 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
   - running [stabilize](doc/stabilize.md) on 16, 3 had all their differences removed :recycle:, 13 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1/pom) | | | |
+| [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1/pom) | [mvn jdk25](langchain4j-1.25.1.buildspec) | [result](langchain4j-aggregator-1.25.1.buildinfo): [338 :white_check_mark: ](langchain4j-aggregator-1.25.1.buildcompare) | | 479M |
 | [1.25.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.0/pom) | [mvn jdk25](langchain4j-1.25.0.buildspec) | [result](langchain4j-aggregator-1.25.0.buildinfo): [338 :white_check_mark: ](langchain4j-aggregator-1.25.0.buildcompare) | | 479M |
 | [1.24.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.1/pom) | [mvn jdk25](langchain4j-1.24.1.buildspec) | [result](langchain4j-aggregator-1.24.1.buildinfo): [329 :white_check_mark:  8 :warning:](langchain4j-aggregator-1.24.1.buildcompare) | 4 :recycle: 2 :rotating_light: 2 :no_entry_sign: | 475M |
 | [1.24.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.0/pom) | [mvn jdk25](langchain4j-1.24.0.buildspec) | :x: | |
