@@ -53,14 +53,14 @@ Source code: [https://github.com/apache/jspwiki.git](https://github.com/apache/j
 * [org.apache.jspwiki:jspwiki-wysiwyg](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-wysiwyg/overview)
 </details>
 
-rebuilding **16 releases** of org.apache.jspwiki:jspwiki-builder:
+rebuilding **17 releases** of org.apache.jspwiki:jspwiki-builder:
 - **1** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 15 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 6, 3 had all their differences removed :recycle:, 3 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 16 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 7, 3 had all their differences removed :recycle:, 4 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.0.3](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.3/pom) | | | |
+| [3.0.3](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.3/pom) | [mvn jdk17](jspwiki-3.0.3.buildspec) | [result](jspwiki-builder-3.0.3.buildinfo): [175 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.3.buildcompare) | 1 :rotating_light: 1 :no_entry_sign: | 554M |
 | [3.0.2](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.2/pom) | [mvn jdk17](jspwiki-3.0.2.buildspec) | [result](jspwiki-builder-3.0.2.buildinfo): [175 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.2.buildcompare) | 1 :rotating_light: 1 :no_entry_sign: | 554M |
 | [3.0.1](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.1/pom) | [mvn jdk17 w](jspwiki-3.0.1.buildspec) | [result](jspwiki-builder-3.0.1.buildinfo): [172 :white_check_mark:  2 :warning:](jspwiki-builder-3.0.1.buildcompare) | 2 :rotating_light: | 446M |
 | [3.0.0](https://central.sonatype.com/artifact/org.apache.jspwiki/jspwiki-builder/3.0.0/pom) | [mvn jdk17 w](jspwiki-3.0.0.buildspec) | :x: | |
