@@ -13,6 +13,7 @@ rebuilding **14 releases** of org.codehaus.plexus:plexus-io:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.9.0](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-io/3.9.0/pom) | | | |
 | [3.8.3](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-io/3.8.3/pom) | [mvn jdk21](plexus-io-3.8.3.buildspec) | [result](plexus-io-3.8.3.buildinfo): [4 :white_check_mark: ](plexus-io-3.8.3.buildcompare) | | 270K |
 | [3.8.2](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-io/3.8.2/pom) | [mvn jdk21](plexus-io-3.8.2.buildspec) | [result](plexus-io-3.8.2.buildinfo): [4 :white_check_mark: ](plexus-io-3.8.2.buildcompare) | | 269K |
 | [3.8.1](https://central.sonatype.com/artifact/org.codehaus.plexus/plexus-io/3.8.1/pom) | [mvn jdk17](plexus-io-3.8.1.buildspec) | [result](plexus-io-3.8.1.buildinfo): [4 :white_check_mark: ](plexus-io-3.8.1.buildcompare) | | 265K |

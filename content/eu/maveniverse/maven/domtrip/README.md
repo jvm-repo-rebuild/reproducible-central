@@ -22,6 +22,7 @@ rebuilding **21 releases** of eu.maveniverse.maven.domtrip:domtrip:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.9.1](https://central.sonatype.com/artifact/eu.maveniverse.maven.domtrip/domtrip/1.9.1/pom) | | | |
 | [1.9.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.domtrip/domtrip/1.9.0/pom) | [mvn jdk21](domtrip-1.9.0.buildspec) | [result](domtrip-1.9.0.buildinfo): [13 :white_check_mark: ](domtrip-1.9.0.buildcompare) | | 488K |
 | [1.8.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.domtrip/domtrip/1.8.0/pom) | [mvn jdk21](domtrip-1.8.0.buildspec) | [result](domtrip-1.8.0.buildinfo): [13 :white_check_mark: ](domtrip-1.8.0.buildcompare) | | 483K |
 | [1.7.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.domtrip/domtrip/1.7.0/pom) | [mvn jdk21](domtrip-1.7.0.buildspec) | [result](domtrip-1.7.0.buildinfo): [13 :white_check_mark: ](domtrip-1.7.0.buildcompare) | | 481K |

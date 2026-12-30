@@ -3,8 +3,8 @@
   <groupId>org.apache.maven.plugins</groupId>
   <artifactId>maven-invoker-plugin</artifactId>
   <versioning>
-    <latest>3.10.1</latest>
-    <release>3.10.1</release>
+    <latest>3.11.0</latest>
+    <release>3.11.0</release>
     <versions>
       <version>1.0</version>
       <version>1.1</version>
@@ -38,7 +38,8 @@
       <version>3.9.1</version>
       <version>3.10.0</version>
       <version>3.10.1</version>
+      <version>3.11.0</version>
     </versions>
-    <lastUpdated>20260505211436</lastUpdated>
+    <lastUpdated>20261230010841</lastUpdated>
   </versioning>
 </metadata>
