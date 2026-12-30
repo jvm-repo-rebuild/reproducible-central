@@ -26,13 +26,13 @@ Source code: [https://github.com/maveniverse/nisse.git](https://github.com/maven
 * [eu.maveniverse.maven.plugins:nisse-plugin3](https://central.sonatype.com/artifact/eu.maveniverse.maven.plugins/nisse-plugin3/overview)
 </details>
 
-rebuilding **42 releases** of eu.maveniverse.maven.nisse:nisse:
-- **42** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **43 releases** of eu.maveniverse.maven.nisse:nisse:
+- **43** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.10.2](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.2/pom) | | | |
+| [0.10.2](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.2/pom) | [mvn jdk25](nisse-0.10.2.buildspec) | [result](nisse-0.10.2.buildinfo): [37 :white_check_mark: ](nisse-0.10.2.buildcompare) | | 267K |
 | [0.10.1](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.1/pom) | | | |
 | [0.10.0](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.10.0/pom) | [mvn jdk25](nisse-0.10.0.buildspec) | [result](nisse-0.10.0.buildinfo): [37 :white_check_mark: ](nisse-0.10.0.buildcompare) | | 266K |
 | [0.9.12](https://central.sonatype.com/artifact/eu.maveniverse.maven.nisse/nisse/0.9.12/pom) | [mvn jdk25](nisse-0.9.12.buildspec) | [result](nisse-0.9.12.buildinfo): [31 :white_check_mark: ](nisse-0.9.12.buildcompare) | | 218K |
