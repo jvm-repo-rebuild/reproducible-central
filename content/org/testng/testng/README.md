@@ -18,14 +18,14 @@ Source code: [https://github.com/testng-team/testng.git](https://github.com/test
 * [org.testng:testng-yaml](https://central.sonatype.com/artifact/org.testng/testng-yaml/overview)
 </details>
 
-rebuilding **2 releases** of org.testng:testng:
-- **2** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **3 releases** of org.testng:testng:
+- **3** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
 | [8.0.0-beta2](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta2/pom) | [gradle jdk25](testng-8.0.0-beta2.buildspec) | [result](testng-8.0.0-beta2.buildinfo): [19 :white_check_mark: ](testng-8.0.0-beta2.buildcompare) | | 2.0M |
-| [8.0.0-beta1](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta1/pom) | | | |
+| [8.0.0-beta1](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta1/pom) | [gradle jdk25](testng-8.0.0-beta1.buildspec) | [result](testng-8.0.0-beta1.buildinfo): [19 :white_check_mark: ](testng-8.0.0-beta1.buildcompare) | | 2.0M |
 | [7.13.0](https://central.sonatype.com/artifact/org.testng/testng/7.13.0/pom) | [gradle jdk25](testng-7.13.0.buildspec) | [result](testng-7.13.0.buildinfo): [3 :white_check_mark: ](testng-7.13.0.buildcompare) | | 1.9M |
 
 <i>(size is calculated without javadoc, that has been excluded from reproducibility checks)</i>

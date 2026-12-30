@@ -1,0 +1,5 @@
+version=8.0.0-beta1
+ok=19
+ko=0
+okFiles="testng-bom-8.0.0-beta1.pom testng-cli-8.0.0-beta1-sources.jar testng-cli-8.0.0-beta1.jar testng-cli-8.0.0-beta1.pom testng-otr-8.0.0-beta1-sources.jar testng-otr-8.0.0-beta1.jar testng-otr-8.0.0-beta1.pom testng-rewrite-8.0.0-beta1-sources.jar testng-rewrite-8.0.0-beta1.jar testng-rewrite-8.0.0-beta1.pom testng-script-8.0.0-beta1-sources.jar testng-script-8.0.0-beta1.jar testng-script-8.0.0-beta1.pom testng-yaml-8.0.0-beta1-sources.jar testng-yaml-8.0.0-beta1.jar testng-yaml-8.0.0-beta1.pom testng-8.0.0-beta1-sources.jar testng-8.0.0-beta1.jar testng-8.0.0-beta1.pom"
+koFiles=""
