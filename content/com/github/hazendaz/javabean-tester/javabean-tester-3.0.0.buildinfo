@@ -1,0 +1,62 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=javabean-tester
+group-id=com.github.hazendaz
+artifact-id=javabean-tester
+version=3.0.0
+
+# source information
+source.scm.uri=scm:git:ssh://git@github.com/hazendaz/javabean-tester.git
+source.scm.tag=javabean-tester-3.0.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\r\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.16
+
+# output
+
+outputs.0.groupId=com.github.hazendaz
+outputs.0.filename=javabean-tester-3.0.0.pom
+outputs.0.length=8794
+outputs.0.checksums.sha512=e1922a21f625109b3a53093ae149bfef9282244c75e6be4fe4091fac1f6d76d5659ccea7e4c4c06cbc19a078077e8feb690cb4f597d5bd592ef4a57b5e972b8c
+
+outputs.1.groupId=com.github.hazendaz
+outputs.1.filename=javabean-tester-3.0.0.jar
+outputs.1.length=53149
+outputs.1.checksums.sha512=63361624cd84ffc9dc3947a6a050a202b7ee56f1c2069b5fa8f3a0cfbe78b92f88f75f86e798534deea8b6fd8be13ed0d0b1df6c285f6353a8d455b9f9ef50c6
+
+outputs.2.groupId=com.github.hazendaz
+outputs.2.filename=javabean-tester-3.0.0-tests.jar
+outputs.2.length=134439
+outputs.2.checksums.sha512=7dd45993d73239b4d752b6a41a1e0336188e8d2eedbe5e00ca5075c3e613fe6383fe936b77b482b32c984e23f6a4ea9a17b756e9d94742f2efeffc2c3102459e
+
+outputs.3.groupId=com.github.hazendaz
+outputs.3.filename=javabean-tester-3.0.0-sources.jar
+outputs.3.length=31911
+outputs.3.checksums.sha512=7365ca8bde2ed26d8004ac9b2c807b63b88bc68e10ed1eafd6a839fb0d789437c2fa9ccc6fbb97625ffaf877fcea03043b03a156ce7b72a0c7d544ee01e675a2
+
+outputs.4.groupId=com.github.hazendaz
+outputs.4.filename=javabean-tester-3.0.0-test-sources.jar
+outputs.4.length=42334
+outputs.4.checksums.sha512=bc41e66ed16796523970a475f6132037fc61c060b16d5ffbd217410962728a454fedb91ec69d56e8afbbe39fbd97cce156eae2727cc8941cec2459d8a220d4d7
+
+outputs.5.groupId=com.github.hazendaz
+outputs.5.filename=javabean-tester-3.0.0-cyclonedx.xml
+outputs.5.length=55091
+outputs.5.checksums.sha512=56287b065bffb9c91ff7686958244b9e90caecde7d4e2f7cbbd07257a8ef06680a170de3f6afd4d56683a418d3202598dddbe87a65299098e16d1d61fffef5d4
+
+outputs.6.groupId=com.github.hazendaz
+outputs.6.filename=javabean-tester-3.0.0-cyclonedx.json
+outputs.6.length=62897
+outputs.6.checksums.sha512=5fc99044d2027f8f2c6208031a63686305db439e95f815093da583986abcc76341cc1de6ab7aad1327914ef366cf9f700ded700b26e2e39826e1fc7ccca27ec1
