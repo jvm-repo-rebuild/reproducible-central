@@ -1,0 +1,58 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Apache Maven Invoker Plugin
+group-id=org.apache.maven.plugins
+artifact-id=maven-invoker-plugin
+version=3.11.0
+
+# source information
+source.scm.uri=scm:git:https://github.com/apache/maven-invoker-plugin.git
+source.scm.tag=maven-invoker-plugin-3.11.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+mvn.minimum.version=3.9.0
+
+# output
+
+outputs.0.groupId=org.apache.maven.plugins
+outputs.0.filename=maven-invoker-plugin-3.11.0.pom
+outputs.0.length=17273
+outputs.0.checksums.sha512=9ab6d762caa61c0184dd6f8fd7f9a7e5acb9199c19a8c5550e510bc8b30b747d190ff779cf8f7df8e0075c4b1411d1acb353318e690ce89990573adc24b007d7
+
+outputs.1.groupId=org.apache.maven.plugins
+outputs.1.filename=maven-invoker-plugin-3.11.0.jar
+outputs.1.length=155112
+outputs.1.checksums.sha512=e7b9b2360192ce0e029122c5cded0cd1401d51ba9b30ef28f705f6bc35bb6217a0d0ca4d94f7dcba5af6d7433db627a1a38efd51d636e881bb740f4a618df26a
+
+outputs.2.groupId=org.apache.maven.plugins
+outputs.2.filename=maven-invoker-plugin-3.11.0-source-release.zip
+outputs.2.length=708566
+outputs.2.checksums.sha512=2fd9c66897758ef751dca4aa723598fe7c4497e6a99a8306e757515b0f19823fb7a70f34762a0af02b321366543561edafbf13ffe8fe8a974915a0b9b97f42b6
+
+outputs.3.groupId=org.apache.maven.plugins
+outputs.3.filename=maven-invoker-plugin-3.11.0-sources.jar
+outputs.3.length=96286
+outputs.3.checksums.sha512=410fcd15ec6de8053d19c5c62848f104dc402d491dae948a758a244b47e47c70290d88f9f062299e6a044d25fe5db372b2f290b5a94c5edbbb09688e07ad0b26
+
+outputs.4.groupId=org.apache.maven.plugins
+outputs.4.filename=maven-invoker-plugin-3.11.0-cyclonedx.xml
+outputs.4.length=203647
+outputs.4.checksums.sha512=2d914ba9fa7689469e02f95288fc106404c2f0c0e0d8ad06e2f1fbb58b0df721771630bf73e47b19904ba5e03ca381d5b478f51ca85906eea04cc653954abe0b
+
+outputs.5.groupId=org.apache.maven.plugins
+outputs.5.filename=maven-invoker-plugin-3.11.0-cyclonedx.json
+outputs.5.length=220467
+outputs.5.checksums.sha512=b7880ef1e710cfeecea3af281d221b389565338e7b4a6caecdc1fc06c09f854a58d560aaf0f20ea64e85b705f91ae0318b7136fa3915490bb47a7618f027b8f1
