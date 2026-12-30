@@ -1,0 +1,25 @@
+# see instructions https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/doc/BUILDSPEC.md
+
+# Central Repository coordinates for the Reference release (for multi-module, pick an arbitrary module)
+groupId=org.testng
+artifactId=testng
+version=7.13.0
+
+display=${groupId}:${artifactId}
+
+# Source code
+gitRepo=https://github.com/testng-team/testng.git
+gitTag=v${version}
+
+# Rebuild environment prerequisites
+tool=gradle
+jdk=25
+newline=lf
+
+# Rebuild command
+command="./gradlew --no-daemon --no-build-cache -Prelease=true -Psigning.pgp.enabled=OFF clean publishToMavenLocal"
+
+# Location of the buildinfo file generated during rebuild to record output fingerprints
+buildinfo=${artifactId}-${version}.buildinfo
+
+issue=
