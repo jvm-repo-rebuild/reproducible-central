@@ -7,13 +7,24 @@
 
 Source code: [https://github.com/testng-team/testng.git](https://github.com/testng-team/testng.git)
 
-rebuilding **1 releases** of org.testng:testng:
-- **1** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+<details><summary>This project defines 7 modules:</summary>
+
+* [org.testng:testng](https://central.sonatype.com/artifact/org.testng/testng/overview)
+* [org.testng:testng-bom](https://central.sonatype.com/artifact/org.testng/testng-bom/overview)
+* [org.testng:testng-cli](https://central.sonatype.com/artifact/org.testng/testng-cli/overview)
+* [org.testng:testng-otr](https://central.sonatype.com/artifact/org.testng/testng-otr/overview)
+* [org.testng:testng-rewrite](https://central.sonatype.com/artifact/org.testng/testng-rewrite/overview)
+* [org.testng:testng-script](https://central.sonatype.com/artifact/org.testng/testng-script/overview)
+* [org.testng:testng-yaml](https://central.sonatype.com/artifact/org.testng/testng-yaml/overview)
+</details>
+
+rebuilding **2 releases** of org.testng:testng:
+- **2** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [8.0.0-beta2](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta2/pom) | | | |
+| [8.0.0-beta2](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta2/pom) | [gradle jdk25](testng-8.0.0-beta2.buildspec) | [result](testng-8.0.0-beta2.buildinfo): [19 :white_check_mark: ](testng-8.0.0-beta2.buildcompare) | | 2.0M |
 | [8.0.0-beta1](https://central.sonatype.com/artifact/org.testng/testng/8.0.0-beta1/pom) | | | |
 | [7.13.0](https://central.sonatype.com/artifact/org.testng/testng/7.13.0/pom) | [gradle jdk25](testng-7.13.0.buildspec) | [result](testng-7.13.0.buildinfo): [3 :white_check_mark: ](testng-7.13.0.buildcompare) | | 1.9M |
 
