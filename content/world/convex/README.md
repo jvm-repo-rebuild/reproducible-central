@@ -7,7 +7,7 @@
 
 Source code: [https://github.com/Convex-Dev/convex.git](https://github.com/Convex-Dev/convex.git)
 
-<details><summary>This project defines 16 modules:</summary>
+<details><summary>This project defines 17 modules:</summary>
 
 * [world.convex:convex](https://central.sonatype.com/artifact/world.convex/convex/overview)
 * [world.convex:convex-benchmarks](https://central.sonatype.com/artifact/world.convex/convex-benchmarks/overview)
@@ -15,6 +15,7 @@ Source code: [https://github.com/Convex-Dev/convex.git](https://github.com/Conve
 * [world.convex:convex-core](https://central.sonatype.com/artifact/world.convex/convex-core/overview)
 * [world.convex:convex-db](https://central.sonatype.com/artifact/world.convex/convex-db/overview)
 * [world.convex:convex-dlfs](https://central.sonatype.com/artifact/world.convex/convex-dlfs/overview)
+* [world.convex:convex-git](https://central.sonatype.com/artifact/world.convex/convex-git/overview)
 * [world.convex:convex-gui](https://central.sonatype.com/artifact/world.convex/convex-gui/overview)
 * [world.convex:convex-integration](https://central.sonatype.com/artifact/world.convex/convex-integration/overview)
 * [world.convex:convex-java](https://central.sonatype.com/artifact/world.convex/convex-java/overview)
@@ -27,14 +28,14 @@ Source code: [https://github.com/Convex-Dev/convex.git](https://github.com/Conve
 * [world.convex:convex-x402](https://central.sonatype.com/artifact/world.convex/convex-x402/overview)
 </details>
 
-rebuilding **40 releases** of world.convex:convex:
+rebuilding **41 releases** of world.convex:convex:
 - **5** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
-- 35 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
-  - running [stabilize](doc/stabilize.md) on 17, 0 had all their differences removed :recycle:, 17 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
+- 36 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
+  - running [stabilize](doc/stabilize.md) on 18, 0 had all their differences removed :recycle:, 18 still had differences :rotating_light: or files not supported by stabilize :no_entry_sign:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.8.21](https://central.sonatype.com/artifact/world.convex/convex/0.8.21/pom) | | | |
+| [0.8.21](https://central.sonatype.com/artifact/world.convex/convex/0.8.21/pom) | [mvn jdk27](convex-0.8.21.buildspec) | [result](convex-0.8.21.buildinfo): [39 :white_check_mark:  4 :warning:](convex-0.8.21.buildcompare) | 4 :rotating_light: | 16M |
 | [0.8.20](https://central.sonatype.com/artifact/world.convex/convex/0.8.20/pom) | [mvn jdk27](convex-0.8.20.buildspec) | [result](convex-0.8.20.buildinfo): [36 :white_check_mark:  4 :warning:](convex-0.8.20.buildcompare) | 4 :rotating_light: | 15M |
 | [0.8.19](https://central.sonatype.com/artifact/world.convex/convex/0.8.19/pom) | [mvn jdk27](convex-0.8.19.buildspec) | [result](convex-0.8.19.buildinfo): [36 :white_check_mark:  4 :warning:](convex-0.8.19.buildcompare) | 4 :rotating_light: | 15M |
 | [0.8.18](https://central.sonatype.com/artifact/world.convex/convex/0.8.18/pom) | [mvn jdk25](convex-0.8.18.buildspec) | [result](convex-0.8.18.buildinfo): [35 :white_check_mark:  5 :warning:](convex-0.8.18.buildcompare) | 5 :rotating_light: | 14M |
