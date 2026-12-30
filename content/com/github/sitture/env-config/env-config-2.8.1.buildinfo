@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=env-config
+group-id=com.github.sitture
+artifact-id=env-config
+version=2.8.1
+
+# source information
+source.scm.uri=scm:git:git://github.com/sitture/env-config.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=com.github.sitture
+outputs.0.filename=env-config-2.8.1.pom
+outputs.0.length=12940
+outputs.0.checksums.sha512=1cee97835590bab7614d280a2eda406280ebc4ef8d863f9bc02233cdb723b66994d3c35f77ac7240b5bc3d4effd5e4e66a6e036e44bab0d02d085de14bf989d2
+
+outputs.1.groupId=com.github.sitture
+outputs.1.filename=env-config-2.8.1.jar
+outputs.1.length=35600
+outputs.1.checksums.sha512=c3c61a5c4de247e0c57800e9ad010ef3243dc152c6011a51198f892576f2fcd353599b46dde10cfd953af48dc2d9f3fc1fde481cf7ab382bd228e15f510ca4dd
+
+outputs.2.groupId=com.github.sitture
+outputs.2.filename=env-config-2.8.1-sources.jar
+outputs.2.length=19803
+outputs.2.checksums.sha512=346162258dbde643806c3871d0b53acb55d5f2feb364338fc2467a90522bf2b9ce98fabe303a3466e01198b65deb4537db8dfba82109a21c0d267f90860cbc2c
