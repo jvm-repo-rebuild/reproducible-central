@@ -1,0 +1,15 @@
+version=3.10.3-01
+ok=2
+ko=2
+ignored=0
+okFiles="maven-boms-3.10.3-01.pom skinny-3.10.3-01.pom"
+koFiles="fat-3.10.3-01.pom plugin-3.10.3-01.pom"
+ignoredFiles=""
+# diffoscope target/reference/eu.maveniverse.maven.maven-boms/fat-3.10.3-01.pom fat/target/bom-pom.xml
+# diffoscope target/reference/eu.maveniverse.maven.maven-boms/plugin-3.10.3-01.pom plugin/target/bom-pom.xml
+stabilize_ok=0
+stabilize_ko=0
+stabilize_ignored=2
+stabilize_okFiles=""
+stabilize_koFiles=""
+stabilize_ignoredFiles="fat-3.10.3-01.pom plugin-3.10.3-01.pom"
