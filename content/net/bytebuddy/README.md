@@ -26,6 +26,8 @@ rebuilding **83 releases** of net.bytebuddy:byte-buddy-parent:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.18.18-jdk5](https://central.sonatype.com/artifact/net.bytebuddy/byte-buddy-parent/1.18.18-jdk5/pom) | | | |
+| [1.18.18](https://central.sonatype.com/artifact/net.bytebuddy/byte-buddy-parent/1.18.18/pom) | | | |
 | [1.18.17-jdk5](https://central.sonatype.com/artifact/net.bytebuddy/byte-buddy-parent/1.18.17-jdk5/pom) | [mvn jdk8](byte-buddy-1.18.17-jdk5.buildspec) | [result](byte-buddy-parent-1.18.17-jdk5.buildinfo): [22 :white_check_mark: ](byte-buddy-parent-1.18.17-jdk5.buildcompare) | | 36M |
 | [1.18.17](https://central.sonatype.com/artifact/net.bytebuddy/byte-buddy-parent/1.18.17/pom) | [mvn jdk8](byte-buddy-1.18.17.buildspec) | [result](byte-buddy-parent-1.18.17.buildinfo): [23 :white_check_mark: ](byte-buddy-parent-1.18.17.buildcompare) | | 21M |
 | [1.18.16-jdk5](https://central.sonatype.com/artifact/net.bytebuddy/byte-buddy-parent/1.18.16-jdk5/pom) | [mvn jdk8](byte-buddy-1.18.16-jdk5.buildspec) | [result](byte-buddy-parent-1.18.16-jdk5.buildinfo): [22 :white_check_mark: ](byte-buddy-parent-1.18.16-jdk5.buildcompare) | | 36M |

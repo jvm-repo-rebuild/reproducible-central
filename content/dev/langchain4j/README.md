@@ -136,6 +136,7 @@ rebuilding **91 releases** of dev.langchain4j:langchain4j:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [1.26.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.26.0/pom) | | | |
 | [1.25.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.1/pom) | [mvn jdk25](langchain4j-1.25.1.buildspec) | [result](langchain4j-aggregator-1.25.1.buildinfo): [338 :white_check_mark: ](langchain4j-aggregator-1.25.1.buildcompare) | | 479M |
 | [1.25.0](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.25.0/pom) | [mvn jdk25](langchain4j-1.25.0.buildspec) | [result](langchain4j-aggregator-1.25.0.buildinfo): [338 :white_check_mark: ](langchain4j-aggregator-1.25.0.buildcompare) | | 479M |
 | [1.24.1](https://central.sonatype.com/artifact/dev.langchain4j/langchain4j/1.24.1/pom) | [mvn jdk25](langchain4j-1.24.1.buildspec) | [result](langchain4j-aggregator-1.24.1.buildinfo): [329 :white_check_mark:  8 :warning:](langchain4j-aggregator-1.24.1.buildcompare) | 4 :recycle: 2 :rotating_light: 2 :no_entry_sign: | 475M |
