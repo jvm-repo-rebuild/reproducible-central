@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Java UUID Generator
+group-id=com.fasterxml.uuid
+artifact-id=java-uuid-generator
+version=5.3.0
+
+# source information
+source.scm.uri=scm:git:git://github.com/cowtowncoder/java-uuid-generator.git
+source.scm.tag=java-uuid-generator-5.3.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.8.6
+
+# output
+
+outputs.0.groupId=com.fasterxml.uuid
+outputs.0.filename=java-uuid-generator-5.3.0.pom
+outputs.0.length=9709
+outputs.0.checksums.sha512=03dbfd5cc5a927121d110d6e5a2d5b93a92e621608e00a712e23e81502f4f88548f0536394db8439e913e0577f28ad00e8135d4b37c2ab0e86542a9f49e532e3
+
+outputs.1.groupId=com.fasterxml.uuid
+outputs.1.filename=java-uuid-generator-5.3.0.jar
+outputs.1.length=58221
+outputs.1.checksums.sha512=3fc2c4c7fdd65f5665d2fa4ed682d7eeb968e97ad0c96186d2e81d9e363ccbc06d1f4f2f6ec77f322a5cb0de91c47c47050ca30ef74cb9d69e5bd62536cd9a4c
+
+outputs.2.groupId=com.fasterxml.uuid
+outputs.2.filename=java-uuid-generator-5.3.0-sources.jar
+outputs.2.length=59401
+outputs.2.checksums.sha512=49286d025152a2a36d5bbd031e33fab05dafc14b96ebcb119f4a400e305a6f5666d393b1d434a38f79741bbe6ce98f2c580cb6bb6ed197fa6589027bb5fdf716
