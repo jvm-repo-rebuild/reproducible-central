@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=WMI Java Client
+group-id=org.metricshub
+artifact-id=wmi-java
+version=1.0.09
+
+# source information
+source.scm.uri=scm:git:https://github.com/metricshub/wmi-java.git
+source.scm.tag=v1.0.09
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=17.0.21.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=org.metricshub
+outputs.0.filename=wmi-java-1.0.09.pom
+outputs.0.length=4699
+outputs.0.checksums.sha512=bd1385fed58c755d372ecee5d4b4facba28f8c15fcad1371c446d716196121d0bf7fc913c332367777f9738b1abc2a84827dcf10b3caabafd89dc131cd868aff
+
+outputs.1.groupId=org.metricshub
+outputs.1.filename=wmi-java-1.0.09.jar
+outputs.1.length=77283
+outputs.1.checksums.sha512=1c928b6eeff56f174e6fa4f0a7972e4265b3efa0a142cd899c3cee2e56f04d5bdc134da4791e16514c618676781f254f683f21de2daaaf6d57d35b4e0c42791b
+
+outputs.2.groupId=org.metricshub
+outputs.2.filename=wmi-java-1.0.09-sources.jar
+outputs.2.length=67047
+outputs.2.checksums.sha512=b440a6cbcdf8c7214622db9798670c816e123cc554a4d4f1cc6441481f76772bafa2e3a17ad5ac4660a1ff3ff4f95f35c3fa55300164b2a2b21ea18c6dd518a7
