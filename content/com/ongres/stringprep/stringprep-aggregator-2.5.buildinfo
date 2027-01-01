@@ -1,0 +1,93 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Stringprep Aggregator
+group-id=com.ongres.stringprep
+artifact-id=stringprep-aggregator
+version=2.5
+
+# source information
+source.scm.uri=scm:git:git@github.com:ongres/stringprep.git
+source.scm.tag=2.5
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=25.0.5.1
+java.vendor=Azul Systems, Inc.
+os.name=Linux
+os.version=7.0.0-1021-aws
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.8
+mvn.aggregate.artifact-id=stringprep-aggregator
+
+# aggregated output
+
+outputs.0.coordinates=com.ongres.stringprep:stringprep-parent
+
+outputs.0.0.groupId=com.ongres.stringprep
+outputs.0.0.filename=stringprep-parent-2.5.pom
+outputs.0.0.length=26133
+outputs.0.0.checksums.sha512=f01ba07e4b736e5020011c20897298a0f981f160862116680045bb639629bed7c4e9dcc3ae7f1280abbe892e9662963e9f2c39007935a5d508e6971c937519f1
+
+outputs.1.coordinates=com.ongres.stringprep:stringprep
+
+outputs.1.0.groupId=com.ongres.stringprep
+outputs.1.0.filename=stringprep-2.5.pom
+outputs.1.0.length=1685
+outputs.1.0.checksums.sha512=ed3927d4854f250f0f909c81d06c5269ed539043e0518d7652dde67275f2087a39a14a79bd302db98c89c430ba1155a3b71b26261961adbe22722a6f4b3fd589
+
+outputs.1.1.groupId=com.ongres.stringprep
+outputs.1.1.filename=stringprep-2.5.jar
+outputs.1.1.length=47486
+outputs.1.1.checksums.sha512=358a4f54328cc1e566f212d683dfd5f71b50e7bb99e9e84d99d505308fe147cfe6367b74d4ff863dd0242fc4e03c310e1f51f8ea303bfb04177c66e513bd60af
+
+outputs.1.2.groupId=com.ongres.stringprep
+outputs.1.2.filename=stringprep-2.5-sources.jar
+outputs.1.2.length=33727
+outputs.1.2.checksums.sha512=5631bc935487b119d3a55798288a50bbb3dc70fda204646cdf518169cf939ba727ef28619b9254ceecf007bccfe68637eaa4eb9c1ac57e3f4a0d36f61f03408e
+
+outputs.2.coordinates=com.ongres.stringprep:saslprep
+
+outputs.2.0.groupId=com.ongres.stringprep
+outputs.2.0.filename=saslprep-2.5.pom
+outputs.2.0.length=1933
+outputs.2.0.checksums.sha512=60ea1b7740cde4b57df0dfcae6a63aaef4da4daf91708b464854769cc8e060996a516fda80347384821fe7384d6fbf3c8512d3a777079a96f17e1fa828e06bad
+
+outputs.2.1.groupId=com.ongres.stringprep
+outputs.2.1.filename=saslprep-2.5.jar
+outputs.2.1.length=5921
+outputs.2.1.checksums.sha512=7f930a2ce0a999a849848e2329dc5132a8fa2efe02cf93b5829186df76f46f52ce8b8a4cdc880f639bcc8c3a69b385f9d51ba26edb934e369537506396b4f433
+
+outputs.2.2.groupId=com.ongres.stringprep
+outputs.2.2.filename=saslprep-2.5-sources.jar
+outputs.2.2.length=4312
+outputs.2.2.checksums.sha512=b267ab51193d66fe39cb74392e811e2a12d1b9df56378a24ca33026f77f760e715e89ecdff5cee18e792f396163a6cd5d01d8018a01daad242aa3a3e6d3a430e
+
+outputs.3.coordinates=com.ongres.stringprep:nameprep
+
+outputs.3.0.groupId=com.ongres.stringprep
+outputs.3.0.filename=nameprep-2.5.pom
+outputs.3.0.length=1947
+outputs.3.0.checksums.sha512=913ee8e7b927f5b7932d9165552f188024b03d722d34f535c25bf2830d2960979089349015128599efa5731cca375867be2c85704d9771e9fd95c0d1a7e06e72
+
+outputs.3.1.groupId=com.ongres.stringprep
+outputs.3.1.filename=nameprep-2.5.jar
+outputs.3.1.length=5298
+outputs.3.1.checksums.sha512=57c52565ba5fdb3bd8bfe4c3a2100ce76cbc215a238817325d1864aa9f02a160b7d461bd5d83129e6e48087237af27d10865aece9fed49d0c1e7ff1859cbf0d1
+
+outputs.3.2.groupId=com.ongres.stringprep
+outputs.3.2.filename=nameprep-2.5-sources.jar
+outputs.3.2.length=3746
+outputs.3.2.checksums.sha512=2434ce79874ac0dd7c2b009cdaa3f75c59ae201e5c60dab8eb7abf983f171e01bc9a1aba0366c6d04f3bdb3d951e38e7f0072f5e7625ba74d8d382d7a59bd003
+
+outputs.4.coordinates=com.ongres.stringprep:stringprep-aggregator
+
+outputs.4.0.groupId=com.ongres.stringprep
+outputs.4.0.filename=stringprep-aggregator-2.5.pom
+outputs.4.0.length=1066
+outputs.4.0.checksums.sha512=fa7e51664423e667002693e9fafd53206faab6c40e5bcd9234f233d8717f75d29d7c1823e436bf0ffba66e1686ef4c7106a1974bfa38475aa4876f0155a67c7d
