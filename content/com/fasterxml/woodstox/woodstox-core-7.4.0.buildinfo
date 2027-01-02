@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Woodstox
+group-id=com.fasterxml.woodstox
+artifact-id=woodstox-core
+version=7.4.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:FasterXML/woodstox.git
+source.scm.tag=woodstox-core-7.4.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=1.8.0_514
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.6.3
+
+# output
+
+outputs.0.groupId=com.fasterxml.woodstox
+outputs.0.filename=woodstox-core-7.4.0.pom
+outputs.0.length=10259
+outputs.0.checksums.sha512=4186b089497bbcc1c5104b1ec24a84a3544afea509672bcbeec8cc2ea82a1affcf2a0d5e4b9d31d3fd6fa1220ad62c2f046baf66d12649ad20db9228ad5c7ced
+
+outputs.1.groupId=com.fasterxml.woodstox
+outputs.1.filename=woodstox-core-7.4.0.jar
+outputs.1.length=1634081
+outputs.1.checksums.sha512=e2e405e8df1fc41d99db5d6782e038a03a93a369de0db24fbdf156ff639e66a6955b1812bbff05222b76fb71a73b58c31919ff376b035acfc71d559a41a8200f
+
+outputs.2.groupId=com.fasterxml.woodstox
+outputs.2.filename=woodstox-core-7.4.0-sources.jar
+outputs.2.length=580708
+outputs.2.checksums.sha512=8f64e0552e942e9cb6feb42fd48e5c6aabcc67c35797293f3ea33f8292f77996c7cf6229dc09116ad31e108aefacc93e23c687965389918bd96537e2a88ee233
