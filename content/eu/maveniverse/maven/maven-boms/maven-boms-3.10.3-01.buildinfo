@@ -1,0 +1,56 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=eu.maveniverse.maven.maven-boms:maven-boms
+group-id=eu.maveniverse.maven.maven-boms
+artifact-id=maven-boms
+version=3.10.3-01
+
+# source information
+source.scm.uri=scm:git:git@github.com:maveniverse/maven-boms.git
+source.scm.tag=HEAD
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.11
+mvn.aggregate.artifact-id=plugin
+
+# aggregated output
+
+outputs.0.coordinates=eu.maveniverse.maven.maven-boms:maven-boms
+
+outputs.0.0.groupId=eu.maveniverse.maven.maven-boms
+outputs.0.0.filename=maven-boms-3.10.3-01.pom
+outputs.0.0.length=2490
+outputs.0.0.checksums.sha512=396ee15b8d0b70ee31ce37f48e56bc3c84c40db0e64bf706d7340b45cbca3134d7b1e3a0c1563b4a467e55ff73a8302a4905bf0014972bf1b291580288bc3a95
+
+outputs.1.coordinates=eu.maveniverse.maven.maven-boms:skinny
+
+outputs.1.0.groupId=eu.maveniverse.maven.maven-boms
+outputs.1.0.filename=skinny-3.10.3-01.pom
+outputs.1.0.length=3758
+outputs.1.0.checksums.sha512=127a99b364ecbeb051798dde58c31476f30c2f647875cd88b2ac1fddfe0da51d5083fe41cb004c4277faaabfa220c091146f5bc989f47bb0d6e1b57de19fa902
+
+outputs.2.coordinates=eu.maveniverse.maven.maven-boms:fat
+
+outputs.2.0.groupId=eu.maveniverse.maven.maven-boms
+outputs.2.0.filename=fat-3.10.3-01.pom
+outputs.2.0.length=13717
+outputs.2.0.checksums.sha512=eb03c2a981ee285359c24f3a471318c247900700fecb1390821040ffa3f20d506360fa9d51f969c9afe9037b1afd05fc7c3fc6e94d046106e40d1879a8884e63
+
+outputs.3.coordinates=eu.maveniverse.maven.maven-boms:plugin
+
+outputs.3.0.groupId=eu.maveniverse.maven.maven-boms
+outputs.3.0.filename=plugin-3.10.3-01.pom
+outputs.3.0.length=5568
+outputs.3.0.checksums.sha512=b1327f4adf79dbb5c082457c3c8aafba7b49304e7a4dc309ef71d99f7141243960f8c19770461707cb28e1593889f3d66ed6a64c345c943b8ef29ac2f03a3f81
