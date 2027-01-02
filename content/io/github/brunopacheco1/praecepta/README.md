@@ -32,13 +32,13 @@ Source code: [https://github.com/brunopacheco1/praecepta.git](https://github.com
 * [io.github.brunopacheco1:praecepta-tck](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta-tck/overview)
 </details>
 
-rebuilding **15 releases** of io.github.brunopacheco1:praecepta:
-- **15** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **16 releases** of io.github.brunopacheco1:praecepta:
+- **16** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [0.17.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.17.0/pom) | | | |
+| [0.17.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.17.0/pom) | [mvn jdk25](praecepta-0.17.0.buildspec) | [result](praecepta-0.17.0.buildinfo): [64 :white_check_mark: ](praecepta-0.17.0.buildcompare) | | 3.1M |
 | [0.16.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.16.0/pom) | [mvn jdk25](praecepta-0.16.0.buildspec) | [result](praecepta-0.16.0.buildinfo): [64 :white_check_mark: ](praecepta-0.16.0.buildcompare) | | 3.1M |
 | [0.15.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.15.0/pom) | [mvn jdk25](praecepta-0.15.0.buildspec) | [result](praecepta-0.15.0.buildinfo): [60 :white_check_mark: ](praecepta-0.15.0.buildcompare) | | 3.0M |
 | [0.14.0](https://central.sonatype.com/artifact/io.github.brunopacheco1/praecepta/0.14.0/pom) | [mvn jdk25](praecepta-0.14.0.buildspec) | [result](praecepta-0.14.0.buildinfo): [56 :white_check_mark: ](praecepta-0.14.0.buildcompare) | | 2.8M |
