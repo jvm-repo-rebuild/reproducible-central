@@ -22,7 +22,7 @@ rebuilding **7 releases** of eu.maveniverse.maven.maven-boms:maven-boms:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [3.10.3-01](https://central.sonatype.com/artifact/eu.maveniverse.maven.maven-boms/maven-boms/3.10.3-01/pom) | [mvn jdk21](maven-boms-3.10.3-01.buildspec) | [result](maven-boms-3.10.3-01.buildinfo): [2 :white_check_mark:  2 :warning:](maven-boms-3.10.3-01.buildcompare) | 2 :no_entry_sign: | 25K |
+| [3.10.3-01](https://central.sonatype.com/artifact/eu.maveniverse.maven.maven-boms/maven-boms/3.10.3-01/pom) | [mvn jdk21](maven-boms-3.10.3-01.buildspec) | [result](maven-boms-3.10.3-01.buildinfo): [2 :white_check_mark:  2 :warning:](maven-boms-3.10.3-01.buildcompare) [:mag:](maven-boms-3.10.3-01.diffoscope) | 2 :no_entry_sign: | 25K |
 | [3.9.16-01](https://central.sonatype.com/artifact/eu.maveniverse.maven.maven-boms/maven-boms/3.9.16-01/pom) | [mvn jdk21](maven-boms-3.9.16-01.buildspec) | [result](maven-boms-3.9.16-01.buildinfo): [4 :white_check_mark: ](maven-boms-3.9.16-01.buildcompare) | | 26K |
 | [3.9.15-01](https://central.sonatype.com/artifact/eu.maveniverse.maven.maven-boms/maven-boms/3.9.15-01/pom) | [mvn jdk21](maven-boms-3.9.15-01.buildspec) | [result](maven-boms-3.9.15-01.buildinfo): [4 :white_check_mark: ](maven-boms-3.9.15-01.buildcompare) | | 26K |
 | [3.9.14-01](https://central.sonatype.com/artifact/eu.maveniverse.maven.maven-boms/maven-boms/3.9.14-01/pom) | [mvn jdk21](maven-boms-3.9.14-01.buildspec) | [result](maven-boms-3.9.14-01.buildinfo): [4 :white_check_mark: ](maven-boms-3.9.14-01.buildcompare) | | 26K |

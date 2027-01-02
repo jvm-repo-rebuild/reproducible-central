@@ -1,0 +1,86 @@
+1 / 2 target/reference/eu.maveniverse.maven.maven-boms/fat-3.10.3-01.pom fat/target/bom-pom.xml
+--- target/reference/eu.maveniverse.maven.maven-boms/fat-3.10.3-01.pom
++++ fat/target/bom-pom.xml
+│   --- target/reference/eu.maveniverse.maven.maven-boms/fat-3.10.3-01.pom
+├── +++ fat/target/bom-pom.xml
+│┄ Ordering differences only
+│ @@ -22,42 +22,42 @@
+│    </developers>
+│    <scm>
+│      <connection>scm:git:git@github.com:maveniverse/maven-boms.git</connection>
+│      <developerConnection>scm:git:git@github.com:maveniverse/maven-boms.git</developerConnection>
+│      <url>https://github.com/maveniverse/maven-boms</url>
+│    </scm>
+│    <properties>
+│ -    <version.commons-cli>1.11.0</version.commons-cli>
+│ -    <version.jakarta.annotation>1.3.5</version.jakarta.annotation>
+│      <version.javax.inject>1</version.javax.inject>
+│ -    <version.org.eclipse.sisu>1.1.2</version.org.eclipse.sisu>
+│      <version.org.slf4j>2.0.20</version.org.slf4j>
+│      <version.org.ow2.asm>9.11.1</version.org.ow2.asm>
+│ -    <version.commons-logging>1.4.0</version.commons-logging>
+│      <version.com.google.guava>1.0.3</version.com.google.guava>
+│      <version.org.apache.maven.resolver>2.0.27</version.org.apache.maven.resolver>
+│      <version.org.apache.httpcomponents.httpclient>4.5.14</version.org.apache.httpcomponents.httpclient>
+│      <version.org.codehaus.plexus.plexus-sec-dispatcher>2.0</version.org.codehaus.plexus.plexus-sec-dispatcher>
+│ -    <version.org.apache.httpcomponents.httpcore>4.4.16</version.org.apache.httpcomponents.httpcore>
+│      <version.org.apache.maven.wagon>3.5.3</version.org.apache.maven.wagon>
+│ -    <version.com.google.errorprone>2.50.0</version.com.google.errorprone>
+│ -    <version.org.apache.maven>3.10.3</version.org.apache.maven>
+│      <version.com.google.inject>5.1.0</version.com.google.inject>
+│      <version.commons-codec>1.23.0</version.commons-codec>
+│ -    <version.aopalliance>1.0</version.aopalliance>
+│      <version.org.codehaus.plexus.plexus-classworlds>2.12.2</version.org.codehaus.plexus.plexus-classworlds>
+│      <version.org.apache.httpcomponents>4.5.14</version.org.apache.httpcomponents>
+│      <version.com.google.guava.guava>33.8.0-jre</version.com.google.guava.guava>
+│      <version.org.codehaus.plexus.plexus-interpolation>1.30.1</version.org.codehaus.plexus.plexus-interpolation>
+│      <version.org.codehaus.plexus.plexus-component-annotations>2.2.0</version.org.codehaus.plexus.plexus-component-annotations>
+│ +    <version.com.google.guava.failureaccess>1.0.3</version.com.google.guava.failureaccess>
+│ +    <version.org.codehaus.plexus>2.0</version.org.codehaus.plexus>
+│ +    <version.commons-cli>1.11.0</version.commons-cli>
+│ +    <version.jakarta.annotation>1.3.5</version.jakarta.annotation>
+│ +    <version.org.eclipse.sisu>1.1.2</version.org.eclipse.sisu>
+│ +    <version.commons-logging>1.4.0</version.commons-logging>
+│ +    <version.org.apache.httpcomponents.httpcore>4.4.16</version.org.apache.httpcomponents.httpcore>
+│ +    <version.com.google.errorprone>2.50.0</version.com.google.errorprone>
+│ +    <version.org.apache.maven>3.10.3</version.org.apache.maven>
+│ +    <version.aopalliance>1.0</version.aopalliance>
+│      <version.com.google.code.gson>2.15.0</version.com.google.code.gson>
+│      <version.org.jspecify>1.0.1</version.org.jspecify>
+│      <version.org.codehaus.plexus.plexus-cipher>2.0</version.org.codehaus.plexus.plexus-cipher>
+│ -    <version.com.google.guava.failureaccess>1.0.3</version.com.google.guava.failureaccess>
+│ -    <version.org.codehaus.plexus>2.0</version.org.codehaus.plexus>
+│      <version.org.codehaus.plexus.plexus-utils>3.7.0</version.org.codehaus.plexus.plexus-utils>
+│    </properties>
+│    <dependencyManagement>
+│      <dependencies>
+│        <dependency>
+│          <groupId>aopalliance</groupId>
+│          <artifactId>aopalliance</artifactId>
+
+2 / 2 target/reference/eu.maveniverse.maven.maven-boms/plugin-3.10.3-01.pom plugin/target/bom-pom.xml
+--- target/reference/eu.maveniverse.maven.maven-boms/plugin-3.10.3-01.pom
++++ plugin/target/bom-pom.xml
+│   --- target/reference/eu.maveniverse.maven.maven-boms/plugin-3.10.3-01.pom
+├── +++ plugin/target/bom-pom.xml
+│┄ Ordering differences only
+│ @@ -26,17 +26,17 @@
+│      <url>https://github.com/maveniverse/maven-boms</url>
+│    </scm>
+│    <properties>
+│      <version.javax.inject>1</version.javax.inject>
+│      <version.org.eclipse.sisu>1.1.2</version.org.eclipse.sisu>
+│      <version.org.slf4j>2.0.20</version.org.slf4j>
+│      <version.org.apache.maven>3.10.3</version.org.apache.maven>
+│ +    <version.org.apache.maven.resolver>2.0.27</version.org.apache.maven.resolver>
+│      <version.org.apache.maven.wagon>3.5.3</version.org.apache.maven.wagon>
+│      <version.org.codehaus.plexus>2.12.2</version.org.codehaus.plexus>
+│ -    <version.org.apache.maven.resolver>2.0.27</version.org.apache.maven.resolver>
+│    </properties>
+│    <dependencyManagement>
+│      <dependencies>
+│        <dependency>
+│          <groupId>javax.inject</groupId>
+│          <artifactId>javax.inject</artifactId>
+│          <version>${version.javax.inject}</version>
+
