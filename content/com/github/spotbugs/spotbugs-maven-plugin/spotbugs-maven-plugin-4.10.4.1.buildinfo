@@ -14,10 +14,10 @@ source.scm.tag=spotbugs-maven-plugin-4.10.4.1
 build-tool=mvn
 
 # effective build environment information
-java.version=25.0.4.1
+java.version=25.0.5.1
 java.vendor=Azul Systems, Inc.
 os.name=Linux
-os.version=6.17.0-1022-azure
+os.version=7.0.0-1024-azure
 os.arch=amd64
 line.separator=\r\n
 
@@ -54,13 +54,13 @@ outputs.4.checksums.sha512=68146ddc5c445ccc8b3eeb755c43524fba768a744733aefe566d2
 
 outputs.5.groupId=com.github.spotbugs
 outputs.5.filename=spotbugs-maven-plugin-4.10.4.1-sources.jar
-outputs.5.length=56309
-outputs.5.checksums.sha512=7b8822830e33be638aa96b15c0f96dcfa30f6a7967a8b66699b01d0915e12fea76fe289599e17803b9e847cebfa796b7106fde7c7d300eb98baf6762e76f05b8
+outputs.5.length=56312
+outputs.5.checksums.sha512=c770889ceed4d7d4db7a7982ed3fb84eef82eae72d45df7f748f77bbf3dde5a5cf1fe5b3cfdc7bd6be4da61c3914b1ff134177011aaef9c22b35c1529a8086e0
 
 outputs.6.groupId=com.github.spotbugs
 outputs.6.filename=spotbugs-maven-plugin-4.10.4.1-test-sources.jar
-outputs.6.length=50863
-outputs.6.checksums.sha512=c9545ec63350e9af0e238eaac6e70ee2eb4d1796a229fe4c4e08046662a0b39fa8a6e6a699508a5c4be3fa53d2e0de7a0483765317f94cbde28a2ca3ccff5ed7
+outputs.6.length=50866
+outputs.6.checksums.sha512=df96c0739aaa493cb3df0caaa167fcfeea5a4485cf42760a8970cd9d2573120e48f816ad31138bd14714155ffa20ca1f32a9a689afcca1a16ea4f183d2cb0981
 
 outputs.7.groupId=com.github.spotbugs
 outputs.7.filename=spotbugs-maven-plugin-4.10.4.1-cyclonedx.xml
