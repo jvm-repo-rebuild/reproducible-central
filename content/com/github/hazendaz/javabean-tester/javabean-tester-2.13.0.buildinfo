@@ -14,10 +14,10 @@ source.scm.tag=javabean-tester-2.13.0
 build-tool=mvn
 
 # effective build environment information
-java.version=27.0.1
+java.version=27.0.1.1
 java.vendor=Azul Systems, Inc.
 os.name=Linux
-os.version=7.0.0-1017-azure
+os.version=7.0.0-1024-azure
 os.arch=amd64
 line.separator=\r\n
 
@@ -40,13 +40,14 @@ outputs.2.groupId=com.github.hazendaz
 outputs.2.filename=javabean-tester-2.13.0-tests.jar
 outputs.2.length=87056
 outputs.2.checksums.sha512=2fff8412867a874e43876409de14f0b4bb297fafffef4916e48a5a807f12b05468d26f197b8a68e835f953b77dbfefa31034d0c4f5ad94665c7841faf5cf16d7
+# ignored javabean-tester-2.13.0-test-javadoc.jar
 
 outputs.3.groupId=com.github.hazendaz
 outputs.3.filename=javabean-tester-2.13.0-sources.jar
-outputs.3.length=33307
-outputs.3.checksums.sha512=9903745553d80a824a02337f31e0ecfc0add5a30ad7e8110698b76d1207c651d89f305cc33485e2277c0f8bb5fec9792c523e0088f920e139e6bc18d753f5862
+outputs.3.length=33310
+outputs.3.checksums.sha512=6c87fea3cfea6cdee24e69f6b13b13119a236613e3b5779d9593c1a4ae3d8e9c1edaf2432556efa8c993ac1188660a1e77042bba3177b683f11536d474674da8
 
 outputs.4.groupId=com.github.hazendaz
 outputs.4.filename=javabean-tester-2.13.0-test-sources.jar
-outputs.4.length=35181
-outputs.4.checksums.sha512=004f5159f913a58372365f5a58b8cd8cd0b509fe07623b309f1a0cdffede25ebdca4d87edf1b67de8be17ca252c2e479a88a18a55e481e988e89b8004ca140c8
+outputs.4.length=35184
+outputs.4.checksums.sha512=b0b866e6e7635e2b890c722cb13de1a6a4884c24c797be2e07970b178617beb6515b966dce26555c5813b2dc774d5f6142b0f7dccbddd4fa17bbccb434fa7c75
