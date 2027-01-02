@@ -38,13 +38,13 @@ Source code: [https://github.com/yupiik/fusion.git](https://github.com/yupiik/fu
 * [io.yupiik.fusion:fusion-tracing](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion-tracing/overview)
 </details>
 
-rebuilding **24 releases** of io.yupiik.fusion:fusion:
-- **24** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
+rebuilding **25 releases** of io.yupiik.fusion:fusion:
+- **25** releases were found successfully **fully reproducible** (100% reproducible artifacts :white_check_mark:),
 - 0 had issues (some unreproducible artifacts :warning:, see eventual :mag: diffoscope and/or :memo: issue tracker links):
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
-| [1.3.2](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.2/pom) | | | |
+| [1.3.2](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.2/pom) | [mvn jdk25](fusion-1.3.2.buildspec) | [result](fusion-1.3.2.buildinfo): [72 :white_check_mark: ](fusion-1.3.2.buildcompare) | | 2.9M |
 | [1.3.1](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.1/pom) | [mvn jdk25](fusion-1.3.1.buildspec) | [result](fusion-1.3.1.buildinfo): [72 :white_check_mark: ](fusion-1.3.1.buildcompare) | | 2.8M |
 | [1.3.0](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.3.0/pom) | [mvn jdk25](fusion-1.3.0.buildspec) | [result](fusion-1.3.0.buildinfo): [66 :white_check_mark: ](fusion-1.3.0.buildcompare) | | 2.7M |
 | [1.2.0](https://central.sonatype.com/artifact/io.yupiik.fusion/fusion/1.2.0/pom) | [mvn jdk17](fusion-1.2.0.buildspec) | [result](fusion-1.2.0.buildinfo): [67 :white_check_mark: ](fusion-1.2.0.buildcompare) | | 2.7M |
