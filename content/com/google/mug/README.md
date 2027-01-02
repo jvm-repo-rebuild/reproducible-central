@@ -32,6 +32,7 @@ rebuilding **24 releases** of com.google.mug:mug-root:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [11.5](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.5/pom) | | | |
 | [11.4](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.4/pom) | [mvn jdk24](mug-11.4.buildspec) | [result](mug-root-11.4.buildinfo): [40 :white_check_mark: ](mug-root-11.4.buildcompare) | | 1.7M |
 | [11.3](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.3/pom) | [mvn jdk24](mug-11.3.buildspec) | [result](mug-root-11.3.buildinfo): [40 :white_check_mark: ](mug-root-11.3.buildcompare) | | 1.7M |
 | [11.2](https://central.sonatype.com/artifact/com.google.mug/mug-root/11.2/pom) | [mvn jdk24](mug-11.2.buildspec) | [result](mug-root-11.2.buildinfo): [40 :white_check_mark: ](mug-root-11.2.buildcompare) | | 1.7M |

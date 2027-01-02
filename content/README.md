@@ -31,7 +31,7 @@ Reproducible Builds for Maven Central Repository
 | com.elharo.docfix | [docfix](../content/com/elharo/docfix/README.md) | 3 | 3 :white_check_mark: |
 | com.elharo | [propernouns](../content/com/elharo/propernouns/README.md) | 5 | 5 :white_check_mark: |
 | com.fasterxml | [oss-parent](../content/com/fasterxml/oss-parent/README.md) | 36 | 36 :white_check_mark: |
-| com.fasterxml.uuid | [java-uuid-generator](../content/com/fasterxml/uuid/README.md) | 9 | 5 :white_check_mark: / 4 :warning: |
+| com.fasterxml.uuid | [java-uuid-generator](../content/com/fasterxml/uuid/README.md) | 10 | 6 :white_check_mark: / 4 :warning: |
 | com.fasterxml.woodstox | [woodstox-core](../content/com/fasterxml/woodstox/README.md) | 10 | 7 :white_check_mark: / 3 :warning: |
 | com.fasterxml.jackson.core | [jackson-annotations](../content/com/fasterxml/jackson/annotations/README.md) | 56 | 40 :white_check_mark: / 16 :warning: |
 | | [jackson-core](../content/com/fasterxml/jackson/core/README.md) | 69 | 57 :white_check_mark: / 12 :warning: |
@@ -97,7 +97,7 @@ Reproducible Builds for Maven Central Repository
 | com.github.philippheuer.* | [credentialmanager](../content/com/github/philippheuer/credentialmanager/README.md) | 3 | 2 :white_check_mark: / 1 :warning: |
 | com.github.seregamorph | [maven-surefire-cached](../content/com/github/seregamorph/maven-surefire-cached/README.md) | 19 | 19 :white_check_mark: |
 | | [maven-turbo-builder](../content/com/github/seregamorph/maven-turbo-builder/README.md) | 20 | 20 :white_check_mark: |
-| | [spring-test-smart-context-parent](../content/com/github/seregamorph/spring-test-smart-context/README.md) | 8 | 8 :white_check_mark: |
+| | [spring-test-smart-context-parent](../content/com/github/seregamorph/spring-test-smart-context/README.md) | 9 | 9 :white_check_mark: |
 | | [test-distribution](../content/com/github/seregamorph/test-distribution/README.md) | 4 | 4 :white_check_mark: |
 | com.github.sitture | [env-config](../content/com/github/sitture/env-config/README.md) | 22 | 16 :white_check_mark: / 6 :warning: |
 | com.github.spotbugs | [spotbugs-maven-plugin](../content/com/github/spotbugs/spotbugs-maven-plugin/README.md) | 52 | 33 :white_check_mark: / 19 :warning: |
@@ -534,7 +534,7 @@ Reproducible Builds for Maven Central Repository
 | | [commons-email2](../content/org/apache/commons/email2/README.md) | 1 | 1 :warning: |
 | commons-net | [commons-net](../content/org/apache/commons/net/README.md) | 6 | 2 :white_check_mark: / 4 :warning: |
 | org.apache.commons | [commons-numbers](../content/org/apache/commons/numbers/README.md) | 3 | 2 :white_check_mark: / 1 :warning: |
-| | [commons-parent](../content/org/apache/commons/parent/README.md) | 56 | 54 :white_check_mark: / 2 :warning: |
+| | [commons-parent](../content/org/apache/commons/parent/README.md) | 57 | 55 :white_check_mark: / 2 :warning: |
 | | [commons-rng](../content/org/apache/commons/rng/README.md) | 3 | 2 :white_check_mark: / 1 :warning: |
 | | [commons-statistics](../content/org/apache/commons/statistics/README.md) | 4 | 3 :white_check_mark: / 1 :warning: |
 | commons-logging | [commons-logging](../content/org/apache/commons/commons-logging/commons-logging/README.md) | 8 | 8 :white_check_mark: |
@@ -899,7 +899,7 @@ Reproducible Builds for Maven Central Repository
 | | [vcenter-java](../content/org/metricshub/vcenter-java/README.md) | 1 | 1 :white_check_mark: |
 | | [wbem-java](../content/org/metricshub/wbem-java/README.md) | 2 | 2 :white_check_mark: |
 | | [winrm-java](../content/org/metricshub/winrm-java/README.md) | 10 | 9 :white_check_mark: / 1 :warning: |
-| | [wmi-java](../content/org/metricshub/wmi-java/README.md) | 6 | 6 :white_check_mark: |
+| | [wmi-java](../content/org/metricshub/wmi-java/README.md) | 7 | 7 :white_check_mark: |
 | | [xflat](../content/org/metricshub/xflat/README.md) | 2 | 2 :white_check_mark: |
 | org.metricshub.maven | [metricshub-connector-maven-plugin](../content/org/metricshub/maven/metricshub-connector-maven-plugin/README.md) | 7 | 6 :white_check_mark: / 1 :warning: |
 | org.mockito | [mockito-core](../content/org/mockito/mockito-core/README.md) | 42 | 27 :white_check_mark: / 15 :warning: |
@@ -997,7 +997,7 @@ Reproducible Builds for Maven Central Repository
 | uk.org.okapibarcode | [okapibarcode](../content/uk/org/okapibarcode/okapibarcode/README.md) | 14 | 14 :white_check_mark: |
 | us.abstracta.jmeter | [jmeter-java-dsl](../content/us/abstracta/jmeter/jmeter-java-dsl/README.md) | 47 | 45 :white_check_mark: / 2 :warning: |
 | world.convex | [convex](../content/world/convex/README.md) | 41 | 5 :white_check_mark: / 36 :warning: |
-| **Count:** | **983** | **13477** | **10077** :white_check_mark:<br>**3400** :warning: |
+| **Count:** | **983** | **13481** | **10081** :white_check_mark:<br>**3400** :warning: |
 <!-- END GENERATED RESULTS TABLE -->
 
 ### Tool x JDK statistics
@@ -1023,7 +1023,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
       5 mvn        14
      10 mvn        15
      15 mvn        16
-    899 mvn        17
+    900 mvn        17
       1 mvn        17.0.10
       2 mvn        17.0.11
       1 mvn        17.0.12
@@ -1065,7 +1065,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
      34 mvn-3.8.5  17
       1 mvn-3.8.5  17.0.3
       3 mvn-3.8.5  21
-     55 mvn-3.8.6   8
+     56 mvn-3.8.6   8
       3 mvn-3.8.6  11
      39 mvn-3.8.6  17
       5 mvn-3.8.6  18
@@ -1095,7 +1095,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     255 mvn-3.9.11   8
     129 mvn-3.9.11  11
     352 mvn-3.9.11  17
-    482 mvn-3.9.11  21
+    483 mvn-3.9.11  21
       5 mvn-3.9.11  22
       3 mvn-3.9.11  24
     133 mvn-3.9.11  25
@@ -1106,7 +1106,7 @@ Number of rebuild recipes (`.buildspec`) per build tool (as configured) and JDK 
     549 mvn-3.9.12  21
      11 mvn-3.9.12  22
      24 mvn-3.9.12  24
-    325 mvn-3.9.12  25
+    326 mvn-3.9.12  25
       9 mvn-3.9.12  26
      20 mvn-3.9.12  27
       1 mvn-3.9.13  17

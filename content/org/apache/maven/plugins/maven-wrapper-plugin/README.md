@@ -21,6 +21,7 @@ rebuilding **11 releases** of org.apache.maven.plugins:maven-wrapper-plugin:
 
 | version | [build spec](/BUILDSPEC.md) | [result](https://reproducible-builds.org/docs/jvm/): reproducible? | [stabilize](https://github.com/google/oss-rebuild/blob/main/cmd/stabilize/README.md) | size |
 | -- | --------- | ------ | ------ | -- |
+| [3.4.1](https://central.sonatype.com/artifact/org.apache.maven.plugins/maven-wrapper-plugin/3.4.1/pom) | | | |
 | [3.4.0](https://central.sonatype.com/artifact/org.apache.maven.wrapper/maven-wrapper/3.4.0/pom) | [mvn jdk25](wrapper-3.4.0.buildspec) | [result](maven-wrapper-parent-3.4.0.buildinfo): [19 :white_check_mark: ](maven-wrapper-parent-3.4.0.buildcompare) | | 949K |
 | [3.3.4](https://central.sonatype.com/artifact/org.apache.maven.wrapper/maven-wrapper/3.3.4/pom) | [mvn jdk21](wrapper-3.3.4.buildspec) | [result](maven-wrapper-parent-3.3.4.buildinfo): [21 :white_check_mark: ](maven-wrapper-parent-3.3.4.buildcompare) | | 942K |
 | [3.3.3](https://central.sonatype.com/artifact/org.apache.maven.wrapper/maven-wrapper/3.3.3/pom) | [mvn jdk21](wrapper-3.3.3.buildspec) | [result](maven-wrapper-parent-3.3.3.buildinfo): [21 :white_check_mark: ](maven-wrapper-parent-3.3.3.buildcompare) | | 942K |
