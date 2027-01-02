@@ -1,0 +1,42 @@
+# https://reproducible-builds.org/docs/jvm/
+buildinfo.version=1.0-SNAPSHOT
+
+name=Memoryfilesystem JUnit Provider
+group-id=com.github.marschall
+artifact-id=memoryfilesystem-junit-provider
+version=3.0.0
+
+# source information
+source.scm.uri=scm:git:git@github.com:marschall/memoryfilesystem-junit-provider.git
+source.scm.tag=3.0.0
+
+# build instructions
+build-tool=mvn
+
+# effective build environment information
+java.version=21.0.13.1
+java.vendor=Ubuntu
+os.name=Linux
+os.version=7.0.0-1024-azure
+os.arch=amd64
+line.separator=\n
+
+# Maven rebuild instructions and effective environment
+mvn.version=3.9.12
+
+# output
+
+outputs.0.groupId=com.github.marschall
+outputs.0.filename=memoryfilesystem-junit-provider-3.0.0.pom
+outputs.0.length=7569
+outputs.0.checksums.sha512=9cbd3564c4a1ed2adc1861bfd73954b0485fc0f86fd71f5955b5cab6ee74064f7ee06b70d38a5614795e61b532ebe3c409b8817a97ab850c91b247a10fe14d6a
+
+outputs.1.groupId=com.github.marschall
+outputs.1.filename=memoryfilesystem-junit-provider-3.0.0.jar
+outputs.1.length=13608
+outputs.1.checksums.sha512=d36f616f117b7c2f09409d425bceb58cc7d564ae81672a4fc4fc72606982caaa2d4a4ce64a1a8a75507cc52f14d1862010f319a03d36073633c80f2487a3c743
+
+outputs.2.groupId=com.github.marschall
+outputs.2.filename=memoryfilesystem-junit-provider-3.0.0-sources.jar
+outputs.2.length=9329
+outputs.2.checksums.sha512=66f56b6d9125cd530f1563d517ebdc3bbae48a12f86d09c844a80dbbb63f3beecf6750297045b4e78f1a6235ff51104a7bcb780f541781e33e9d55ba380cfaeb
