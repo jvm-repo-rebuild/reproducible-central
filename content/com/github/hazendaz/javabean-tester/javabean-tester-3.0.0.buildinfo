@@ -40,16 +40,17 @@ outputs.2.groupId=com.github.hazendaz
 outputs.2.filename=javabean-tester-3.0.0-tests.jar
 outputs.2.length=134439
 outputs.2.checksums.sha512=7dd45993d73239b4d752b6a41a1e0336188e8d2eedbe5e00ca5075c3e613fe6383fe936b77b482b32c984e23f6a4ea9a17b756e9d94742f2efeffc2c3102459e
+# ignored javabean-tester-3.0.0-test-javadoc.jar
 
 outputs.3.groupId=com.github.hazendaz
 outputs.3.filename=javabean-tester-3.0.0-sources.jar
-outputs.3.length=31911
-outputs.3.checksums.sha512=7365ca8bde2ed26d8004ac9b2c807b63b88bc68e10ed1eafd6a839fb0d789437c2fa9ccc6fbb97625ffaf877fcea03043b03a156ce7b72a0c7d544ee01e675a2
+outputs.3.length=31914
+outputs.3.checksums.sha512=ec6c73186b96eebc01fae08a31d0c155af11c8ad416848480ffe406279cfa09469ab118ed7f7fda3abdb52f39031a3723a7fc17268006a54824174b3fef7629a
 
 outputs.4.groupId=com.github.hazendaz
 outputs.4.filename=javabean-tester-3.0.0-test-sources.jar
-outputs.4.length=42334
-outputs.4.checksums.sha512=bc41e66ed16796523970a475f6132037fc61c060b16d5ffbd217410962728a454fedb91ec69d56e8afbbe39fbd97cce156eae2727cc8941cec2459d8a220d4d7
+outputs.4.length=42337
+outputs.4.checksums.sha512=d239f2c00b78fbc130aa6daca67a18840fe66fee8b18e4b37958d824b6109cb40868efc4cb572592f94660d58877552811259d8316d7c400acf1af9ae1dcb25f
 
 outputs.5.groupId=com.github.hazendaz
 outputs.5.filename=javabean-tester-3.0.0-cyclonedx.xml
