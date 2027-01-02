@@ -1,0 +1,17 @@
+# using gplus:5.1.0 https://github.com/groovy/GMavenPlus/releases/tag/5.1.0
+1 / 2 target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.3.0-groovydoc.jar target/spotbugs-maven-plugin-4.10.3.0-groovydoc.jar
+--- target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.3.0-groovydoc.jar
++++ target/spotbugs-maven-plugin-4.10.3.0-groovydoc.jar
+├── zipinfo {}
+│ @@ -8,42 +8,42 @@
+│  drwxr-xr-x  2.0 unx        0 b- stor 26-Jul-13 00:58 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/
+│ --rw-r--r--  2.0 unx     3756 b- defN 26-Jul-13 00:58 allclasses-frame.html
+...
+│ --rw-r--r--  2.0 unx     6147 b- defN 26-Jul-13 00:58 deprecated-list.html
+│ +-rw-------  2.0 unx     3756 b- defN 26-Jul-13 00:58 allclasses-frame.html
+...
+│ +-rw-------  2.0 unx     6147 b- defN 26-Jul-13 00:58 deprecated-list.html
+│  -rw-r--r--  2.0 unx     9662 b- defN 26-Jul-13 00:58 groovy.ico
+...
+│  -rw-r--r--  2.0 unx       81 b- defN 26-Jul-13 00:58 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/pom.properties
+│  47 files, 726498 bytes uncompressed, 112079 bytes compressed:  84.6%

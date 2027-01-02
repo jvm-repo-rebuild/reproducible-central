@@ -1,0 +1,15 @@
+# using gplus:5.0.0 https://github.com/groovy/GMavenPlus/releases/tag/5.0.0
+# does not respect reproducible entries sorting nor timestamp
+1 / 2 target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.9.8.4-groovydoc.jar target/spotbugs-maven-plugin-4.9.8.4-groovydoc.jar
+--- target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.9.8.4-groovydoc.jar
++++ target/spotbugs-maven-plugin-4.9.8.4-groovydoc.jar
+├── zipinfo {}
+│ @@ -1,49 +1,49 @@
+│  Zip file size: 118817 bytes, number of entries: 47
+│ -drwxr-xr-x  2.0 unx        0 b- stor 26-Jun-08 21:09 META-INF/
+...
+│ --rw-r--r--  2.0 unx       77 b- defN 26-Jun-08 21:09 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/pom.properties
+│ +drwxr-xr-x  2.0 unx        0 b- stor 27-Jan-02 16:33 META-INF/
+...
+│ +-rw-r--r--  2.0 unx       77 b- defN 27-Jan-02 16:33 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/pom.properties
+│  47 files, 717888 bytes uncompressed, 112067 bytes compressed:  84.4%
