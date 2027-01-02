@@ -1,0 +1,35 @@
+# Groovydoc run on Windows creates files with permissions different from Linux with crlf newline
+# Rebuilding on a Windows host is expected to get the same output, it's only the Reproducible Central Windows newline on Linux trick that is not exactly sufficient
+1 / 2 target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.4.1-groovydoc.jar target/spotbugs-maven-plugin-4.10.4.1-groovydoc.jar
+--- target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.4.1-groovydoc.jar
++++ target/spotbugs-maven-plugin-4.10.4.1-groovydoc.jar
+├── zipinfo {}
+│ @@ -8,42 +8,42 @@
+│  drwxr-xr-x  2.0 unx        0 b- stor 26-Sep-04 23:54 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/
+│ --rw-r--r--  2.0 unx     3756 b- defN 26-Sep-04 23:54 allclasses-frame.html
+...
+│ --rw-r--r--  2.0 unx     5098 b- defN 26-Sep-04 23:54 deprecated-list.html
+│ +-rw-------  2.0 unx     3756 b- defN 26-Sep-04 23:54 allclasses-frame.html
+...
+│ +-rw-------  2.0 unx     5098 b- defN 26-Sep-04 23:54 deprecated-list.html
+│  -rw-r--r--  2.0 unx     9662 b- defN 26-Sep-04 23:54 groovy.ico
+...
+│  -rw-r--r--  2.0 unx       78 b- defN 26-Sep-04 23:54 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/pom.properties
+│  47 files, 708515 bytes uncompressed, 110822 bytes compressed:  84.4%
+
+2 / 2 target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.4.1-test-groovydoc.jar target/spotbugs-maven-plugin-4.10.4.1-test-groovydoc.jar
+--- target/reference/com.github.spotbugs/spotbugs-maven-plugin-4.10.4.1-test-groovydoc.jar
++++ target/spotbugs-maven-plugin-4.10.4.1-test-groovydoc.jar
+├── zipinfo {}
+│ @@ -8,50 +8,50 @@
+│  drwxr-xr-x  2.0 unx        0 b- stor 26-Sep-04 23:54 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/
+│ --rw-r--r--  2.0 unx     5513 b- defN 26-Sep-04 23:54 allclasses-frame.html
+...
+│ --rw-r--r--  2.0 unx     3794 b- defN 26-Sep-04 23:54 deprecated-list.html
+│ +-rw-------  2.0 unx     5513 b- defN 26-Sep-04 23:54 allclasses-frame.html
+...
+│ +-rw-------  2.0 unx     3794 b- defN 26-Sep-04 23:54 deprecated-list.html
+│  -rw-r--r--  2.0 unx     9662 b- defN 26-Sep-04 23:54 groovy.ico
+...
+│  -rw-r--r--  2.0 unx       78 b- defN 26-Sep-04 23:54 META-INF/maven/com.github.spotbugs/spotbugs-maven-plugin/pom.properties
+│  55 files, 938920 bytes uncompressed, 131511 bytes compressed:  86.0%
